@@ -1,0 +1,4448 @@
+{
+  "records": [
+    {
+      "crop": "Bajra",
+      "district": "Bagalkot",
+      "period": "2024-12",
+      "price": 2294.84,
+      "source": "Agmarknet official monthly report",
+      "fetched_at": "2026-12-26T14:52:11.108410+05:30"
+    },
+    {
+      "crop": "Bajra",
+      "district": "Bagalkot",
+      "period": "2025-02",
+      "price": 2265.54,
+      "source": "Agmarknet official monthly report",
+      "fetched_at": "2026-12-26T14:52:11.049158+05:30"
+    },
+    {
+      "crop": "Bajra",
+      "district": "Bagalkot",
+      "period": "2025-04",
+      "price": 2377.79,
+      "source": "Agmarknet official monthly report",
+      "fetched_at": "2026-12-26T14:52:10.998686+05:30"
+    },
+    {
+      "crop": "Bajra",
+      "district": "Bagalkot",
+      "period": "2025-06",
+      "price": 2250.72,
+      "source": "Agmarknet official monthly report",
+      "fetched_at": "2026-12-26T14:52:10.980706+05:30"
+    },
+    {
+      "crop": "Bajra",
+      "district": "Bagalkot",
+      "period": "2025-08",
+      "price": 2305.21,
+      "source": "Agmarknet official monthly report",
+      "fetched_at": "2026-12-26T14:52:10.942858+05:30"
+    },
+    {
+      "crop": "Bajra",
+      "district": "Bagalkot",
+      "period": "2025-10",
+      "price": 2028.01,
+      "source": "Agmarknet official monthly report",
+      "fetched_at": "2026-12-26T14:52:10.862343+05:30"
+    },
+    {
+      "crop": "Bajra",
+      "district": "Bagalkot",
+      "period": "2025-11",
+      "price": 1979.19,
+      "source": "Agmarknet official monthly report",
+      "fetched_at": "2026-12-26T14:52:11.108410+05:30"
+    },
+    {
+      "crop": "Bajra",
+      "district": "Bagalkot",
+      "period": "2025-12",
+      "price": 2034.42,
+      "source": "Agmarknet official monthly report",
+      "fetched_at": "2026-12-26T14:52:11.108410+05:30"
+    },
+    {
+      "crop": "Bajra",
+      "district": "Bagalkot",
+      "period": "2026-01",
+      "price": 1960.53,
+      "source": "Agmarknet official monthly report",
+      "fetched_at": "2026-12-26T14:52:11.049158+05:30"
+    },
+    {
+      "crop": "Bajra",
+      "district": "Bagalkot",
+      "period": "2026-02",
+      "price": 1912.66,
+      "source": "Agmarknet official monthly report",
+      "fetched_at": "2026-12-26T14:52:11.049158+05:30"
+    },
+    {
+      "crop": "Bajra",
+      "district": "Bagalkot",
+      "period": "2026-03",
+      "price": 1855.05,
+      "source": "Agmarknet official monthly report",
+      "fetched_at": "2026-12-26T14:52:10.998686+05:30"
+    },
+    {
+      "crop": "Bajra",
+      "district": "Bagalkot",
+      "period": "2026-04",
+      "price": 1962.92,
+      "source": "Agmarknet official monthly report",
+      "fetched_at": "2026-12-26T14:52:10.998686+05:30"
+    },
+    {
+      "crop": "Bajra",
+      "district": "Bagalkot",
+      "period": "2026-05",
+      "price": 1902.73,
+      "source": "Agmarknet official monthly report",
+      "fetched_at": "2026-12-26T14:52:10.980706+05:30"
+    },
+    {
+      "crop": "Bajra",
+      "district": "Bagalkot",
+      "period": "2026-06",
+      "price": 2029.79,
+      "source": "Agmarknet official monthly report",
+      "fetched_at": "2026-12-26T14:52:10.980706+05:30"
+    },
+    {
+      "crop": "Bajra",
+      "district": "Bagalkot",
+      "period": "2026-07",
+      "price": 2490.03,
+      "source": "Agmarknet official monthly report",
+      "fetched_at": "2026-12-26T14:52:10.942858+05:30"
+    },
+    {
+      "crop": "Bajra",
+      "district": "Bagalkot",
+      "period": "2026-08",
+      "price": 2651.93,
+      "source": "Agmarknet official monthly report",
+      "fetched_at": "2026-12-26T14:52:10.942858+05:30"
+    },
+    {
+      "crop": "Bajra",
+      "district": "Bagalkot",
+      "period": "2026-09",
+      "price": 2599.06,
+      "source": "Agmarknet official monthly report",
+      "fetched_at": "2026-12-26T14:52:10.862343+05:30"
+    },
+    {
+      "crop": "Bajra",
+      "district": "Bagalkot",
+      "period": "2026-10",
+      "price": 2786.99,
+      "source": "Agmarknet official monthly report",
+      "fetched_at": "2026-12-26T14:52:10.862343+05:30"
+    },
+    {
+      "crop": "Bajra",
+      "district": "Bagalkot",
+      "period": "2026-11",
+      "price": 3325.29,
+      "source": "Agmarknet official monthly report",
+      "fetched_at": "2026-12-26T14:52:10.828641+05:30"
+    },
+    {
+      "crop": "Bajra",
+      "district": "Bagalkot",
+      "period": "2026-12",
+      "price": 3063.14,
+      "source": "Agmarknet official monthly report",
+      "fetched_at": "2026-12-26T14:52:10.828641+05:30"
+    },
+    {
+      "crop": "Bajra",
+      "district": "Ballari",
+      "period": "2024-12",
+      "price": 2503.13,
+      "source": "Agmarknet official monthly report",
+      "fetched_at": "2026-12-26T14:52:11.108410+05:30"
+    },
+    {
+      "crop": "Bajra",
+      "district": "Ballari",
+      "period": "2025-02",
+      "price": 2731.29,
+      "source": "Agmarknet official monthly report",
+      "fetched_at": "2026-12-26T14:52:11.049158+05:30"
+    },
+    {
+      "crop": "Bajra",
+      "district": "Ballari",
+      "period": "2025-04",
+      "price": 2337.21,
+      "source": "Agmarknet official monthly report",
+      "fetched_at": "2026-12-26T14:52:10.998686+05:30"
+    },
+    {
+      "crop": "Bajra",
+      "district": "Ballari",
+      "period": "2025-06",
+      "price": 2308.52,
+      "source": "Agmarknet official monthly report",
+      "fetched_at": "2026-12-26T14:52:10.980706+05:30"
+    },
+    {
+      "crop": "Bajra",
+      "district": "Ballari",
+      "period": "2025-08",
+      "price": 2383.26,
+      "source": "Agmarknet official monthly report",
+      "fetched_at": "2026-12-26T14:52:10.942858+05:30"
+    },
+    {
+      "crop": "Bajra",
+      "district": "Ballari",
+      "period": "2025-10",
+      "price": 2184.94,
+      "source": "Agmarknet official monthly report",
+      "fetched_at": "2026-12-26T14:52:10.862343+05:30"
+    },
+    {
+      "crop": "Bajra",
+      "district": "Ballari",
+      "period": "2025-11",
+      "price": 2179.55,
+      "source": "Agmarknet official monthly report",
+      "fetched_at": "2026-12-26T14:52:11.108410+05:30"
+    },
+    {
+      "crop": "Bajra",
+      "district": "Ballari",
+      "period": "2025-12",
+      "price": 2551.89,
+      "source": "Agmarknet official monthly report",
+      "fetched_at": "2026-12-26T14:52:11.108410+05:30"
+    },
+    {
+      "crop": "Bajra",
+      "district": "Ballari",
+      "period": "2026-01",
+      "price": 2381.36,
+      "source": "Agmarknet official monthly report",
+      "fetched_at": "2026-12-26T14:52:11.049158+05:30"
+    },
+    {
+      "crop": "Bajra",
+      "district": "Ballari",
+      "period": "2026-02",
+      "price": 2601.24,
+      "source": "Agmarknet official monthly report",
+      "fetched_at": "2026-12-26T14:52:11.049158+05:30"
+    },
+    {
+      "crop": "Bajra",
+      "district": "Ballari",
+      "period": "2026-03",
+      "price": 2265.58,
+      "source": "Agmarknet official monthly report",
+      "fetched_at": "2026-12-26T14:52:10.998686+05:30"
+    },
+    {
+      "crop": "Bajra",
+      "district": "Ballari",
+      "period": "2026-04",
+      "price": 2433.68,
+      "source": "Agmarknet official monthly report",
+      "fetched_at": "2026-12-26T14:52:10.998686+05:30"
+    },
+    {
+      "crop": "Bajra",
+      "district": "Ballari",
+      "period": "2026-05",
+      "price": 2222.47,
+      "source": "Agmarknet official monthly report",
+      "fetched_at": "2026-12-26T14:52:10.980706+05:30"
+    },
+    {
+      "crop": "Bajra",
+      "district": "Ballari",
+      "period": "2026-06",
+      "price": 2459.43,
+      "source": "Agmarknet official monthly report",
+      "fetched_at": "2026-12-26T14:52:10.980706+05:30"
+    },
+    {
+      "crop": "Bajra",
+      "district": "Ballari",
+      "period": "2026-07",
+      "price": 2408.36,
+      "source": "Agmarknet official monthly report",
+      "fetched_at": "2026-12-26T14:52:10.942858+05:30"
+    },
+    {
+      "crop": "Bajra",
+      "district": "Ballari",
+      "period": "2026-08",
+      "price": 2839.61,
+      "source": "Agmarknet official monthly report",
+      "fetched_at": "2026-12-26T14:52:10.942858+05:30"
+    },
+    {
+      "crop": "Bajra",
+      "district": "Ballari",
+      "period": "2026-09",
+      "price": 2616.11,
+      "source": "Agmarknet official monthly report",
+      "fetched_at": "2026-12-26T14:52:10.862343+05:30"
+    },
+    {
+      "crop": "Bajra",
+      "district": "Ballari",
+      "period": "2026-10",
+      "price": 3008.47,
+      "source": "Agmarknet official monthly report",
+      "fetched_at": "2026-12-26T14:52:10.862343+05:30"
+    },
+    {
+      "crop": "Bajra",
+      "district": "Ballari",
+      "period": "2026-11",
+      "price": 3342.67,
+      "source": "Agmarknet official monthly report",
+      "fetched_at": "2026-12-26T14:52:10.828641+05:30"
+    },
+    {
+      "crop": "Bajra",
+      "district": "Ballari",
+      "period": "2026-12",
+      "price": 3350.64,
+      "source": "Agmarknet official monthly report",
+      "fetched_at": "2026-12-26T14:52:10.828641+05:30"
+    },
+    {
+      "crop": "Bajra",
+      "district": "Belagavi",
+      "period": "2024-12",
+      "price": 2160.0,
+      "source": "Agmarknet official monthly report",
+      "fetched_at": "2026-12-26T14:52:11.108410+05:30"
+    },
+    {
+      "crop": "Bajra",
+      "district": "Belagavi",
+      "period": "2025-02",
+      "price": 2281.03,
+      "source": "Agmarknet official monthly report",
+      "fetched_at": "2026-12-26T14:52:11.049158+05:30"
+    },
+    {
+      "crop": "Bajra",
+      "district": "Belagavi",
+      "period": "2025-04",
+      "price": 2289.3,
+      "source": "Agmarknet official monthly report",
+      "fetched_at": "2026-12-26T14:52:10.998686+05:30"
+    },
+    {
+      "crop": "Bajra",
+      "district": "Belagavi",
+      "period": "2025-06",
+      "price": 2336.31,
+      "source": "Agmarknet official monthly report",
+      "fetched_at": "2026-12-26T14:52:10.980706+05:30"
+    },
+    {
+      "crop": "Bajra",
+      "district": "Belagavi",
+      "period": "2025-08",
+      "price": 2291.19,
+      "source": "Agmarknet official monthly report",
+      "fetched_at": "2026-12-26T14:52:10.942858+05:30"
+    },
+    {
+      "crop": "Bajra",
+      "district": "Belagavi",
+      "period": "2025-10",
+      "price": 1952.88,
+      "source": "Agmarknet official monthly report",
+      "fetched_at": "2026-12-26T14:52:10.862343+05:30"
+    },
+    {
+      "crop": "Bajra",
+      "district": "Belagavi",
+      "period": "2025-11",
+      "price": 2110.74,
+      "source": "Agmarknet official monthly report",
+      "fetched_at": "2026-12-26T14:52:11.108410+05:30"
+    },
+    {
+      "crop": "Bajra",
+      "district": "Belagavi",
+      "period": "2025-12",
+      "price": 2256.34,
+      "source": "Agmarknet official monthly report",
+      "fetched_at": "2026-12-26T14:52:11.108410+05:30"
+    },
+    {
+      "crop": "Bajra",
+      "district": "Belagavi",
+      "period": "2026-01",
+      "price": 2103.57,
+      "source": "Agmarknet official monthly report",
+      "fetched_at": "2026-12-26T14:52:11.049158+05:30"
+    },
+    {
+      "crop": "Bajra",
+      "district": "Belagavi",
+      "period": "2026-02",
+      "price": 2226.37,
+      "source": "Agmarknet official monthly report",
+      "fetched_at": "2026-12-26T14:52:11.049158+05:30"
+    },
+    {
+      "crop": "Bajra",
+      "district": "Belagavi",
+      "period": "2026-03",
+      "price": 2014.84,
+      "source": "Agmarknet official monthly report",
+      "fetched_at": "2026-12-26T14:52:10.998686+05:30"
+    },
+    {
+      "crop": "Bajra",
+      "district": "Belagavi",
+      "period": "2026-04",
+      "price": 2207.22,
+      "source": "Agmarknet official monthly report",
+      "fetched_at": "2026-12-26T14:52:10.998686+05:30"
+    },
+    {
+      "crop": "Bajra",
+      "district": "Belagavi",
+      "period": "2026-05",
+      "price": 1954.17,
+      "source": "Agmarknet official monthly report",
+      "fetched_at": "2026-12-26T14:52:10.980706+05:30"
+    },
+    {
+      "crop": "Bajra",
+      "district": "Belagavi",
+      "period": "2026-06",
+      "price": 2193.6,
+      "source": "Agmarknet official monthly report",
+      "fetched_at": "2026-12-26T14:52:10.980706+05:30"
+    },
+    {
+      "crop": "Bajra",
+      "district": "Belagavi",
+      "period": "2026-07",
+      "price": 2097.69,
+      "source": "Agmarknet official monthly report",
+      "fetched_at": "2026-12-26T14:52:10.942858+05:30"
+    },
+    {
+      "crop": "Bajra",
+      "district": "Belagavi",
+      "period": "2026-08",
+      "price": 2205.59,
+      "source": "Agmarknet official monthly report",
+      "fetched_at": "2026-12-26T14:52:10.942858+05:30"
+    },
+    {
+      "crop": "Bajra",
+      "district": "Belagavi",
+      "period": "2026-09",
+      "price": 2555.21,
+      "source": "Agmarknet official monthly report",
+      "fetched_at": "2026-12-26T14:52:10.862343+05:30"
+    },
+    {
+      "crop": "Bajra",
+      "district": "Belagavi",
+      "period": "2026-10",
+      "price": 2869.35,
+      "source": "Agmarknet official monthly report",
+      "fetched_at": "2026-12-26T14:52:10.862343+05:30"
+    },
+    {
+      "crop": "Bajra",
+      "district": "Belagavi",
+      "period": "2026-11",
+      "price": 3270.91,
+      "source": "Agmarknet official monthly report",
+      "fetched_at": "2026-12-26T14:52:10.828641+05:30"
+    },
+    {
+      "crop": "Bajra",
+      "district": "Belagavi",
+      "period": "2026-12",
+      "price": 3399.62,
+      "source": "Agmarknet official monthly report",
+      "fetched_at": "2026-12-26T14:52:10.828641+05:30"
+    },
+    {
+      "crop": "Bajra",
+      "district": "Bengaluru Urban",
+      "period": "2024-12",
+      "price": 3200.0,
+      "source": "Agmarknet official monthly report",
+      "fetched_at": "2026-12-26T14:52:11.108410+05:30"
+    },
+    {
+      "crop": "Bajra",
+      "district": "Bengaluru Urban",
+      "period": "2025-02",
+      "price": 3400.0,
+      "source": "Agmarknet official monthly report",
+      "fetched_at": "2026-12-26T14:52:11.049158+05:30"
+    },
+    {
+      "crop": "Bajra",
+      "district": "Bengaluru Urban",
+      "period": "2025-04",
+      "price": 3037.38,
+      "source": "Agmarknet official monthly report",
+      "fetched_at": "2026-12-26T14:52:10.998686+05:30"
+    },
+    {
+      "crop": "Bajra",
+      "district": "Bengaluru Urban",
+      "period": "2025-06",
+      "price": 3429.47,
+      "source": "Agmarknet official monthly report",
+      "fetched_at": "2026-12-26T14:52:10.980706+05:30"
+    },
+    {
+      "crop": "Bajra",
+      "district": "Bengaluru Urban",
+      "period": "2025-08",
+      "price": 3700.0,
+      "source": "Agmarknet official monthly report",
+      "fetched_at": "2026-12-26T14:52:10.942858+05:30"
+    },
+    {
+      "crop": "Bajra",
+      "district": "Bengaluru Urban",
+      "period": "2025-10",
+      "price": 3110.83,
+      "source": "Agmarknet official monthly report",
+      "fetched_at": "2026-12-26T14:52:10.862343+05:30"
+    },
+    {
+      "crop": "Bajra",
+      "district": "Bengaluru Urban",
+      "period": "2025-11",
+      "price": 3171.78,
+      "source": "Agmarknet official monthly report",
+      "fetched_at": "2026-12-26T14:52:11.108410+05:30"
+    },
+    {
+      "crop": "Bajra",
+      "district": "Bengaluru Urban",
+      "period": "2025-12",
+      "price": 3200.0,
+      "source": "Agmarknet official monthly report",
+      "fetched_at": "2026-12-26T14:52:11.108410+05:30"
+    },
+    {
+      "crop": "Bajra",
+      "district": "Bengaluru Urban",
+      "period": "2026-01",
+      "price": 3325.15,
+      "source": "Agmarknet official monthly report",
+      "fetched_at": "2026-12-26T14:52:11.049158+05:30"
+    },
+    {
+      "crop": "Bajra",
+      "district": "Bengaluru Urban",
+      "period": "2026-02",
+      "price": 3246.12,
+      "source": "Agmarknet official monthly report",
+      "fetched_at": "2026-12-26T14:52:11.049158+05:30"
+    },
+    {
+      "crop": "Bajra",
+      "district": "Bengaluru Urban",
+      "period": "2026-03",
+      "price": 3193.73,
+      "source": "Agmarknet official monthly report",
+      "fetched_at": "2026-12-26T14:52:10.998686+05:30"
+    },
+    {
+      "crop": "Bajra",
+      "district": "Bengaluru Urban",
+      "period": "2026-04",
+      "price": 3006.96,
+      "source": "Agmarknet official monthly report",
+      "fetched_at": "2026-12-26T14:52:10.998686+05:30"
+    },
+    {
+      "crop": "Bajra",
+      "district": "Bengaluru Urban",
+      "period": "2026-05",
+      "price": 2793.89,
+      "source": "Agmarknet official monthly report",
+      "fetched_at": "2026-12-26T14:52:10.980706+05:30"
+    },
+    {
+      "crop": "Bajra",
+      "district": "Bengaluru Urban",
+      "period": "2026-06",
+      "price": 2928.98,
+      "source": "Agmarknet official monthly report",
+      "fetched_at": "2026-12-26T14:52:10.980706+05:30"
+    },
+    {
+      "crop": "Bajra",
+      "district": "Bengaluru Urban",
+      "period": "2026-07",
+      "price": 3069.01,
+      "source": "Agmarknet official monthly report",
+      "fetched_at": "2026-12-26T14:52:10.942858+05:30"
+    },
+    {
+      "crop": "Bajra",
+      "district": "Bengaluru Urban",
+      "period": "2026-08",
+      "price": 3000.0,
+      "source": "Agmarknet official monthly report",
+      "fetched_at": "2026-12-26T14:52:10.942858+05:30"
+    },
+    {
+      "crop": "Bajra",
+      "district": "Bengaluru Urban",
+      "period": "2026-09",
+      "price": 3061.22,
+      "source": "Agmarknet official monthly report",
+      "fetched_at": "2026-12-26T14:52:10.862343+05:30"
+    },
+    {
+      "crop": "Bajra",
+      "district": "Bengaluru Urban",
+      "period": "2026-10",
+      "price": 3000.0,
+      "source": "Agmarknet official monthly report",
+      "fetched_at": "2026-12-26T14:52:10.862343+05:30"
+    },
+    {
+      "crop": "Bajra",
+      "district": "Bengaluru Urban",
+      "period": "2026-11",
+      "price": 3200.0,
+      "source": "Agmarknet official monthly report",
+      "fetched_at": "2026-12-26T14:52:10.828641+05:30"
+    },
+    {
+      "crop": "Bajra",
+      "district": "Bengaluru Urban",
+      "period": "2026-12",
+      "price": 3952.87,
+      "source": "Agmarknet official monthly report",
+      "fetched_at": "2026-12-26T14:52:10.828641+05:30"
+    },
+    {
+      "crop": "Bajra",
+      "district": "Bidar",
+      "period": "2024-12",
+      "price": 1900.0,
+      "source": "Agmarknet official monthly report",
+      "fetched_at": "2026-12-26T14:52:11.108410+05:30"
+    },
+    {
+      "crop": "Bajra",
+      "district": "Bidar",
+      "period": "2025-02",
+      "price": 1900.0,
+      "source": "Agmarknet official monthly report",
+      "fetched_at": "2026-12-26T14:52:11.049158+05:30"
+    },
+    {
+      "crop": "Bajra",
+      "district": "Bidar",
+      "period": "2025-04",
+      "price": 2267.0,
+      "source": "Agmarknet official monthly report",
+      "fetched_at": "2026-12-26T14:52:10.998686+05:30"
+    },
+    {
+      "crop": "Bajra",
+      "district": "Bidar",
+      "period": "2025-06",
+      "price": 2066.67,
+      "source": "Agmarknet official monthly report",
+      "fetched_at": "2026-12-26T14:52:10.980706+05:30"
+    },
+    {
+      "crop": "Bajra",
+      "district": "Bidar",
+      "period": "2025-08",
+      "price": 2127.62,
+      "source": "Agmarknet official monthly report",
+      "fetched_at": "2026-12-26T14:52:10.942858+05:30"
+    },
+    {
+      "crop": "Bajra",
+      "district": "Bidar",
+      "period": "2025-10",
+      "price": 3100.0,
+      "source": "Agmarknet official monthly report",
+      "fetched_at": "2026-12-26T14:52:10.862343+05:30"
+    },
+    {
+      "crop": "Bajra",
+      "district": "Bidar",
+      "period": "2025-11",
+      "price": 2396.41,
+      "source": "Agmarknet official monthly report",
+      "fetched_at": "2026-12-26T14:52:11.108410+05:30"
+    },
+    {
+      "crop": "Bajra",
+      "district": "Bidar",
+      "period": "2025-12",
+      "price": 3104.29,
+      "source": "Agmarknet official monthly report",
+      "fetched_at": "2026-12-26T14:52:11.108410+05:30"
+    },
+    {
+      "crop": "Bajra",
+      "district": "Bidar",
+      "period": "2026-01",
+      "price": 2215.5,
+      "source": "Agmarknet official monthly report",
+      "fetched_at": "2026-12-26T14:52:11.049158+05:30"
+    },
+    {
+      "crop": "Bajra",
+      "district": "Bidar",
+      "period": "2026-03",
+      "price": 2733.33,
+      "source": "Agmarknet official monthly report",
+      "fetched_at": "2026-12-26T14:52:10.998686+05:30"
+    },
+    {
+      "crop": "Bajra",
+      "district": "Bidar",
+      "period": "2026-04",
+      "price": 2480.0,
+      "source": "Agmarknet official monthly report",
+      "fetched_at": "2026-12-26T14:52:10.998686+05:30"
+    },
+    {
+      "crop": "Bajra",
+      "district": "Bidar",
+      "period": "2026-05",
+      "price": 2321.76,
+      "source": "Agmarknet official monthly report",
+      "fetched_at": "2026-12-26T14:52:10.980706+05:30"
+    },
+    {
+      "crop": "Bajra",
+      "district": "Bidar",
+      "period": "2026-06",
+      "price": 2200.0,
+      "source": "Agmarknet official monthly report",
+      "fetched_at": "2026-12-26T14:52:10.980706+05:30"
+    },
+    {
+      "crop": "Bajra",
+      "district": "Bidar",
+      "period": "2026-07",
+      "price": 2500.0,
+      "source": "Agmarknet official monthly report",
+      "fetched_at": "2026-12-26T14:52:10.942858+05:30"
+    },
+    {
+      "crop": "Bajra",
+      "district": "Bidar",
+      "period": "2026-08",
+      "price": 2483.17,
+      "source": "Agmarknet official monthly report",
+      "fetched_at": "2026-12-26T14:52:10.942858+05:30"
+    },
+    {
+      "crop": "Bajra",
+      "district": "Bidar",
+      "period": "2026-09",
+      "price": 2626.5,
+      "source": "Agmarknet official monthly report",
+      "fetched_at": "2026-12-26T14:52:10.862343+05:30"
+    },
+    {
+      "crop": "Bajra",
+      "district": "Bidar",
+      "period": "2026-10",
+      "price": 2928.88,
+      "source": "Agmarknet official monthly report",
+      "fetched_at": "2026-12-26T14:52:10.862343+05:30"
+    },
+    {
+      "crop": "Bajra",
+      "district": "Bidar",
+      "period": "2026-11",
+      "price": 3570.0,
+      "source": "Agmarknet official monthly report",
+      "fetched_at": "2026-12-26T14:52:10.828641+05:30"
+    },
+    {
+      "crop": "Bajra",
+      "district": "Bidar",
+      "period": "2026-12",
+      "price": 3638.87,
+      "source": "Agmarknet official monthly report",
+      "fetched_at": "2026-12-26T14:52:10.828641+05:30"
+    },
+    {
+      "crop": "Bajra",
+      "district": "Chamarajanagar",
+      "period": "2024-12",
+      "price": 2300.0,
+      "source": "Agmarknet official monthly report",
+      "fetched_at": "2026-12-26T14:52:11.108410+05:30"
+    },
+    {
+      "crop": "Bajra",
+      "district": "Chamarajanagar",
+      "period": "2026-03",
+      "price": 2500.0,
+      "source": "Agmarknet official monthly report",
+      "fetched_at": "2026-12-26T14:52:10.998686+05:30"
+    },
+    {
+      "crop": "Bajra",
+      "district": "Chikkaballapura",
+      "period": "2025-04",
+      "price": 2800.0,
+      "source": "Agmarknet official monthly report",
+      "fetched_at": "2026-12-26T14:52:10.998686+05:30"
+    },
+    {
+      "crop": "Bajra",
+      "district": "Chitradurga",
+      "period": "2025-04",
+      "price": 2110.98,
+      "source": "Agmarknet official monthly report",
+      "fetched_at": "2026-12-26T14:52:10.998686+05:30"
+    },
+    {
+      "crop": "Bajra",
+      "district": "Chitradurga",
+      "period": "2025-08",
+      "price": 2300.0,
+      "source": "Agmarknet official monthly report",
+      "fetched_at": "2026-12-26T14:52:10.942858+05:30"
+    },
+    {
+      "crop": "Bajra",
+      "district": "Chitradurga",
+      "period": "2025-10",
+      "price": 2060.09,
+      "source": "Agmarknet official monthly report",
+      "fetched_at": "2026-12-26T14:52:10.862343+05:30"
+    },
+    {
+      "crop": "Bajra",
+      "district": "Chitradurga",
+      "period": "2025-11",
+      "price": 1800.0,
+      "source": "Agmarknet official monthly report",
+      "fetched_at": "2026-12-26T14:52:11.108410+05:30"
+    },
+    {
+      "crop": "Bajra",
+      "district": "Chitradurga",
+      "period": "2026-01",
+      "price": 1767.25,
+      "source": "Agmarknet official monthly report",
+      "fetched_at": "2026-12-26T14:52:11.049158+05:30"
+    },
+    {
+      "crop": "Bajra",
+      "district": "Chitradurga",
+      "period": "2026-02",
+      "price": 1720.0,
+      "source": "Agmarknet official monthly report",
+      "fetched_at": "2026-12-26T14:52:11.049158+05:30"
+    },
+    {
+      "crop": "Bajra",
+      "district": "Chitradurga",
+      "period": "2026-04",
+      "price": 1878.31,
+      "source": "Agmarknet official monthly report",
+      "fetched_at": "2026-12-26T14:52:10.998686+05:30"
+    },
+    {
+      "crop": "Bajra",
+      "district": "Chitradurga",
+      "period": "2026-05",
+      "price": 2020.0,
+      "source": "Agmarknet official monthly report",
+      "fetched_at": "2026-12-26T14:52:10.980706+05:30"
+    },
+    {
+      "crop": "Bajra",
+      "district": "Chitradurga",
+      "period": "2026-08",
+      "price": 2300.0,
+      "source": "Agmarknet official monthly report",
+      "fetched_at": "2026-12-26T14:52:10.942858+05:30"
+    },
+    {
+      "crop": "Bajra",
+      "district": "Chitradurga",
+      "period": "2026-09",
+      "price": 2696.74,
+      "source": "Agmarknet official monthly report",
+      "fetched_at": "2026-12-26T14:52:10.862343+05:30"
+    },
+    {
+      "crop": "Bajra",
+      "district": "Chitradurga",
+      "period": "2026-10",
+      "price": 2969.52,
+      "source": "Agmarknet official monthly report",
+      "fetched_at": "2026-12-26T14:52:10.862343+05:30"
+    },
+    {
+      "crop": "Bajra",
+      "district": "Chitradurga",
+      "period": "2026-11",
+      "price": 3355.47,
+      "source": "Agmarknet official monthly report",
+      "fetched_at": "2026-12-26T14:52:10.828641+05:30"
+    },
+    {
+      "crop": "Bajra",
+      "district": "Chitradurga",
+      "period": "2026-12",
+      "price": 3320.24,
+      "source": "Agmarknet official monthly report",
+      "fetched_at": "2026-12-26T14:52:10.828641+05:30"
+    },
+    {
+      "crop": "Bajra",
+      "district": "Davanagere",
+      "period": "2025-06",
+      "price": 2860.0,
+      "source": "Agmarknet official monthly report",
+      "fetched_at": "2026-12-26T14:52:10.980706+05:30"
+    },
+    {
+      "crop": "Bajra",
+      "district": "Davanagere",
+      "period": "2025-08",
+      "price": 2814.21,
+      "source": "Agmarknet official monthly report",
+      "fetched_at": "2026-12-26T14:52:10.942858+05:30"
+    },
+    {
+      "crop": "Bajra",
+      "district": "Davanagere",
+      "period": "2025-10",
+      "price": 2112.42,
+      "source": "Agmarknet official monthly report",
+      "fetched_at": "2026-12-26T14:52:10.862343+05:30"
+    },
+    {
+      "crop": "Bajra",
+      "district": "Davanagere",
+      "period": "2025-11",
+      "price": 2700.0,
+      "source": "Agmarknet official monthly report",
+      "fetched_at": "2026-12-26T14:52:11.108410+05:30"
+    },
+    {
+      "crop": "Bajra",
+      "district": "Davanagere",
+      "period": "2025-12",
+      "price": 2400.0,
+      "source": "Agmarknet official monthly report",
+      "fetched_at": "2026-12-26T14:52:11.108410+05:30"
+    },
+    {
+      "crop": "Bajra",
+      "district": "Davanagere",
+      "period": "2026-01",
+      "price": 2300.0,
+      "source": "Agmarknet official monthly report",
+      "fetched_at": "2026-12-26T14:52:11.049158+05:30"
+    },
+    {
+      "crop": "Bajra",
+      "district": "Davanagere",
+      "period": "2026-02",
+      "price": 2800.0,
+      "source": "Agmarknet official monthly report",
+      "fetched_at": "2026-12-26T14:52:11.049158+05:30"
+    },
+    {
+      "crop": "Bajra",
+      "district": "Davanagere",
+      "period": "2026-03",
+      "price": 2432.08,
+      "source": "Agmarknet official monthly report",
+      "fetched_at": "2026-12-26T14:52:10.998686+05:30"
+    },
+    {
+      "crop": "Bajra",
+      "district": "Davanagere",
+      "period": "2026-04",
+      "price": 2200.0,
+      "source": "Agmarknet official monthly report",
+      "fetched_at": "2026-12-26T14:52:10.998686+05:30"
+    },
+    {
+      "crop": "Bajra",
+      "district": "Davanagere",
+      "period": "2026-09",
+      "price": 3300.0,
+      "source": "Agmarknet official monthly report",
+      "fetched_at": "2026-12-26T14:52:10.862343+05:30"
+    },
+    {
+      "crop": "Bajra",
+      "district": "Davanagere",
+      "period": "2026-10",
+      "price": 2500.0,
+      "source": "Agmarknet official monthly report",
+      "fetched_at": "2026-12-26T14:52:10.862343+05:30"
+    },
+    {
+      "crop": "Bajra",
+      "district": "Davanagere",
+      "period": "2026-12",
+      "price": 3846.67,
+      "source": "Agmarknet official monthly report",
+      "fetched_at": "2026-12-26T14:52:10.828641+05:30"
+    },
+    {
+      "crop": "Bajra",
+      "district": "Gadag",
+      "period": "2024-12",
+      "price": 2307.15,
+      "source": "Agmarknet official monthly report",
+      "fetched_at": "2026-12-26T14:52:11.108410+05:30"
+    },
+    {
+      "crop": "Bajra",
+      "district": "Gadag",
+      "period": "2025-02",
+      "price": 2185.87,
+      "source": "Agmarknet official monthly report",
+      "fetched_at": "2026-12-26T14:52:11.049158+05:30"
+    },
+    {
+      "crop": "Bajra",
+      "district": "Gadag",
+      "period": "2025-04",
+      "price": 2121.18,
+      "source": "Agmarknet official monthly report",
+      "fetched_at": "2026-12-26T14:52:10.998686+05:30"
+    },
+    {
+      "crop": "Bajra",
+      "district": "Gadag",
+      "period": "2025-08",
+      "price": 2122.0,
+      "source": "Agmarknet official monthly report",
+      "fetched_at": "2026-12-26T14:52:10.942858+05:30"
+    },
+    {
+      "crop": "Bajra",
+      "district": "Gadag",
+      "period": "2025-10",
+      "price": 1821.01,
+      "source": "Agmarknet official monthly report",
+      "fetched_at": "2026-12-26T14:52:10.862343+05:30"
+    },
+    {
+      "crop": "Bajra",
+      "district": "Gadag",
+      "period": "2025-11",
+      "price": 1760.48,
+      "source": "Agmarknet official monthly report",
+      "fetched_at": "2026-12-26T14:52:11.108410+05:30"
+    },
+    {
+      "crop": "Bajra",
+      "district": "Gadag",
+      "period": "2025-12",
+      "price": 2522.08,
+      "source": "Agmarknet official monthly report",
+      "fetched_at": "2026-12-26T14:52:11.108410+05:30"
+    },
+    {
+      "crop": "Bajra",
+      "district": "Gadag",
+      "period": "2026-01",
+      "price": 2562.81,
+      "source": "Agmarknet official monthly report",
+      "fetched_at": "2026-12-26T14:52:11.049158+05:30"
+    },
+    {
+      "crop": "Bajra",
+      "district": "Gadag",
+      "period": "2026-02",
+      "price": 2050.4,
+      "source": "Agmarknet official monthly report",
+      "fetched_at": "2026-12-26T14:52:11.049158+05:30"
+    },
+    {
+      "crop": "Bajra",
+      "district": "Gadag",
+      "period": "2026-03",
+      "price": 1509.0,
+      "source": "Agmarknet official monthly report",
+      "fetched_at": "2026-12-26T14:52:10.998686+05:30"
+    },
+    {
+      "crop": "Bajra",
+      "district": "Gadag",
+      "period": "2026-04",
+      "price": 1877.5,
+      "source": "Agmarknet official monthly report",
+      "fetched_at": "2026-12-26T14:52:10.998686+05:30"
+    },
+    {
+      "crop": "Bajra",
+      "district": "Gadag",
+      "period": "2026-05",
+      "price": 5309.0,
+      "source": "Agmarknet official monthly report",
+      "fetched_at": "2026-12-26T14:52:10.980706+05:30"
+    },
+    {
+      "crop": "Bajra",
+      "district": "Gadag",
+      "period": "2026-09",
+      "price": 2511.65,
+      "source": "Agmarknet official monthly report",
+      "fetched_at": "2026-12-26T14:52:10.862343+05:30"
+    },
+    {
+      "crop": "Bajra",
+      "district": "Gadag",
+      "period": "2026-10",
+      "price": 2645.61,
+      "source": "Agmarknet official monthly report",
+      "fetched_at": "2026-12-26T14:52:10.862343+05:30"
+    },
+    {
+      "crop": "Bajra",
+      "district": "Gadag",
+      "period": "2026-11",
+      "price": 3213.59,
+      "source": "Agmarknet official monthly report",
+      "fetched_at": "2026-12-26T14:52:10.828641+05:30"
+    },
+    {
+      "crop": "Bajra",
+      "district": "Gadag",
+      "period": "2026-12",
+      "price": 3062.26,
+      "source": "Agmarknet official monthly report",
+      "fetched_at": "2026-12-26T14:52:10.828641+05:30"
+    },
+    {
+      "crop": "Bajra",
+      "district": "Haveri",
+      "period": "2025-02",
+      "price": 2200.0,
+      "source": "Agmarknet official monthly report",
+      "fetched_at": "2026-12-26T14:52:11.049158+05:30"
+    },
+    {
+      "crop": "Bajra",
+      "district": "Kalaburagi",
+      "period": "2024-12",
+      "price": 2495.33,
+      "source": "Agmarknet official monthly report",
+      "fetched_at": "2026-12-26T14:52:11.108410+05:30"
+    },
+    {
+      "crop": "Bajra",
+      "district": "Kalaburagi",
+      "period": "2025-02",
+      "price": 2416.46,
+      "source": "Agmarknet official monthly report",
+      "fetched_at": "2026-12-26T14:52:11.049158+05:30"
+    },
+    {
+      "crop": "Bajra",
+      "district": "Kalaburagi",
+      "period": "2025-04",
+      "price": 1814.16,
+      "source": "Agmarknet official monthly report",
+      "fetched_at": "2026-12-26T14:52:10.998686+05:30"
+    },
+    {
+      "crop": "Bajra",
+      "district": "Kalaburagi",
+      "period": "2025-06",
+      "price": 2198.68,
+      "source": "Agmarknet official monthly report",
+      "fetched_at": "2026-12-26T14:52:10.980706+05:30"
+    },
+    {
+      "crop": "Bajra",
+      "district": "Kalaburagi",
+      "period": "2025-08",
+      "price": 2105.36,
+      "source": "Agmarknet official monthly report",
+      "fetched_at": "2026-12-26T14:52:10.942858+05:30"
+    },
+    {
+      "crop": "Bajra",
+      "district": "Kalaburagi",
+      "period": "2025-10",
+      "price": 2336.32,
+      "source": "Agmarknet official monthly report",
+      "fetched_at": "2026-12-26T14:52:10.862343+05:30"
+    },
+    {
+      "crop": "Bajra",
+      "district": "Kalaburagi",
+      "period": "2025-11",
+      "price": 2525.07,
+      "source": "Agmarknet official monthly report",
+      "fetched_at": "2026-12-26T14:52:11.108410+05:30"
+    },
+    {
+      "crop": "Bajra",
+      "district": "Kalaburagi",
+      "period": "2025-12",
+      "price": 2553.75,
+      "source": "Agmarknet official monthly report",
+      "fetched_at": "2026-12-26T14:52:11.108410+05:30"
+    },
+    {
+      "crop": "Bajra",
+      "district": "Kalaburagi",
+      "period": "2026-01",
+      "price": 2501.46,
+      "source": "Agmarknet official monthly report",
+      "fetched_at": "2026-12-26T14:52:11.049158+05:30"
+    },
+    {
+      "crop": "Bajra",
+      "district": "Kalaburagi",
+      "period": "2026-02",
+      "price": 2418.93,
+      "source": "Agmarknet official monthly report",
+      "fetched_at": "2026-12-26T14:52:11.049158+05:30"
+    },
+    {
+      "crop": "Bajra",
+      "district": "Kalaburagi",
+      "period": "2026-03",
+      "price": 2336.11,
+      "source": "Agmarknet official monthly report",
+      "fetched_at": "2026-12-26T14:52:10.998686+05:30"
+    },
+    {
+      "crop": "Bajra",
+      "district": "Kalaburagi",
+      "period": "2026-04",
+      "price": 2186.64,
+      "source": "Agmarknet official monthly report",
+      "fetched_at": "2026-12-26T14:52:10.998686+05:30"
+    },
+    {
+      "crop": "Bajra",
+      "district": "Kalaburagi",
+      "period": "2026-05",
+      "price": 2137.9,
+      "source": "Agmarknet official monthly report",
+      "fetched_at": "2026-12-26T14:52:10.980706+05:30"
+    },
+    {
+      "crop": "Bajra",
+      "district": "Kalaburagi",
+      "period": "2026-06",
+      "price": 2254.92,
+      "source": "Agmarknet official monthly report",
+      "fetched_at": "2026-12-26T14:52:10.980706+05:30"
+    },
+    {
+      "crop": "Bajra",
+      "district": "Kalaburagi",
+      "period": "2026-07",
+      "price": 2190.0,
+      "source": "Agmarknet official monthly report",
+      "fetched_at": "2026-12-26T14:52:10.942858+05:30"
+    },
+    {
+      "crop": "Bajra",
+      "district": "Kalaburagi",
+      "period": "2026-08",
+      "price": 2800.0,
+      "source": "Agmarknet official monthly report",
+      "fetched_at": "2026-12-26T14:52:10.942858+05:30"
+    },
+    {
+      "crop": "Bajra",
+      "district": "Kalaburagi",
+      "period": "2026-09",
+      "price": 2100.0,
+      "source": "Agmarknet official monthly report",
+      "fetched_at": "2026-12-26T14:52:10.862343+05:30"
+    },
+    {
+      "crop": "Bajra",
+      "district": "Kalaburagi",
+      "period": "2026-10",
+      "price": 2691.67,
+      "source": "Agmarknet official monthly report",
+      "fetched_at": "2026-12-26T14:52:10.862343+05:30"
+    },
+    {
+      "crop": "Bajra",
+      "district": "Kalaburagi",
+      "period": "2026-12",
+      "price": 3153.0,
+      "source": "Agmarknet official monthly report",
+      "fetched_at": "2026-12-26T14:52:10.828641+05:30"
+    },
+    {
+      "crop": "Bajra",
+      "district": "Kolar",
+      "period": "2026-05",
+      "price": 2750.0,
+      "source": "Agmarknet official monthly report",
+      "fetched_at": "2026-12-26T14:52:10.980706+05:30"
+    },
+    {
+      "crop": "Bajra",
+      "district": "Kolar",
+      "period": "2026-10",
+      "price": 3350.0,
+      "source": "Agmarknet official monthly report",
+      "fetched_at": "2026-12-26T14:52:10.862343+05:30"
+    },
+    {
+      "crop": "Bajra",
+      "district": "Koppal",
+      "period": "2024-12",
+      "price": 2196.92,
+      "source": "Agmarknet official monthly report",
+      "fetched_at": "2026-12-26T14:52:11.108410+05:30"
+    },
+    {
+      "crop": "Bajra",
+      "district": "Koppal",
+      "period": "2025-02",
+      "price": 2227.03,
+      "source": "Agmarknet official monthly report",
+      "fetched_at": "2026-12-26T14:52:11.049158+05:30"
+    },
+    {
+      "crop": "Bajra",
+      "district": "Koppal",
+      "period": "2025-04",
+      "price": 2290.96,
+      "source": "Agmarknet official monthly report",
+      "fetched_at": "2026-12-26T14:52:10.998686+05:30"
+    },
+    {
+      "crop": "Bajra",
+      "district": "Koppal",
+      "period": "2025-06",
+      "price": 2282.05,
+      "source": "Agmarknet official monthly report",
+      "fetched_at": "2026-12-26T14:52:10.980706+05:30"
+    },
+    {
+      "crop": "Bajra",
+      "district": "Koppal",
+      "period": "2025-08",
+      "price": 2338.49,
+      "source": "Agmarknet official monthly report",
+      "fetched_at": "2026-12-26T14:52:10.942858+05:30"
+    },
+    {
+      "crop": "Bajra",
+      "district": "Koppal",
+      "period": "2025-10",
+      "price": 1925.65,
+      "source": "Agmarknet official monthly report",
+      "fetched_at": "2026-12-26T14:52:10.862343+05:30"
+    },
+    {
+      "crop": "Bajra",
+      "district": "Koppal",
+      "period": "2025-11",
+      "price": 1897.71,
+      "source": "Agmarknet official monthly report",
+      "fetched_at": "2026-12-26T14:52:11.108410+05:30"
+    },
+    {
+      "crop": "Bajra",
+      "district": "Koppal",
+      "period": "2025-12",
+      "price": 1896.63,
+      "source": "Agmarknet official monthly report",
+      "fetched_at": "2026-12-26T14:52:11.108410+05:30"
+    },
+    {
+      "crop": "Bajra",
+      "district": "Koppal",
+      "period": "2026-01",
+      "price": 1889.3,
+      "source": "Agmarknet official monthly report",
+      "fetched_at": "2026-12-26T14:52:11.049158+05:30"
+    },
+    {
+      "crop": "Bajra",
+      "district": "Koppal",
+      "period": "2026-02",
+      "price": 1827.27,
+      "source": "Agmarknet official monthly report",
+      "fetched_at": "2026-12-26T14:52:11.049158+05:30"
+    },
+    {
+      "crop": "Bajra",
+      "district": "Koppal",
+      "period": "2026-03",
+      "price": 1937.38,
+      "source": "Agmarknet official monthly report",
+      "fetched_at": "2026-12-26T14:52:10.998686+05:30"
+    },
+    {
+      "crop": "Bajra",
+      "district": "Koppal",
+      "period": "2026-04",
+      "price": 2019.34,
+      "source": "Agmarknet official monthly report",
+      "fetched_at": "2026-12-26T14:52:10.998686+05:30"
+    },
+    {
+      "crop": "Bajra",
+      "district": "Koppal",
+      "period": "2026-05",
+      "price": 2047.65,
+      "source": "Agmarknet official monthly report",
+      "fetched_at": "2026-12-26T14:52:10.980706+05:30"
+    },
+    {
+      "crop": "Bajra",
+      "district": "Koppal",
+      "period": "2026-06",
+      "price": 2184.29,
+      "source": "Agmarknet official monthly report",
+      "fetched_at": "2026-12-26T14:52:10.980706+05:30"
+    },
+    {
+      "crop": "Bajra",
+      "district": "Koppal",
+      "period": "2026-07",
+      "price": 2436.27,
+      "source": "Agmarknet official monthly report",
+      "fetched_at": "2026-12-26T14:52:10.942858+05:30"
+    },
+    {
+      "crop": "Bajra",
+      "district": "Koppal",
+      "period": "2026-08",
+      "price": 2537.03,
+      "source": "Agmarknet official monthly report",
+      "fetched_at": "2026-12-26T14:52:10.942858+05:30"
+    },
+    {
+      "crop": "Bajra",
+      "district": "Koppal",
+      "period": "2026-09",
+      "price": 2549.57,
+      "source": "Agmarknet official monthly report",
+      "fetched_at": "2026-12-26T14:52:10.862343+05:30"
+    },
+    {
+      "crop": "Bajra",
+      "district": "Koppal",
+      "period": "2026-10",
+      "price": 2682.17,
+      "source": "Agmarknet official monthly report",
+      "fetched_at": "2026-12-26T14:52:10.862343+05:30"
+    },
+    {
+      "crop": "Bajra",
+      "district": "Koppal",
+      "period": "2026-11",
+      "price": 3207.3,
+      "source": "Agmarknet official monthly report",
+      "fetched_at": "2026-12-26T14:52:10.828641+05:30"
+    },
+    {
+      "crop": "Bajra",
+      "district": "Koppal",
+      "period": "2026-12",
+      "price": 3090.31,
+      "source": "Agmarknet official monthly report",
+      "fetched_at": "2026-12-26T14:52:10.828641+05:30"
+    },
+    {
+      "crop": "Bajra",
+      "district": "Mandya",
+      "period": "2025-08",
+      "price": 3600.0,
+      "source": "Agmarknet official monthly report",
+      "fetched_at": "2026-12-26T14:52:10.942858+05:30"
+    },
+    {
+      "crop": "Bajra",
+      "district": "Mandya",
+      "period": "2025-10",
+      "price": 3200.0,
+      "source": "Agmarknet official monthly report",
+      "fetched_at": "2026-12-26T14:52:10.862343+05:30"
+    },
+    {
+      "crop": "Bajra",
+      "district": "Mandya",
+      "period": "2026-02",
+      "price": 3700.0,
+      "source": "Agmarknet official monthly report",
+      "fetched_at": "2026-12-26T14:52:11.049158+05:30"
+    },
+    {
+      "crop": "Bajra",
+      "district": "Mandya",
+      "period": "2026-10",
+      "price": 3600.0,
+      "source": "Agmarknet official monthly report",
+      "fetched_at": "2026-12-26T14:52:10.862343+05:30"
+    },
+    {
+      "crop": "Bajra",
+      "district": "Mysuru",
+      "period": "2025-12",
+      "price": 2570.0,
+      "source": "Agmarknet official monthly report",
+      "fetched_at": "2026-12-26T14:52:11.108410+05:30"
+    },
+    {
+      "crop": "Bajra",
+      "district": "Mysuru",
+      "period": "2026-04",
+      "price": 2716.67,
+      "source": "Agmarknet official monthly report",
+      "fetched_at": "2026-12-26T14:52:10.998686+05:30"
+    },
+    {
+      "crop": "Bajra",
+      "district": "Mysuru",
+      "period": "2026-05",
+      "price": 2250.0,
+      "source": "Agmarknet official monthly report",
+      "fetched_at": "2026-12-26T14:52:10.980706+05:30"
+    },
+    {
+      "crop": "Bajra",
+      "district": "Mysuru",
+      "period": "2026-06",
+      "price": 2000.0,
+      "source": "Agmarknet official monthly report",
+      "fetched_at": "2026-12-26T14:52:10.980706+05:30"
+    },
+    {
+      "crop": "Bajra",
+      "district": "Mysuru",
+      "period": "2026-08",
+      "price": 3300.0,
+      "source": "Agmarknet official monthly report",
+      "fetched_at": "2026-12-26T14:52:10.942858+05:30"
+    },
+    {
+      "crop": "Bajra",
+      "district": "Mysuru",
+      "period": "2026-09",
+      "price": 2490.0,
+      "source": "Agmarknet official monthly report",
+      "fetched_at": "2026-12-26T14:52:10.862343+05:30"
+    },
+    {
+      "crop": "Bajra",
+      "district": "Mysuru",
+      "period": "2026-10",
+      "price": 2900.0,
+      "source": "Agmarknet official monthly report",
+      "fetched_at": "2026-12-26T14:52:10.862343+05:30"
+    },
+    {
+      "crop": "Bajra",
+      "district": "Raichur",
+      "period": "2024-12",
+      "price": 2367.18,
+      "source": "Agmarknet official monthly report",
+      "fetched_at": "2026-12-26T14:52:11.108410+05:30"
+    },
+    {
+      "crop": "Bajra",
+      "district": "Raichur",
+      "period": "2025-02",
+      "price": 2372.04,
+      "source": "Agmarknet official monthly report",
+      "fetched_at": "2026-12-26T14:52:11.049158+05:30"
+    },
+    {
+      "crop": "Bajra",
+      "district": "Raichur",
+      "period": "2025-04",
+      "price": 2366.97,
+      "source": "Agmarknet official monthly report",
+      "fetched_at": "2026-12-26T14:52:10.998686+05:30"
+    },
+    {
+      "crop": "Bajra",
+      "district": "Raichur",
+      "period": "2025-06",
+      "price": 2328.9,
+      "source": "Agmarknet official monthly report",
+      "fetched_at": "2026-12-26T14:52:10.980706+05:30"
+    },
+    {
+      "crop": "Bajra",
+      "district": "Raichur",
+      "period": "2025-08",
+      "price": 2462.19,
+      "source": "Agmarknet official monthly report",
+      "fetched_at": "2026-12-26T14:52:10.942858+05:30"
+    },
+    {
+      "crop": "Bajra",
+      "district": "Raichur",
+      "period": "2025-10",
+      "price": 2088.44,
+      "source": "Agmarknet official monthly report",
+      "fetched_at": "2026-12-26T14:52:10.862343+05:30"
+    },
+    {
+      "crop": "Bajra",
+      "district": "Raichur",
+      "period": "2025-11",
+      "price": 2069.03,
+      "source": "Agmarknet official monthly report",
+      "fetched_at": "2026-12-26T14:52:11.108410+05:30"
+    },
+    {
+      "crop": "Bajra",
+      "district": "Raichur",
+      "period": "2025-12",
+      "price": 2062.65,
+      "source": "Agmarknet official monthly report",
+      "fetched_at": "2026-12-26T14:52:11.108410+05:30"
+    },
+    {
+      "crop": "Bajra",
+      "district": "Raichur",
+      "period": "2026-01",
+      "price": 2104.32,
+      "source": "Agmarknet official monthly report",
+      "fetched_at": "2026-12-26T14:52:11.049158+05:30"
+    },
+    {
+      "crop": "Bajra",
+      "district": "Raichur",
+      "period": "2026-02",
+      "price": 2343.64,
+      "source": "Agmarknet official monthly report",
+      "fetched_at": "2026-12-26T14:52:11.049158+05:30"
+    },
+    {
+      "crop": "Bajra",
+      "district": "Raichur",
+      "period": "2026-03",
+      "price": 2327.58,
+      "source": "Agmarknet official monthly report",
+      "fetched_at": "2026-12-26T14:52:10.998686+05:30"
+    },
+    {
+      "crop": "Bajra",
+      "district": "Raichur",
+      "period": "2026-04",
+      "price": 2243.66,
+      "source": "Agmarknet official monthly report",
+      "fetched_at": "2026-12-26T14:52:10.998686+05:30"
+    },
+    {
+      "crop": "Bajra",
+      "district": "Raichur",
+      "period": "2026-05",
+      "price": 2253.91,
+      "source": "Agmarknet official monthly report",
+      "fetched_at": "2026-12-26T14:52:10.980706+05:30"
+    },
+    {
+      "crop": "Bajra",
+      "district": "Raichur",
+      "period": "2026-06",
+      "price": 2408.57,
+      "source": "Agmarknet official monthly report",
+      "fetched_at": "2026-12-26T14:52:10.980706+05:30"
+    },
+    {
+      "crop": "Bajra",
+      "district": "Raichur",
+      "period": "2026-07",
+      "price": 2496.98,
+      "source": "Agmarknet official monthly report",
+      "fetched_at": "2026-12-26T14:52:10.942858+05:30"
+    },
+    {
+      "crop": "Bajra",
+      "district": "Raichur",
+      "period": "2026-08",
+      "price": 2610.6,
+      "source": "Agmarknet official monthly report",
+      "fetched_at": "2026-12-26T14:52:10.942858+05:30"
+    },
+    {
+      "crop": "Bajra",
+      "district": "Raichur",
+      "period": "2026-09",
+      "price": 2555.52,
+      "source": "Agmarknet official monthly report",
+      "fetched_at": "2026-12-26T14:52:10.862343+05:30"
+    },
+    {
+      "crop": "Bajra",
+      "district": "Raichur",
+      "period": "2026-10",
+      "price": 2956.8,
+      "source": "Agmarknet official monthly report",
+      "fetched_at": "2026-12-26T14:52:10.862343+05:30"
+    },
+    {
+      "crop": "Bajra",
+      "district": "Raichur",
+      "period": "2026-11",
+      "price": 3158.93,
+      "source": "Agmarknet official monthly report",
+      "fetched_at": "2026-12-26T14:52:10.828641+05:30"
+    },
+    {
+      "crop": "Bajra",
+      "district": "Raichur",
+      "period": "2026-12",
+      "price": 3246.07,
+      "source": "Agmarknet official monthly report",
+      "fetched_at": "2026-12-26T14:52:10.828641+05:30"
+    },
+    {
+      "crop": "Bajra",
+      "district": "Shivamogga",
+      "period": "2025-10",
+      "price": 2833.0,
+      "source": "Agmarknet official monthly report",
+      "fetched_at": "2026-12-26T14:52:10.862343+05:30"
+    },
+    {
+      "crop": "Bajra",
+      "district": "Shivamogga",
+      "period": "2026-04",
+      "price": 2560.0,
+      "source": "Agmarknet official monthly report",
+      "fetched_at": "2026-12-26T14:52:10.998686+05:30"
+    },
+    {
+      "crop": "Bajra",
+      "district": "Shivamogga",
+      "period": "2026-05",
+      "price": 3500.0,
+      "source": "Agmarknet official monthly report",
+      "fetched_at": "2026-12-26T14:52:10.980706+05:30"
+    },
+    {
+      "crop": "Bajra",
+      "district": "Shivamogga",
+      "period": "2026-06",
+      "price": 3500.0,
+      "source": "Agmarknet official monthly report",
+      "fetched_at": "2026-12-26T14:52:10.980706+05:30"
+    },
+    {
+      "crop": "Bajra",
+      "district": "Tumakuru",
+      "period": "2025-02",
+      "price": 3250.0,
+      "source": "Agmarknet official monthly report",
+      "fetched_at": "2026-12-26T14:52:11.049158+05:30"
+    },
+    {
+      "crop": "Bajra",
+      "district": "Vijayanagara",
+      "period": "2024-12",
+      "price": 2113.07,
+      "source": "Agmarknet official monthly report",
+      "fetched_at": "2026-12-26T14:52:11.108410+05:30"
+    },
+    {
+      "crop": "Bajra",
+      "district": "Vijayanagara",
+      "period": "2025-02",
+      "price": 2169.41,
+      "source": "Agmarknet official monthly report",
+      "fetched_at": "2026-12-26T14:52:11.049158+05:30"
+    },
+    {
+      "crop": "Bajra",
+      "district": "Vijayanagara",
+      "period": "2025-04",
+      "price": 2151.87,
+      "source": "Agmarknet official monthly report",
+      "fetched_at": "2026-12-26T14:52:10.998686+05:30"
+    },
+    {
+      "crop": "Bajra",
+      "district": "Vijayanagara",
+      "period": "2025-08",
+      "price": 2030.87,
+      "source": "Agmarknet official monthly report",
+      "fetched_at": "2026-12-26T14:52:10.942858+05:30"
+    },
+    {
+      "crop": "Bajra",
+      "district": "Vijayanagara",
+      "period": "2025-10",
+      "price": 1895.48,
+      "source": "Agmarknet official monthly report",
+      "fetched_at": "2026-12-26T14:52:10.862343+05:30"
+    },
+    {
+      "crop": "Bajra",
+      "district": "Vijayanagara",
+      "period": "2025-11",
+      "price": 1906.37,
+      "source": "Agmarknet official monthly report",
+      "fetched_at": "2026-12-26T14:52:11.108410+05:30"
+    },
+    {
+      "crop": "Bajra",
+      "district": "Vijayanagara",
+      "period": "2025-12",
+      "price": 2057.85,
+      "source": "Agmarknet official monthly report",
+      "fetched_at": "2026-12-26T14:52:11.108410+05:30"
+    },
+    {
+      "crop": "Bajra",
+      "district": "Vijayanagara",
+      "period": "2026-01",
+      "price": 1947.71,
+      "source": "Agmarknet official monthly report",
+      "fetched_at": "2026-12-26T14:52:11.049158+05:30"
+    },
+    {
+      "crop": "Bajra",
+      "district": "Vijayanagara",
+      "period": "2026-02",
+      "price": 1812.27,
+      "source": "Agmarknet official monthly report",
+      "fetched_at": "2026-12-26T14:52:11.049158+05:30"
+    },
+    {
+      "crop": "Bajra",
+      "district": "Vijayanagara",
+      "period": "2026-03",
+      "price": 1781.91,
+      "source": "Agmarknet official monthly report",
+      "fetched_at": "2026-12-26T14:52:10.998686+05:30"
+    },
+    {
+      "crop": "Bajra",
+      "district": "Vijayanagara",
+      "period": "2026-04",
+      "price": 2913.69,
+      "source": "Agmarknet official monthly report",
+      "fetched_at": "2026-12-26T14:52:10.998686+05:30"
+    },
+    {
+      "crop": "Bajra",
+      "district": "Vijayanagara",
+      "period": "2026-05",
+      "price": 2594.99,
+      "source": "Agmarknet official monthly report",
+      "fetched_at": "2026-12-26T14:52:10.980706+05:30"
+    },
+    {
+      "crop": "Bajra",
+      "district": "Vijayanagara",
+      "period": "2026-06",
+      "price": 1923.31,
+      "source": "Agmarknet official monthly report",
+      "fetched_at": "2026-12-26T14:52:10.980706+05:30"
+    },
+    {
+      "crop": "Bajra",
+      "district": "Vijayanagara",
+      "period": "2026-07",
+      "price": 2944.06,
+      "source": "Agmarknet official monthly report",
+      "fetched_at": "2026-12-26T14:52:10.942858+05:30"
+    },
+    {
+      "crop": "Bajra",
+      "district": "Vijayanagara",
+      "period": "2026-08",
+      "price": 3075.0,
+      "source": "Agmarknet official monthly report",
+      "fetched_at": "2026-12-26T14:52:10.942858+05:30"
+    },
+    {
+      "crop": "Bajra",
+      "district": "Vijayanagara",
+      "period": "2026-09",
+      "price": 2541.56,
+      "source": "Agmarknet official monthly report",
+      "fetched_at": "2026-12-26T14:52:10.862343+05:30"
+    },
+    {
+      "crop": "Bajra",
+      "district": "Vijayanagara",
+      "period": "2026-10",
+      "price": 2749.0,
+      "source": "Agmarknet official monthly report",
+      "fetched_at": "2026-12-26T14:52:10.862343+05:30"
+    },
+    {
+      "crop": "Bajra",
+      "district": "Vijayanagara",
+      "period": "2026-11",
+      "price": 3156.38,
+      "source": "Agmarknet official monthly report",
+      "fetched_at": "2026-12-26T14:52:10.828641+05:30"
+    },
+    {
+      "crop": "Bajra",
+      "district": "Vijayanagara",
+      "period": "2026-12",
+      "price": 3089.88,
+      "source": "Agmarknet official monthly report",
+      "fetched_at": "2026-12-26T14:52:10.828641+05:30"
+    },
+    {
+      "crop": "Bajra",
+      "district": "Vijayapura",
+      "period": "2024-12",
+      "price": 2339.62,
+      "source": "Agmarknet official monthly report",
+      "fetched_at": "2026-12-26T14:52:11.108410+05:30"
+    },
+    {
+      "crop": "Bajra",
+      "district": "Vijayapura",
+      "period": "2025-02",
+      "price": 2304.15,
+      "source": "Agmarknet official monthly report",
+      "fetched_at": "2026-12-26T14:52:11.049158+05:30"
+    },
+    {
+      "crop": "Bajra",
+      "district": "Vijayapura",
+      "period": "2025-04",
+      "price": 2234.35,
+      "source": "Agmarknet official monthly report",
+      "fetched_at": "2026-12-26T14:52:10.998686+05:30"
+    },
+    {
+      "crop": "Bajra",
+      "district": "Vijayapura",
+      "period": "2025-06",
+      "price": 2341.87,
+      "source": "Agmarknet official monthly report",
+      "fetched_at": "2026-12-26T14:52:10.980706+05:30"
+    },
+    {
+      "crop": "Bajra",
+      "district": "Vijayapura",
+      "period": "2025-08",
+      "price": 2267.84,
+      "source": "Agmarknet official monthly report",
+      "fetched_at": "2026-12-26T14:52:10.942858+05:30"
+    },
+    {
+      "crop": "Bajra",
+      "district": "Vijayapura",
+      "period": "2025-10",
+      "price": 1895.29,
+      "source": "Agmarknet official monthly report",
+      "fetched_at": "2026-12-26T14:52:10.862343+05:30"
+    },
+    {
+      "crop": "Bajra",
+      "district": "Vijayapura",
+      "period": "2025-11",
+      "price": 2106.19,
+      "source": "Agmarknet official monthly report",
+      "fetched_at": "2026-12-26T14:52:11.108410+05:30"
+    },
+    {
+      "crop": "Bajra",
+      "district": "Vijayapura",
+      "period": "2025-12",
+      "price": 2193.4,
+      "source": "Agmarknet official monthly report",
+      "fetched_at": "2026-12-26T14:52:11.108410+05:30"
+    },
+    {
+      "crop": "Bajra",
+      "district": "Vijayapura",
+      "period": "2026-01",
+      "price": 2129.72,
+      "source": "Agmarknet official monthly report",
+      "fetched_at": "2026-12-26T14:52:11.049158+05:30"
+    },
+    {
+      "crop": "Bajra",
+      "district": "Vijayapura",
+      "period": "2026-02",
+      "price": 1907.88,
+      "source": "Agmarknet official monthly report",
+      "fetched_at": "2026-12-26T14:52:11.049158+05:30"
+    },
+    {
+      "crop": "Bajra",
+      "district": "Vijayapura",
+      "period": "2026-03",
+      "price": 2062.51,
+      "source": "Agmarknet official monthly report",
+      "fetched_at": "2026-12-26T14:52:10.998686+05:30"
+    },
+    {
+      "crop": "Bajra",
+      "district": "Vijayapura",
+      "period": "2026-04",
+      "price": 2193.51,
+      "source": "Agmarknet official monthly report",
+      "fetched_at": "2026-12-26T14:52:10.998686+05:30"
+    },
+    {
+      "crop": "Bajra",
+      "district": "Vijayapura",
+      "period": "2026-05",
+      "price": 2087.39,
+      "source": "Agmarknet official monthly report",
+      "fetched_at": "2026-12-26T14:52:10.980706+05:30"
+    },
+    {
+      "crop": "Bajra",
+      "district": "Vijayapura",
+      "period": "2026-06",
+      "price": 2279.56,
+      "source": "Agmarknet official monthly report",
+      "fetched_at": "2026-12-26T14:52:10.980706+05:30"
+    },
+    {
+      "crop": "Bajra",
+      "district": "Vijayapura",
+      "period": "2026-07",
+      "price": 2361.47,
+      "source": "Agmarknet official monthly report",
+      "fetched_at": "2026-12-26T14:52:10.942858+05:30"
+    },
+    {
+      "crop": "Bajra",
+      "district": "Vijayapura",
+      "period": "2026-08",
+      "price": 2615.55,
+      "source": "Agmarknet official monthly report",
+      "fetched_at": "2026-12-26T14:52:10.942858+05:30"
+    },
+    {
+      "crop": "Bajra",
+      "district": "Vijayapura",
+      "period": "2026-09",
+      "price": 2515.31,
+      "source": "Agmarknet official monthly report",
+      "fetched_at": "2026-12-26T14:52:10.862343+05:30"
+    },
+    {
+      "crop": "Bajra",
+      "district": "Vijayapura",
+      "period": "2026-10",
+      "price": 2681.9,
+      "source": "Agmarknet official monthly report",
+      "fetched_at": "2026-12-26T14:52:10.862343+05:30"
+    },
+    {
+      "crop": "Bajra",
+      "district": "Vijayapura",
+      "period": "2026-11",
+      "price": 3061.32,
+      "source": "Agmarknet official monthly report",
+      "fetched_at": "2026-12-26T14:52:10.828641+05:30"
+    },
+    {
+      "crop": "Bajra",
+      "district": "Vijayapura",
+      "period": "2026-12",
+      "price": 3154.14,
+      "source": "Agmarknet official monthly report",
+      "fetched_at": "2026-12-26T14:52:10.828641+05:30"
+    },
+    {
+      "crop": "Bajra",
+      "district": "Yadgir",
+      "period": "2025-02",
+      "price": 2390.33,
+      "source": "Agmarknet official monthly report",
+      "fetched_at": "2026-12-26T14:52:11.049158+05:30"
+    },
+    {
+      "crop": "Bajra",
+      "district": "Yadgir",
+      "period": "2025-04",
+      "price": 2291.13,
+      "source": "Agmarknet official monthly report",
+      "fetched_at": "2026-12-26T14:52:10.998686+05:30"
+    },
+    {
+      "crop": "Bajra",
+      "district": "Yadgir",
+      "period": "2025-06",
+      "price": 2325.92,
+      "source": "Agmarknet official monthly report",
+      "fetched_at": "2026-12-26T14:52:10.980706+05:30"
+    },
+    {
+      "crop": "Bajra",
+      "district": "Yadgir",
+      "period": "2025-08",
+      "price": 2591.55,
+      "source": "Agmarknet official monthly report",
+      "fetched_at": "2026-12-26T14:52:10.942858+05:30"
+    },
+    {
+      "crop": "Bajra",
+      "district": "Yadgir",
+      "period": "2025-10",
+      "price": 2348.05,
+      "source": "Agmarknet official monthly report",
+      "fetched_at": "2026-12-26T14:52:10.862343+05:30"
+    },
+    {
+      "crop": "Bajra",
+      "district": "Yadgir",
+      "period": "2025-11",
+      "price": 2248.97,
+      "source": "Agmarknet official monthly report",
+      "fetched_at": "2026-12-26T14:52:11.108410+05:30"
+    },
+    {
+      "crop": "Bajra",
+      "district": "Yadgir",
+      "period": "2025-12",
+      "price": 2341.07,
+      "source": "Agmarknet official monthly report",
+      "fetched_at": "2026-12-26T14:52:11.108410+05:30"
+    },
+    {
+      "crop": "Bajra",
+      "district": "Yadgir",
+      "period": "2026-01",
+      "price": 2484.52,
+      "source": "Agmarknet official monthly report",
+      "fetched_at": "2026-12-26T14:52:11.049158+05:30"
+    },
+    {
+      "crop": "Bajra",
+      "district": "Yadgir",
+      "period": "2026-02",
+      "price": 2230.8,
+      "source": "Agmarknet official monthly report",
+      "fetched_at": "2026-12-26T14:52:11.049158+05:30"
+    },
+    {
+      "crop": "Bajra",
+      "district": "Yadgir",
+      "period": "2026-03",
+      "price": 2212.72,
+      "source": "Agmarknet official monthly report",
+      "fetched_at": "2026-12-26T14:52:10.998686+05:30"
+    },
+    {
+      "crop": "Bajra",
+      "district": "Yadgir",
+      "period": "2026-04",
+      "price": 2081.03,
+      "source": "Agmarknet official monthly report",
+      "fetched_at": "2026-12-26T14:52:10.998686+05:30"
+    },
+    {
+      "crop": "Bajra",
+      "district": "Yadgir",
+      "period": "2026-05",
+      "price": 2132.71,
+      "source": "Agmarknet official monthly report",
+      "fetched_at": "2026-12-26T14:52:10.980706+05:30"
+    },
+    {
+      "crop": "Bajra",
+      "district": "Yadgir",
+      "period": "2026-06",
+      "price": 2329.28,
+      "source": "Agmarknet official monthly report",
+      "fetched_at": "2026-12-26T14:52:10.980706+05:30"
+    },
+    {
+      "crop": "Bajra",
+      "district": "Yadgir",
+      "period": "2026-07",
+      "price": 2521.21,
+      "source": "Agmarknet official monthly report",
+      "fetched_at": "2026-12-26T14:52:10.942858+05:30"
+    },
+    {
+      "crop": "Bajra",
+      "district": "Yadgir",
+      "period": "2026-08",
+      "price": 2516.76,
+      "source": "Agmarknet official monthly report",
+      "fetched_at": "2026-12-26T14:52:10.942858+05:30"
+    },
+    {
+      "crop": "Bajra",
+      "district": "Yadgir",
+      "period": "2026-09",
+      "price": 2452.38,
+      "source": "Agmarknet official monthly report",
+      "fetched_at": "2026-12-26T14:52:10.862343+05:30"
+    },
+    {
+      "crop": "Bajra",
+      "district": "Yadgir",
+      "period": "2026-10",
+      "price": 2773.37,
+      "source": "Agmarknet official monthly report",
+      "fetched_at": "2026-12-26T14:52:10.862343+05:30"
+    },
+    {
+      "crop": "Bajra",
+      "district": "Yadgir",
+      "period": "2026-11",
+      "price": 3237.81,
+      "source": "Agmarknet official monthly report",
+      "fetched_at": "2026-12-26T14:52:10.828641+05:30"
+    },
+    {
+      "crop": "Bajra",
+      "district": "Yadgir",
+      "period": "2026-12",
+      "price": 2706.0,
+      "source": "Agmarknet official monthly report",
+      "fetched_at": "2026-12-26T14:52:10.828641+05:30"
+    },
+    {
+      "crop": "Cotton",
+      "district": "Bagalkot",
+      "period": "2026-01",
+      "price": 6500.0,
+      "source": "Agmarknet official monthly report",
+      "fetched_at": "2026-12-26T14:52:11.817513+05:30"
+    },
+    {
+      "crop": "Cotton",
+      "district": "Bagalkot",
+      "period": "2026-03",
+      "price": 6700.0,
+      "source": "Agmarknet official monthly report",
+      "fetched_at": "2026-12-26T14:52:12.446430+05:30"
+    },
+    {
+      "crop": "Cotton",
+      "district": "Bagalkot",
+      "period": "2026-07",
+      "price": 8722.73,
+      "source": "Agmarknet official monthly report",
+      "fetched_at": "2026-12-26T14:52:11.698271+05:30"
+    },
+    {
+      "crop": "Cotton",
+      "district": "Bagalkot",
+      "period": "2026-08",
+      "price": 8807.38,
+      "source": "Agmarknet official monthly report",
+      "fetched_at": "2026-12-26T14:52:11.698271+05:30"
+    },
+    {
+      "crop": "Cotton",
+      "district": "Bagalkot",
+      "period": "2026-09",
+      "price": 9266.67,
+      "source": "Agmarknet official monthly report",
+      "fetched_at": "2026-12-26T14:52:11.631756+05:30"
+    },
+    {
+      "crop": "Cotton",
+      "district": "Bagalkot",
+      "period": "2026-10",
+      "price": 9000.0,
+      "source": "Agmarknet official monthly report",
+      "fetched_at": "2026-12-26T14:52:11.631756+05:30"
+    },
+    {
+      "crop": "Cotton",
+      "district": "Bagalkot",
+      "period": "2026-12",
+      "price": 9000.0,
+      "source": "Agmarknet official monthly report",
+      "fetched_at": "2026-12-26T14:52:11.639725+05:30"
+    },
+    {
+      "crop": "Cotton",
+      "district": "Ballari",
+      "period": "2025-02",
+      "price": 7272.75,
+      "source": "Agmarknet official monthly report",
+      "fetched_at": "2026-12-26T14:52:11.817513+05:30"
+    },
+    {
+      "crop": "Cotton",
+      "district": "Ballari",
+      "period": "2025-04",
+      "price": 6895.0,
+      "source": "Agmarknet official monthly report",
+      "fetched_at": "2026-12-26T14:52:12.446430+05:30"
+    },
+    {
+      "crop": "Cotton",
+      "district": "Ballari",
+      "period": "2025-10",
+      "price": 7100.0,
+      "source": "Agmarknet official monthly report",
+      "fetched_at": "2026-12-26T14:52:11.631756+05:30"
+    },
+    {
+      "crop": "Cotton",
+      "district": "Ballari",
+      "period": "2025-12",
+      "price": 7853.08,
+      "source": "Agmarknet official monthly report",
+      "fetched_at": "2026-12-26T14:52:11.639725+05:30"
+    },
+    {
+      "crop": "Cotton",
+      "district": "Ballari",
+      "period": "2026-01",
+      "price": 7000.0,
+      "source": "Agmarknet official monthly report",
+      "fetched_at": "2026-12-26T14:52:11.817513+05:30"
+    },
+    {
+      "crop": "Cotton",
+      "district": "Ballari",
+      "period": "2026-03",
+      "price": 7872.0,
+      "source": "Agmarknet official monthly report",
+      "fetched_at": "2026-12-26T14:52:12.446430+05:30"
+    },
+    {
+      "crop": "Cotton",
+      "district": "Ballari",
+      "period": "2026-09",
+      "price": 9800.0,
+      "source": "Agmarknet official monthly report",
+      "fetched_at": "2026-12-26T14:52:11.631756+05:30"
+    },
+    {
+      "crop": "Cotton",
+      "district": "Ballari",
+      "period": "2026-10",
+      "price": 7670.98,
+      "source": "Agmarknet official monthly report",
+      "fetched_at": "2026-12-26T14:52:11.631756+05:30"
+    },
+    {
+      "crop": "Cotton",
+      "district": "Ballari",
+      "period": "2026-11",
+      "price": 8819.0,
+      "source": "Agmarknet official monthly report",
+      "fetched_at": "2026-12-26T14:52:11.639725+05:30"
+    },
+    {
+      "crop": "Cotton",
+      "district": "Ballari",
+      "period": "2026-12",
+      "price": 8815.12,
+      "source": "Agmarknet official monthly report",
+      "fetched_at": "2026-12-26T14:52:11.639725+05:30"
+    },
+    {
+      "crop": "Cotton",
+      "district": "Belagavi",
+      "period": "2025-02",
+      "price": 7078.84,
+      "source": "Agmarknet official monthly report",
+      "fetched_at": "2026-12-26T14:52:11.817513+05:30"
+    },
+    {
+      "crop": "Cotton",
+      "district": "Belagavi",
+      "period": "2025-04",
+      "price": 6740.47,
+      "source": "Agmarknet official monthly report",
+      "fetched_at": "2026-12-26T14:52:12.446430+05:30"
+    },
+    {
+      "crop": "Cotton",
+      "district": "Belagavi",
+      "period": "2025-06",
+      "price": 7394.44,
+      "source": "Agmarknet official monthly report",
+      "fetched_at": "2026-12-26T14:52:11.727462+05:30"
+    },
+    {
+      "crop": "Cotton",
+      "district": "Belagavi",
+      "period": "2025-08",
+      "price": 7471.87,
+      "source": "Agmarknet official monthly report",
+      "fetched_at": "2026-12-26T14:52:11.698271+05:30"
+    },
+    {
+      "crop": "Cotton",
+      "district": "Belagavi",
+      "period": "2025-10",
+      "price": 7136.8,
+      "source": "Agmarknet official monthly report",
+      "fetched_at": "2026-12-26T14:52:11.631756+05:30"
+    },
+    {
+      "crop": "Cotton",
+      "district": "Belagavi",
+      "period": "2025-12",
+      "price": 7600.68,
+      "source": "Agmarknet official monthly report",
+      "fetched_at": "2026-12-26T14:52:11.639725+05:30"
+    },
+    {
+      "crop": "Cotton",
+      "district": "Belagavi",
+      "period": "2026-01",
+      "price": 7682.26,
+      "source": "Agmarknet official monthly report",
+      "fetched_at": "2026-12-26T14:52:11.817513+05:30"
+    },
+    {
+      "crop": "Cotton",
+      "district": "Belagavi",
+      "period": "2026-02",
+      "price": 7750.67,
+      "source": "Agmarknet official monthly report",
+      "fetched_at": "2026-12-26T14:52:11.817513+05:30"
+    },
+    {
+      "crop": "Cotton",
+      "district": "Belagavi",
+      "period": "2026-03",
+      "price": 7255.67,
+      "source": "Agmarknet official monthly report",
+      "fetched_at": "2026-12-26T14:52:12.446430+05:30"
+    },
+    {
+      "crop": "Cotton",
+      "district": "Belagavi",
+      "period": "2026-04",
+      "price": 7119.99,
+      "source": "Agmarknet official monthly report",
+      "fetched_at": "2026-12-26T14:52:12.446430+05:30"
+    },
+    {
+      "crop": "Cotton",
+      "district": "Belagavi",
+      "period": "2026-05",
+      "price": 7430.05,
+      "source": "Agmarknet official monthly report",
+      "fetched_at": "2026-12-26T14:52:11.727462+05:30"
+    },
+    {
+      "crop": "Cotton",
+      "district": "Belagavi",
+      "period": "2026-06",
+      "price": 8333.41,
+      "source": "Agmarknet official monthly report",
+      "fetched_at": "2026-12-26T14:52:11.727462+05:30"
+    },
+    {
+      "crop": "Cotton",
+      "district": "Belagavi",
+      "period": "2026-07",
+      "price": 8853.01,
+      "source": "Agmarknet official monthly report",
+      "fetched_at": "2026-12-26T14:52:11.698271+05:30"
+    },
+    {
+      "crop": "Cotton",
+      "district": "Belagavi",
+      "period": "2026-08",
+      "price": 9372.31,
+      "source": "Agmarknet official monthly report",
+      "fetched_at": "2026-12-26T14:52:11.698271+05:30"
+    },
+    {
+      "crop": "Cotton",
+      "district": "Belagavi",
+      "period": "2026-09",
+      "price": 9326.88,
+      "source": "Agmarknet official monthly report",
+      "fetched_at": "2026-12-26T14:52:11.631756+05:30"
+    },
+    {
+      "crop": "Cotton",
+      "district": "Belagavi",
+      "period": "2026-10",
+      "price": 9510.21,
+      "source": "Agmarknet official monthly report",
+      "fetched_at": "2026-12-26T14:52:11.631756+05:30"
+    },
+    {
+      "crop": "Cotton",
+      "district": "Belagavi",
+      "period": "2026-11",
+      "price": 9957.35,
+      "source": "Agmarknet official monthly report",
+      "fetched_at": "2026-12-26T14:52:11.639725+05:30"
+    },
+    {
+      "crop": "Cotton",
+      "district": "Belagavi",
+      "period": "2026-12",
+      "price": 9954.39,
+      "source": "Agmarknet official monthly report",
+      "fetched_at": "2026-12-26T14:52:11.639725+05:30"
+    },
+    {
+      "crop": "Cotton",
+      "district": "Bidar",
+      "period": "2025-04",
+      "price": 7393.13,
+      "source": "Agmarknet official monthly report",
+      "fetched_at": "2026-12-26T14:52:12.446430+05:30"
+    },
+    {
+      "crop": "Cotton",
+      "district": "Chamarajanagar",
+      "period": "2025-02",
+      "price": 7000.0,
+      "source": "Agmarknet official monthly report",
+      "fetched_at": "2026-12-26T14:52:11.817513+05:30"
+    },
+    {
+      "crop": "Cotton",
+      "district": "Chamarajanagar",
+      "period": "2025-04",
+      "price": 7204.92,
+      "source": "Agmarknet official monthly report",
+      "fetched_at": "2026-12-26T14:52:12.446430+05:30"
+    },
+    {
+      "crop": "Cotton",
+      "district": "Chamarajanagar",
+      "period": "2025-08",
+      "price": 9027.0,
+      "source": "Agmarknet official monthly report",
+      "fetched_at": "2026-12-26T14:52:11.698271+05:30"
+    },
+    {
+      "crop": "Cotton",
+      "district": "Chamarajanagar",
+      "period": "2025-10",
+      "price": 7902.98,
+      "source": "Agmarknet official monthly report",
+      "fetched_at": "2026-12-26T14:52:11.631756+05:30"
+    },
+    {
+      "crop": "Cotton",
+      "district": "Chamarajanagar",
+      "period": "2026-02",
+      "price": 7200.0,
+      "source": "Agmarknet official monthly report",
+      "fetched_at": "2026-12-26T14:52:11.817513+05:30"
+    },
+    {
+      "crop": "Cotton",
+      "district": "Chamarajanagar",
+      "period": "2026-03",
+      "price": 5100.0,
+      "source": "Agmarknet official monthly report",
+      "fetched_at": "2026-12-26T14:52:12.446430+05:30"
+    },
+    {
+      "crop": "Cotton",
+      "district": "Chamarajanagar",
+      "period": "2026-09",
+      "price": 11900.0,
+      "source": "Agmarknet official monthly report",
+      "fetched_at": "2026-12-26T14:52:11.631756+05:30"
+    },
+    {
+      "crop": "Cotton",
+      "district": "Chamarajanagar",
+      "period": "2026-10",
+      "price": 12000.0,
+      "source": "Agmarknet official monthly report",
+      "fetched_at": "2026-12-26T14:52:11.631756+05:30"
+    },
+    {
+      "crop": "Cotton",
+      "district": "Chikkamagaluru",
+      "period": "2025-06",
+      "price": 7890.0,
+      "source": "Agmarknet official monthly report",
+      "fetched_at": "2026-12-26T14:52:11.727462+05:30"
+    },
+    {
+      "crop": "Cotton",
+      "district": "Chikkamagaluru",
+      "period": "2025-10",
+      "price": 8521.89,
+      "source": "Agmarknet official monthly report",
+      "fetched_at": "2026-12-26T14:52:11.631756+05:30"
+    },
+    {
+      "crop": "Cotton",
+      "district": "Chikkamagaluru",
+      "period": "2026-03",
+      "price": 10289.0,
+      "source": "Agmarknet official monthly report",
+      "fetched_at": "2026-12-26T14:52:12.446430+05:30"
+    },
+    {
+      "crop": "Cotton",
+      "district": "Chikkamagaluru",
+      "period": "2026-09",
+      "price": 9750.0,
+      "source": "Agmarknet official monthly report",
+      "fetched_at": "2026-12-26T14:52:11.631756+05:30"
+    },
+    {
+      "crop": "Cotton",
+      "district": "Chikkamagaluru",
+      "period": "2026-10",
+      "price": 9483.87,
+      "source": "Agmarknet official monthly report",
+      "fetched_at": "2026-12-26T14:52:11.631756+05:30"
+    },
+    {
+      "crop": "Cotton",
+      "district": "Chitradurga",
+      "period": "2025-02",
+      "price": 6086.9,
+      "source": "Agmarknet official monthly report",
+      "fetched_at": "2026-12-26T14:52:11.817513+05:30"
+    },
+    {
+      "crop": "Cotton",
+      "district": "Chitradurga",
+      "period": "2025-04",
+      "price": 6317.03,
+      "source": "Agmarknet official monthly report",
+      "fetched_at": "2026-12-26T14:52:12.446430+05:30"
+    },
+    {
+      "crop": "Cotton",
+      "district": "Chitradurga",
+      "period": "2025-06",
+      "price": 6290.96,
+      "source": "Agmarknet official monthly report",
+      "fetched_at": "2026-12-26T14:52:11.727462+05:30"
+    },
+    {
+      "crop": "Cotton",
+      "district": "Chitradurga",
+      "period": "2025-08",
+      "price": 8004.4,
+      "source": "Agmarknet official monthly report",
+      "fetched_at": "2026-12-26T14:52:11.698271+05:30"
+    },
+    {
+      "crop": "Cotton",
+      "district": "Chitradurga",
+      "period": "2025-10",
+      "price": 8123.83,
+      "source": "Agmarknet official monthly report",
+      "fetched_at": "2026-12-26T14:52:11.631756+05:30"
+    },
+    {
+      "crop": "Cotton",
+      "district": "Chitradurga",
+      "period": "2025-12",
+      "price": 7576.93,
+      "source": "Agmarknet official monthly report",
+      "fetched_at": "2026-12-26T14:52:11.639725+05:30"
+    },
+    {
+      "crop": "Cotton",
+      "district": "Chitradurga",
+      "period": "2026-01",
+      "price": 7095.83,
+      "source": "Agmarknet official monthly report",
+      "fetched_at": "2026-12-26T14:52:11.817513+05:30"
+    },
+    {
+      "crop": "Cotton",
+      "district": "Chitradurga",
+      "period": "2026-02",
+      "price": 6807.94,
+      "source": "Agmarknet official monthly report",
+      "fetched_at": "2026-12-26T14:52:11.817513+05:30"
+    },
+    {
+      "crop": "Cotton",
+      "district": "Chitradurga",
+      "period": "2026-03",
+      "price": 7065.75,
+      "source": "Agmarknet official monthly report",
+      "fetched_at": "2026-12-26T14:52:12.446430+05:30"
+    },
+    {
+      "crop": "Cotton",
+      "district": "Chitradurga",
+      "period": "2026-04",
+      "price": 7521.76,
+      "source": "Agmarknet official monthly report",
+      "fetched_at": "2026-12-26T14:52:12.446430+05:30"
+    },
+    {
+      "crop": "Cotton",
+      "district": "Chitradurga",
+      "period": "2026-05",
+      "price": 8891.11,
+      "source": "Agmarknet official monthly report",
+      "fetched_at": "2026-12-26T14:52:11.727462+05:30"
+    },
+    {
+      "crop": "Cotton",
+      "district": "Chitradurga",
+      "period": "2026-06",
+      "price": 8549.91,
+      "source": "Agmarknet official monthly report",
+      "fetched_at": "2026-12-26T14:52:11.727462+05:30"
+    },
+    {
+      "crop": "Cotton",
+      "district": "Chitradurga",
+      "period": "2026-07",
+      "price": 9909.39,
+      "source": "Agmarknet official monthly report",
+      "fetched_at": "2026-12-26T14:52:11.698271+05:30"
+    },
+    {
+      "crop": "Cotton",
+      "district": "Chitradurga",
+      "period": "2026-08",
+      "price": 10573.97,
+      "source": "Agmarknet official monthly report",
+      "fetched_at": "2026-12-26T14:52:11.698271+05:30"
+    },
+    {
+      "crop": "Cotton",
+      "district": "Chitradurga",
+      "period": "2026-09",
+      "price": 10490.55,
+      "source": "Agmarknet official monthly report",
+      "fetched_at": "2026-12-26T14:52:11.631756+05:30"
+    },
+    {
+      "crop": "Cotton",
+      "district": "Chitradurga",
+      "period": "2026-10",
+      "price": 10176.53,
+      "source": "Agmarknet official monthly report",
+      "fetched_at": "2026-12-26T14:52:11.631756+05:30"
+    },
+    {
+      "crop": "Cotton",
+      "district": "Chitradurga",
+      "period": "2026-11",
+      "price": 10776.58,
+      "source": "Agmarknet official monthly report",
+      "fetched_at": "2026-12-26T14:52:11.639725+05:30"
+    },
+    {
+      "crop": "Cotton",
+      "district": "Chitradurga",
+      "period": "2026-12",
+      "price": 9969.1,
+      "source": "Agmarknet official monthly report",
+      "fetched_at": "2026-12-26T14:52:11.639725+05:30"
+    },
+    {
+      "crop": "Cotton",
+      "district": "Davanagere",
+      "period": "2025-04",
+      "price": 6736.0,
+      "source": "Agmarknet official monthly report",
+      "fetched_at": "2026-12-26T14:52:12.446430+05:30"
+    },
+    {
+      "crop": "Cotton",
+      "district": "Davanagere",
+      "period": "2025-08",
+      "price": 7279.5,
+      "source": "Agmarknet official monthly report",
+      "fetched_at": "2026-12-26T14:52:11.698271+05:30"
+    },
+    {
+      "crop": "Cotton",
+      "district": "Davanagere",
+      "period": "2025-10",
+      "price": 6502.59,
+      "source": "Agmarknet official monthly report",
+      "fetched_at": "2026-12-26T14:52:11.631756+05:30"
+    },
+    {
+      "crop": "Cotton",
+      "district": "Davanagere",
+      "period": "2025-12",
+      "price": 7178.04,
+      "source": "Agmarknet official monthly report",
+      "fetched_at": "2026-12-26T14:52:11.639725+05:30"
+    },
+    {
+      "crop": "Cotton",
+      "district": "Davanagere",
+      "period": "2026-01",
+      "price": 7200.0,
+      "source": "Agmarknet official monthly report",
+      "fetched_at": "2026-12-26T14:52:11.817513+05:30"
+    },
+    {
+      "crop": "Cotton",
+      "district": "Davanagere",
+      "period": "2026-02",
+      "price": 7200.02,
+      "source": "Agmarknet official monthly report",
+      "fetched_at": "2026-12-26T14:52:11.817513+05:30"
+    },
+    {
+      "crop": "Cotton",
+      "district": "Davanagere",
+      "period": "2026-03",
+      "price": 6110.0,
+      "source": "Agmarknet official monthly report",
+      "fetched_at": "2026-12-26T14:52:12.446430+05:30"
+    },
+    {
+      "crop": "Cotton",
+      "district": "Davanagere",
+      "period": "2026-04",
+      "price": 6509.0,
+      "source": "Agmarknet official monthly report",
+      "fetched_at": "2026-12-26T14:52:12.446430+05:30"
+    },
+    {
+      "crop": "Cotton",
+      "district": "Davanagere",
+      "period": "2026-08",
+      "price": 8548.29,
+      "source": "Agmarknet official monthly report",
+      "fetched_at": "2026-12-26T14:52:11.698271+05:30"
+    },
+    {
+      "crop": "Cotton",
+      "district": "Dharwad",
+      "period": "2025-02",
+      "price": 7300.89,
+      "source": "Agmarknet official monthly report",
+      "fetched_at": "2026-12-26T14:52:11.817513+05:30"
+    },
+    {
+      "crop": "Cotton",
+      "district": "Dharwad",
+      "period": "2025-04",
+      "price": 6771.94,
+      "source": "Agmarknet official monthly report",
+      "fetched_at": "2026-12-26T14:52:12.446430+05:30"
+    },
+    {
+      "crop": "Cotton",
+      "district": "Dharwad",
+      "period": "2025-06",
+      "price": 6809.86,
+      "source": "Agmarknet official monthly report",
+      "fetched_at": "2026-12-26T14:52:11.727462+05:30"
+    },
+    {
+      "crop": "Cotton",
+      "district": "Dharwad",
+      "period": "2025-08",
+      "price": 6092.01,
+      "source": "Agmarknet official monthly report",
+      "fetched_at": "2026-12-26T14:52:11.698271+05:30"
+    },
+    {
+      "crop": "Cotton",
+      "district": "Dharwad",
+      "period": "2025-10",
+      "price": 6975.79,
+      "source": "Agmarknet official monthly report",
+      "fetched_at": "2026-12-26T14:52:11.631756+05:30"
+    },
+    {
+      "crop": "Cotton",
+      "district": "Dharwad",
+      "period": "2025-12",
+      "price": 7875.29,
+      "source": "Agmarknet official monthly report",
+      "fetched_at": "2026-12-26T14:52:11.639725+05:30"
+    },
+    {
+      "crop": "Cotton",
+      "district": "Dharwad",
+      "period": "2026-01",
+      "price": 7941.5,
+      "source": "Agmarknet official monthly report",
+      "fetched_at": "2026-12-26T14:52:11.817513+05:30"
+    },
+    {
+      "crop": "Cotton",
+      "district": "Dharwad",
+      "period": "2026-02",
+      "price": 8006.9,
+      "source": "Agmarknet official monthly report",
+      "fetched_at": "2026-12-26T14:52:11.817513+05:30"
+    },
+    {
+      "crop": "Cotton",
+      "district": "Dharwad",
+      "period": "2026-03",
+      "price": 7338.3,
+      "source": "Agmarknet official monthly report",
+      "fetched_at": "2026-12-26T14:52:12.446430+05:30"
+    },
+    {
+      "crop": "Cotton",
+      "district": "Dharwad",
+      "period": "2026-04",
+      "price": 7617.77,
+      "source": "Agmarknet official monthly report",
+      "fetched_at": "2026-12-26T14:52:12.446430+05:30"
+    },
+    {
+      "crop": "Cotton",
+      "district": "Dharwad",
+      "period": "2026-05",
+      "price": 6821.89,
+      "source": "Agmarknet official monthly report",
+      "fetched_at": "2026-12-26T14:52:11.727462+05:30"
+    },
+    {
+      "crop": "Cotton",
+      "district": "Dharwad",
+      "period": "2026-06",
+      "price": 8627.54,
+      "source": "Agmarknet official monthly report",
+      "fetched_at": "2026-12-26T14:52:11.727462+05:30"
+    },
+    {
+      "crop": "Cotton",
+      "district": "Dharwad",
+      "period": "2026-07",
+      "price": 9861.42,
+      "source": "Agmarknet official monthly report",
+      "fetched_at": "2026-12-26T14:52:11.698271+05:30"
+    },
+    {
+      "crop": "Cotton",
+      "district": "Dharwad",
+      "period": "2026-08",
+      "price": 10843.46,
+      "source": "Agmarknet official monthly report",
+      "fetched_at": "2026-12-26T14:52:11.698271+05:30"
+    },
+    {
+      "crop": "Cotton",
+      "district": "Dharwad",
+      "period": "2026-09",
+      "price": 9674.49,
+      "source": "Agmarknet official monthly report",
+      "fetched_at": "2026-12-26T14:52:11.631756+05:30"
+    },
+    {
+      "crop": "Cotton",
+      "district": "Dharwad",
+      "period": "2026-10",
+      "price": 9864.05,
+      "source": "Agmarknet official monthly report",
+      "fetched_at": "2026-12-26T14:52:11.631756+05:30"
+    },
+    {
+      "crop": "Cotton",
+      "district": "Dharwad",
+      "period": "2026-11",
+      "price": 11293.88,
+      "source": "Agmarknet official monthly report",
+      "fetched_at": "2026-12-26T14:52:11.639725+05:30"
+    },
+    {
+      "crop": "Cotton",
+      "district": "Dharwad",
+      "period": "2026-12",
+      "price": 11860.22,
+      "source": "Agmarknet official monthly report",
+      "fetched_at": "2026-12-26T14:52:11.639725+05:30"
+    },
+    {
+      "crop": "Cotton",
+      "district": "Gadag",
+      "period": "2025-02",
+      "price": 7066.78,
+      "source": "Agmarknet official monthly report",
+      "fetched_at": "2026-12-26T14:52:11.817513+05:30"
+    },
+    {
+      "crop": "Cotton",
+      "district": "Gadag",
+      "period": "2025-04",
+      "price": 6685.6,
+      "source": "Agmarknet official monthly report",
+      "fetched_at": "2026-12-26T14:52:12.446430+05:30"
+    },
+    {
+      "crop": "Cotton",
+      "district": "Gadag",
+      "period": "2025-06",
+      "price": 7898.96,
+      "source": "Agmarknet official monthly report",
+      "fetched_at": "2026-12-26T14:52:11.727462+05:30"
+    },
+    {
+      "crop": "Cotton",
+      "district": "Gadag",
+      "period": "2025-08",
+      "price": 8441.07,
+      "source": "Agmarknet official monthly report",
+      "fetched_at": "2026-12-26T14:52:11.698271+05:30"
+    },
+    {
+      "crop": "Cotton",
+      "district": "Gadag",
+      "period": "2025-10",
+      "price": 7146.73,
+      "source": "Agmarknet official monthly report",
+      "fetched_at": "2026-12-26T14:52:11.631756+05:30"
+    },
+    {
+      "crop": "Cotton",
+      "district": "Gadag",
+      "period": "2025-12",
+      "price": 7265.53,
+      "source": "Agmarknet official monthly report",
+      "fetched_at": "2026-12-26T14:52:11.639725+05:30"
+    },
+    {
+      "crop": "Cotton",
+      "district": "Gadag",
+      "period": "2026-01",
+      "price": 10962.8,
+      "source": "Agmarknet official monthly report",
+      "fetched_at": "2026-12-26T14:52:11.817513+05:30"
+    },
+    {
+      "crop": "Cotton",
+      "district": "Gadag",
+      "period": "2026-02",
+      "price": 6865.5,
+      "source": "Agmarknet official monthly report",
+      "fetched_at": "2026-12-26T14:52:11.817513+05:30"
+    },
+    {
+      "crop": "Cotton",
+      "district": "Gadag",
+      "period": "2026-03",
+      "price": 7032.21,
+      "source": "Agmarknet official monthly report",
+      "fetched_at": "2026-12-26T14:52:12.446430+05:30"
+    },
+    {
+      "crop": "Cotton",
+      "district": "Gadag",
+      "period": "2026-04",
+      "price": 7276.47,
+      "source": "Agmarknet official monthly report",
+      "fetched_at": "2026-12-26T14:52:12.446430+05:30"
+    },
+    {
+      "crop": "Cotton",
+      "district": "Gadag",
+      "period": "2026-05",
+      "price": 7417.56,
+      "source": "Agmarknet official monthly report",
+      "fetched_at": "2026-12-26T14:52:11.727462+05:30"
+    },
+    {
+      "crop": "Cotton",
+      "district": "Gadag",
+      "period": "2026-06",
+      "price": 7646.08,
+      "source": "Agmarknet official monthly report",
+      "fetched_at": "2026-12-26T14:52:11.727462+05:30"
+    },
+    {
+      "crop": "Cotton",
+      "district": "Gadag",
+      "period": "2026-07",
+      "price": 8508.28,
+      "source": "Agmarknet official monthly report",
+      "fetched_at": "2026-12-26T14:52:11.698271+05:30"
+    },
+    {
+      "crop": "Cotton",
+      "district": "Gadag",
+      "period": "2026-08",
+      "price": 9028.94,
+      "source": "Agmarknet official monthly report",
+      "fetched_at": "2026-12-26T14:52:11.698271+05:30"
+    },
+    {
+      "crop": "Cotton",
+      "district": "Gadag",
+      "period": "2026-09",
+      "price": 9238.84,
+      "source": "Agmarknet official monthly report",
+      "fetched_at": "2026-12-26T14:52:11.631756+05:30"
+    },
+    {
+      "crop": "Cotton",
+      "district": "Gadag",
+      "period": "2026-10",
+      "price": 9256.51,
+      "source": "Agmarknet official monthly report",
+      "fetched_at": "2026-12-26T14:52:11.631756+05:30"
+    },
+    {
+      "crop": "Cotton",
+      "district": "Gadag",
+      "period": "2026-11",
+      "price": 9449.23,
+      "source": "Agmarknet official monthly report",
+      "fetched_at": "2026-12-26T14:52:11.639725+05:30"
+    },
+    {
+      "crop": "Cotton",
+      "district": "Gadag",
+      "period": "2026-12",
+      "price": 9517.67,
+      "source": "Agmarknet official monthly report",
+      "fetched_at": "2026-12-26T14:52:11.639725+05:30"
+    },
+    {
+      "crop": "Cotton",
+      "district": "Hassan",
+      "period": "2025-04",
+      "price": 10204.58,
+      "source": "Agmarknet official monthly report",
+      "fetched_at": "2026-12-26T14:52:12.446430+05:30"
+    },
+    {
+      "crop": "Cotton",
+      "district": "Hassan",
+      "period": "2025-06",
+      "price": 7905.88,
+      "source": "Agmarknet official monthly report",
+      "fetched_at": "2026-12-26T14:52:11.727462+05:30"
+    },
+    {
+      "crop": "Cotton",
+      "district": "Hassan",
+      "period": "2025-10",
+      "price": 8110.07,
+      "source": "Agmarknet official monthly report",
+      "fetched_at": "2026-12-26T14:52:11.631756+05:30"
+    },
+    {
+      "crop": "Cotton",
+      "district": "Hassan",
+      "period": "2025-12",
+      "price": 8712.63,
+      "source": "Agmarknet official monthly report",
+      "fetched_at": "2026-12-26T14:52:11.639725+05:30"
+    },
+    {
+      "crop": "Cotton",
+      "district": "Hassan",
+      "period": "2026-01",
+      "price": 8338.91,
+      "source": "Agmarknet official monthly report",
+      "fetched_at": "2026-12-26T14:52:11.817513+05:30"
+    },
+    {
+      "crop": "Cotton",
+      "district": "Hassan",
+      "period": "2026-02",
+      "price": 9000.0,
+      "source": "Agmarknet official monthly report",
+      "fetched_at": "2026-12-26T14:52:11.817513+05:30"
+    },
+    {
+      "crop": "Cotton",
+      "district": "Hassan",
+      "period": "2026-05",
+      "price": 8102.97,
+      "source": "Agmarknet official monthly report",
+      "fetched_at": "2026-12-26T14:52:11.727462+05:30"
+    },
+    {
+      "crop": "Cotton",
+      "district": "Hassan",
+      "period": "2026-09",
+      "price": 10507.12,
+      "source": "Agmarknet official monthly report",
+      "fetched_at": "2026-12-26T14:52:11.631756+05:30"
+    },
+    {
+      "crop": "Cotton",
+      "district": "Hassan",
+      "period": "2026-10",
+      "price": 10694.76,
+      "source": "Agmarknet official monthly report",
+      "fetched_at": "2026-12-26T14:52:11.631756+05:30"
+    },
+    {
+      "crop": "Cotton",
+      "district": "Hassan",
+      "period": "2026-11",
+      "price": 11053.01,
+      "source": "Agmarknet official monthly report",
+      "fetched_at": "2026-12-26T14:52:11.639725+05:30"
+    },
+    {
+      "crop": "Cotton",
+      "district": "Hassan",
+      "period": "2026-12",
+      "price": 13509.09,
+      "source": "Agmarknet official monthly report",
+      "fetched_at": "2026-12-26T14:52:11.639725+05:30"
+    },
+    {
+      "crop": "Cotton",
+      "district": "Haveri",
+      "period": "2025-02",
+      "price": 7254.86,
+      "source": "Agmarknet official monthly report",
+      "fetched_at": "2026-12-26T14:52:11.817513+05:30"
+    },
+    {
+      "crop": "Cotton",
+      "district": "Haveri",
+      "period": "2025-04",
+      "price": 6686.31,
+      "source": "Agmarknet official monthly report",
+      "fetched_at": "2026-12-26T14:52:12.446430+05:30"
+    },
+    {
+      "crop": "Cotton",
+      "district": "Haveri",
+      "period": "2025-06",
+      "price": 6645.04,
+      "source": "Agmarknet official monthly report",
+      "fetched_at": "2026-12-26T14:52:11.727462+05:30"
+    },
+    {
+      "crop": "Cotton",
+      "district": "Haveri",
+      "period": "2025-08",
+      "price": 7866.81,
+      "source": "Agmarknet official monthly report",
+      "fetched_at": "2026-12-26T14:52:11.698271+05:30"
+    },
+    {
+      "crop": "Cotton",
+      "district": "Haveri",
+      "period": "2025-10",
+      "price": 6931.68,
+      "source": "Agmarknet official monthly report",
+      "fetched_at": "2026-12-26T14:52:11.631756+05:30"
+    },
+    {
+      "crop": "Cotton",
+      "district": "Haveri",
+      "period": "2025-12",
+      "price": 7412.14,
+      "source": "Agmarknet official monthly report",
+      "fetched_at": "2026-12-26T14:52:11.639725+05:30"
+    },
+    {
+      "crop": "Cotton",
+      "district": "Haveri",
+      "period": "2026-01",
+      "price": 7413.91,
+      "source": "Agmarknet official monthly report",
+      "fetched_at": "2026-12-26T14:52:11.817513+05:30"
+    },
+    {
+      "crop": "Cotton",
+      "district": "Haveri",
+      "period": "2026-02",
+      "price": 7382.06,
+      "source": "Agmarknet official monthly report",
+      "fetched_at": "2026-12-26T14:52:11.817513+05:30"
+    },
+    {
+      "crop": "Cotton",
+      "district": "Haveri",
+      "period": "2026-03",
+      "price": 7841.83,
+      "source": "Agmarknet official monthly report",
+      "fetched_at": "2026-12-26T14:52:12.446430+05:30"
+    },
+    {
+      "crop": "Cotton",
+      "district": "Haveri",
+      "period": "2026-04",
+      "price": 7012.87,
+      "source": "Agmarknet official monthly report",
+      "fetched_at": "2026-12-26T14:52:12.446430+05:30"
+    },
+    {
+      "crop": "Cotton",
+      "district": "Haveri",
+      "period": "2026-05",
+      "price": 6828.44,
+      "source": "Agmarknet official monthly report",
+      "fetched_at": "2026-12-26T14:52:11.727462+05:30"
+    },
+    {
+      "crop": "Cotton",
+      "district": "Haveri",
+      "period": "2026-06",
+      "price": 7155.9,
+      "source": "Agmarknet official monthly report",
+      "fetched_at": "2026-12-26T14:52:11.727462+05:30"
+    },
+    {
+      "crop": "Cotton",
+      "district": "Haveri",
+      "period": "2026-07",
+      "price": 8796.03,
+      "source": "Agmarknet official monthly report",
+      "fetched_at": "2026-12-26T14:52:11.698271+05:30"
+    },
+    {
+      "crop": "Cotton",
+      "district": "Haveri",
+      "period": "2026-08",
+      "price": 8619.56,
+      "source": "Agmarknet official monthly report",
+      "fetched_at": "2026-12-26T14:52:11.698271+05:30"
+    },
+    {
+      "crop": "Cotton",
+      "district": "Haveri",
+      "period": "2026-09",
+      "price": 9112.03,
+      "source": "Agmarknet official monthly report",
+      "fetched_at": "2026-12-26T14:52:11.631756+05:30"
+    },
+    {
+      "crop": "Cotton",
+      "district": "Haveri",
+      "period": "2026-10",
+      "price": 9278.95,
+      "source": "Agmarknet official monthly report",
+      "fetched_at": "2026-12-26T14:52:11.631756+05:30"
+    },
+    {
+      "crop": "Cotton",
+      "district": "Haveri",
+      "period": "2026-11",
+      "price": 9368.87,
+      "source": "Agmarknet official monthly report",
+      "fetched_at": "2026-12-26T14:52:11.639725+05:30"
+    },
+    {
+      "crop": "Cotton",
+      "district": "Haveri",
+      "period": "2026-12",
+      "price": 9367.24,
+      "source": "Agmarknet official monthly report",
+      "fetched_at": "2026-12-26T14:52:11.639725+05:30"
+    },
+    {
+      "crop": "Cotton",
+      "district": "Kalaburagi",
+      "period": "2025-02",
+      "price": 6883.62,
+      "source": "Agmarknet official monthly report",
+      "fetched_at": "2026-12-26T14:52:11.817513+05:30"
+    },
+    {
+      "crop": "Cotton",
+      "district": "Kalaburagi",
+      "period": "2025-04",
+      "price": 6957.2,
+      "source": "Agmarknet official monthly report",
+      "fetched_at": "2026-12-26T14:52:12.446430+05:30"
+    },
+    {
+      "crop": "Cotton",
+      "district": "Kalaburagi",
+      "period": "2025-06",
+      "price": 7251.86,
+      "source": "Agmarknet official monthly report",
+      "fetched_at": "2026-12-26T14:52:11.727462+05:30"
+    },
+    {
+      "crop": "Cotton",
+      "district": "Kalaburagi",
+      "period": "2025-08",
+      "price": 7409.05,
+      "source": "Agmarknet official monthly report",
+      "fetched_at": "2026-12-26T14:52:11.698271+05:30"
+    },
+    {
+      "crop": "Cotton",
+      "district": "Kalaburagi",
+      "period": "2025-10",
+      "price": 7000.68,
+      "source": "Agmarknet official monthly report",
+      "fetched_at": "2026-12-26T14:52:11.631756+05:30"
+    },
+    {
+      "crop": "Cotton",
+      "district": "Kalaburagi",
+      "period": "2025-12",
+      "price": 7684.7,
+      "source": "Agmarknet official monthly report",
+      "fetched_at": "2026-12-26T14:52:11.639725+05:30"
+    },
+    {
+      "crop": "Cotton",
+      "district": "Kalaburagi",
+      "period": "2026-01",
+      "price": 7686.34,
+      "source": "Agmarknet official monthly report",
+      "fetched_at": "2026-12-26T14:52:11.817513+05:30"
+    },
+    {
+      "crop": "Cotton",
+      "district": "Kalaburagi",
+      "period": "2026-02",
+      "price": 7922.41,
+      "source": "Agmarknet official monthly report",
+      "fetched_at": "2026-12-26T14:52:11.817513+05:30"
+    },
+    {
+      "crop": "Cotton",
+      "district": "Kalaburagi",
+      "period": "2026-03",
+      "price": 7536.7,
+      "source": "Agmarknet official monthly report",
+      "fetched_at": "2026-12-26T14:52:12.446430+05:30"
+    },
+    {
+      "crop": "Cotton",
+      "district": "Kalaburagi",
+      "period": "2026-04",
+      "price": 8347.37,
+      "source": "Agmarknet official monthly report",
+      "fetched_at": "2026-12-26T14:52:12.446430+05:30"
+    },
+    {
+      "crop": "Cotton",
+      "district": "Kalaburagi",
+      "period": "2026-05",
+      "price": 8483.99,
+      "source": "Agmarknet official monthly report",
+      "fetched_at": "2026-12-26T14:52:11.727462+05:30"
+    },
+    {
+      "crop": "Cotton",
+      "district": "Kalaburagi",
+      "period": "2026-06",
+      "price": 8881.35,
+      "source": "Agmarknet official monthly report",
+      "fetched_at": "2026-12-26T14:52:11.727462+05:30"
+    },
+    {
+      "crop": "Cotton",
+      "district": "Kalaburagi",
+      "period": "2026-07",
+      "price": 9325.79,
+      "source": "Agmarknet official monthly report",
+      "fetched_at": "2026-12-26T14:52:11.698271+05:30"
+    },
+    {
+      "crop": "Cotton",
+      "district": "Kalaburagi",
+      "period": "2026-08",
+      "price": 8657.56,
+      "source": "Agmarknet official monthly report",
+      "fetched_at": "2026-12-26T14:52:11.698271+05:30"
+    },
+    {
+      "crop": "Cotton",
+      "district": "Kalaburagi",
+      "period": "2026-09",
+      "price": 9282.32,
+      "source": "Agmarknet official monthly report",
+      "fetched_at": "2026-12-26T14:52:11.631756+05:30"
+    },
+    {
+      "crop": "Cotton",
+      "district": "Kalaburagi",
+      "period": "2026-10",
+      "price": 9164.33,
+      "source": "Agmarknet official monthly report",
+      "fetched_at": "2026-12-26T14:52:11.631756+05:30"
+    },
+    {
+      "crop": "Cotton",
+      "district": "Kalaburagi",
+      "period": "2026-11",
+      "price": 9076.32,
+      "source": "Agmarknet official monthly report",
+      "fetched_at": "2026-12-26T14:52:11.639725+05:30"
+    },
+    {
+      "crop": "Cotton",
+      "district": "Kalaburagi",
+      "period": "2026-12",
+      "price": 8946.86,
+      "source": "Agmarknet official monthly report",
+      "fetched_at": "2026-12-26T14:52:11.639725+05:30"
+    },
+    {
+      "crop": "Cotton",
+      "district": "Koppal",
+      "period": "2025-02",
+      "price": 7188.54,
+      "source": "Agmarknet official monthly report",
+      "fetched_at": "2026-12-26T14:52:11.817513+05:30"
+    },
+    {
+      "crop": "Cotton",
+      "district": "Koppal",
+      "period": "2025-04",
+      "price": 6818.0,
+      "source": "Agmarknet official monthly report",
+      "fetched_at": "2026-12-26T14:52:12.446430+05:30"
+    },
+    {
+      "crop": "Cotton",
+      "district": "Koppal",
+      "period": "2025-08",
+      "price": 6967.69,
+      "source": "Agmarknet official monthly report",
+      "fetched_at": "2026-12-26T14:52:11.698271+05:30"
+    },
+    {
+      "crop": "Cotton",
+      "district": "Koppal",
+      "period": "2025-10",
+      "price": 6815.05,
+      "source": "Agmarknet official monthly report",
+      "fetched_at": "2026-12-26T14:52:11.631756+05:30"
+    },
+    {
+      "crop": "Cotton",
+      "district": "Koppal",
+      "period": "2025-12",
+      "price": 6839.99,
+      "source": "Agmarknet official monthly report",
+      "fetched_at": "2026-12-26T14:52:11.639725+05:30"
+    },
+    {
+      "crop": "Cotton",
+      "district": "Koppal",
+      "period": "2026-01",
+      "price": 7448.46,
+      "source": "Agmarknet official monthly report",
+      "fetched_at": "2026-12-26T14:52:11.817513+05:30"
+    },
+    {
+      "crop": "Cotton",
+      "district": "Koppal",
+      "period": "2026-02",
+      "price": 7321.6,
+      "source": "Agmarknet official monthly report",
+      "fetched_at": "2026-12-26T14:52:11.817513+05:30"
+    },
+    {
+      "crop": "Cotton",
+      "district": "Koppal",
+      "period": "2026-03",
+      "price": 7206.83,
+      "source": "Agmarknet official monthly report",
+      "fetched_at": "2026-12-26T14:52:12.446430+05:30"
+    },
+    {
+      "crop": "Cotton",
+      "district": "Koppal",
+      "period": "2026-04",
+      "price": 8232.6,
+      "source": "Agmarknet official monthly report",
+      "fetched_at": "2026-12-26T14:52:12.446430+05:30"
+    },
+    {
+      "crop": "Cotton",
+      "district": "Koppal",
+      "period": "2026-05",
+      "price": 9174.65,
+      "source": "Agmarknet official monthly report",
+      "fetched_at": "2026-12-26T14:52:11.727462+05:30"
+    },
+    {
+      "crop": "Cotton",
+      "district": "Koppal",
+      "period": "2026-06",
+      "price": 8358.98,
+      "source": "Agmarknet official monthly report",
+      "fetched_at": "2026-12-26T14:52:11.727462+05:30"
+    },
+    {
+      "crop": "Cotton",
+      "district": "Koppal",
+      "period": "2026-07",
+      "price": 8605.6,
+      "source": "Agmarknet official monthly report",
+      "fetched_at": "2026-12-26T14:52:11.698271+05:30"
+    },
+    {
+      "crop": "Cotton",
+      "district": "Koppal",
+      "period": "2026-08",
+      "price": 8943.15,
+      "source": "Agmarknet official monthly report",
+      "fetched_at": "2026-12-26T14:52:11.698271+05:30"
+    },
+    {
+      "crop": "Cotton",
+      "district": "Koppal",
+      "period": "2026-09",
+      "price": 9018.92,
+      "source": "Agmarknet official monthly report",
+      "fetched_at": "2026-12-26T14:52:11.631756+05:30"
+    },
+    {
+      "crop": "Cotton",
+      "district": "Koppal",
+      "period": "2026-10",
+      "price": 8927.5,
+      "source": "Agmarknet official monthly report",
+      "fetched_at": "2026-12-26T14:52:11.631756+05:30"
+    },
+    {
+      "crop": "Cotton",
+      "district": "Koppal",
+      "period": "2026-11",
+      "price": 9001.97,
+      "source": "Agmarknet official monthly report",
+      "fetched_at": "2026-12-26T14:52:11.639725+05:30"
+    },
+    {
+      "crop": "Cotton",
+      "district": "Koppal",
+      "period": "2026-12",
+      "price": 9067.16,
+      "source": "Agmarknet official monthly report",
+      "fetched_at": "2026-12-26T14:52:11.639725+05:30"
+    },
+    {
+      "crop": "Cotton",
+      "district": "Mysuru",
+      "period": "2025-02",
+      "price": 8149.39,
+      "source": "Agmarknet official monthly report",
+      "fetched_at": "2026-12-26T14:52:11.817513+05:30"
+    },
+    {
+      "crop": "Cotton",
+      "district": "Mysuru",
+      "period": "2025-04",
+      "price": 7100.0,
+      "source": "Agmarknet official monthly report",
+      "fetched_at": "2026-12-26T14:52:12.446430+05:30"
+    },
+    {
+      "crop": "Cotton",
+      "district": "Mysuru",
+      "period": "2025-06",
+      "price": 8100.0,
+      "source": "Agmarknet official monthly report",
+      "fetched_at": "2026-12-26T14:52:11.727462+05:30"
+    },
+    {
+      "crop": "Cotton",
+      "district": "Mysuru",
+      "period": "2025-08",
+      "price": 8704.7,
+      "source": "Agmarknet official monthly report",
+      "fetched_at": "2026-12-26T14:52:11.698271+05:30"
+    },
+    {
+      "crop": "Cotton",
+      "district": "Mysuru",
+      "period": "2025-10",
+      "price": 7018.84,
+      "source": "Agmarknet official monthly report",
+      "fetched_at": "2026-12-26T14:52:11.631756+05:30"
+    },
+    {
+      "crop": "Cotton",
+      "district": "Mysuru",
+      "period": "2025-12",
+      "price": 8000.24,
+      "source": "Agmarknet official monthly report",
+      "fetched_at": "2026-12-26T14:52:11.639725+05:30"
+    },
+    {
+      "crop": "Cotton",
+      "district": "Mysuru",
+      "period": "2026-01",
+      "price": 7335.21,
+      "source": "Agmarknet official monthly report",
+      "fetched_at": "2026-12-26T14:52:11.817513+05:30"
+    },
+    {
+      "crop": "Cotton",
+      "district": "Mysuru",
+      "period": "2026-02",
+      "price": 6600.0,
+      "source": "Agmarknet official monthly report",
+      "fetched_at": "2026-12-26T14:52:11.817513+05:30"
+    },
+    {
+      "crop": "Cotton",
+      "district": "Mysuru",
+      "period": "2026-03",
+      "price": 7411.0,
+      "source": "Agmarknet official monthly report",
+      "fetched_at": "2026-12-26T14:52:12.446430+05:30"
+    },
+    {
+      "crop": "Cotton",
+      "district": "Mysuru",
+      "period": "2026-04",
+      "price": 7000.0,
+      "source": "Agmarknet official monthly report",
+      "fetched_at": "2026-12-26T14:52:12.446430+05:30"
+    },
+    {
+      "crop": "Cotton",
+      "district": "Mysuru",
+      "period": "2026-06",
+      "price": 8000.0,
+      "source": "Agmarknet official monthly report",
+      "fetched_at": "2026-12-26T14:52:11.727462+05:30"
+    },
+    {
+      "crop": "Cotton",
+      "district": "Mysuru",
+      "period": "2026-07",
+      "price": 10720.03,
+      "source": "Agmarknet official monthly report",
+      "fetched_at": "2026-12-26T14:52:11.698271+05:30"
+    },
+    {
+      "crop": "Cotton",
+      "district": "Mysuru",
+      "period": "2026-08",
+      "price": 11874.54,
+      "source": "Agmarknet official monthly report",
+      "fetched_at": "2026-12-26T14:52:11.698271+05:30"
+    },
+    {
+      "crop": "Cotton",
+      "district": "Mysuru",
+      "period": "2026-09",
+      "price": 11692.24,
+      "source": "Agmarknet official monthly report",
+      "fetched_at": "2026-12-26T14:52:11.631756+05:30"
+    },
+    {
+      "crop": "Cotton",
+      "district": "Mysuru",
+      "period": "2026-10",
+      "price": 11498.66,
+      "source": "Agmarknet official monthly report",
+      "fetched_at": "2026-12-26T14:52:11.631756+05:30"
+    },
+    {
+      "crop": "Cotton",
+      "district": "Mysuru",
+      "period": "2026-11",
+      "price": 12166.39,
+      "source": "Agmarknet official monthly report",
+      "fetched_at": "2026-12-26T14:52:11.639725+05:30"
+    },
+    {
+      "crop": "Cotton",
+      "district": "Mysuru",
+      "period": "2026-12",
+      "price": 11273.0,
+      "source": "Agmarknet official monthly report",
+      "fetched_at": "2026-12-26T14:52:11.639725+05:30"
+    },
+    {
+      "crop": "Cotton",
+      "district": "Raichur",
+      "period": "2025-02",
+      "price": 7231.16,
+      "source": "Agmarknet official monthly report",
+      "fetched_at": "2026-12-26T14:52:11.817513+05:30"
+    },
+    {
+      "crop": "Cotton",
+      "district": "Raichur",
+      "period": "2025-06",
+      "price": 6913.27,
+      "source": "Agmarknet official monthly report",
+      "fetched_at": "2026-12-26T14:52:11.727462+05:30"
+    },
+    {
+      "crop": "Cotton",
+      "district": "Raichur",
+      "period": "2025-08",
+      "price": 6677.63,
+      "source": "Agmarknet official monthly report",
+      "fetched_at": "2026-12-26T14:52:11.698271+05:30"
+    },
+    {
+      "crop": "Cotton",
+      "district": "Raichur",
+      "period": "2025-10",
+      "price": 7305.17,
+      "source": "Agmarknet official monthly report",
+      "fetched_at": "2026-12-26T14:52:11.631756+05:30"
+    },
+    {
+      "crop": "Cotton",
+      "district": "Raichur",
+      "period": "2025-12",
+      "price": 7368.61,
+      "source": "Agmarknet official monthly report",
+      "fetched_at": "2026-12-26T14:52:11.639725+05:30"
+    },
+    {
+      "crop": "Cotton",
+      "district": "Raichur",
+      "period": "2026-01",
+      "price": 7695.61,
+      "source": "Agmarknet official monthly report",
+      "fetched_at": "2026-12-26T14:52:11.817513+05:30"
+    },
+    {
+      "crop": "Cotton",
+      "district": "Raichur",
+      "period": "2026-02",
+      "price": 8062.21,
+      "source": "Agmarknet official monthly report",
+      "fetched_at": "2026-12-26T14:52:11.817513+05:30"
+    },
+    {
+      "crop": "Cotton",
+      "district": "Raichur",
+      "period": "2026-03",
+      "price": 7958.79,
+      "source": "Agmarknet official monthly report",
+      "fetched_at": "2026-12-26T14:52:12.446430+05:30"
+    },
+    {
+      "crop": "Cotton",
+      "district": "Raichur",
+      "period": "2026-04",
+      "price": 8429.56,
+      "source": "Agmarknet official monthly report",
+      "fetched_at": "2026-12-26T14:52:12.446430+05:30"
+    },
+    {
+      "crop": "Cotton",
+      "district": "Raichur",
+      "period": "2026-05",
+      "price": 8721.07,
+      "source": "Agmarknet official monthly report",
+      "fetched_at": "2026-12-26T14:52:11.727462+05:30"
+    },
+    {
+      "crop": "Cotton",
+      "district": "Raichur",
+      "period": "2026-06",
+      "price": 8980.54,
+      "source": "Agmarknet official monthly report",
+      "fetched_at": "2026-12-26T14:52:11.727462+05:30"
+    },
+    {
+      "crop": "Cotton",
+      "district": "Raichur",
+      "period": "2026-07",
+      "price": 8661.05,
+      "source": "Agmarknet official monthly report",
+      "fetched_at": "2026-12-26T14:52:11.698271+05:30"
+    },
+    {
+      "crop": "Cotton",
+      "district": "Raichur",
+      "period": "2026-08",
+      "price": 9095.05,
+      "source": "Agmarknet official monthly report",
+      "fetched_at": "2026-12-26T14:52:11.698271+05:30"
+    },
+    {
+      "crop": "Cotton",
+      "district": "Raichur",
+      "period": "2026-09",
+      "price": 9460.37,
+      "source": "Agmarknet official monthly report",
+      "fetched_at": "2026-12-26T14:52:11.631756+05:30"
+    },
+    {
+      "crop": "Cotton",
+      "district": "Raichur",
+      "period": "2026-10",
+      "price": 9216.63,
+      "source": "Agmarknet official monthly report",
+      "fetched_at": "2026-12-26T14:52:11.631756+05:30"
+    },
+    {
+      "crop": "Cotton",
+      "district": "Raichur",
+      "period": "2026-11",
+      "price": 9268.63,
+      "source": "Agmarknet official monthly report",
+      "fetched_at": "2026-12-26T14:52:11.639725+05:30"
+    },
+    {
+      "crop": "Cotton",
+      "district": "Raichur",
+      "period": "2026-12",
+      "price": 9254.16,
+      "source": "Agmarknet official monthly report",
+      "fetched_at": "2026-12-26T14:52:11.639725+05:30"
+    },
+    {
+      "crop": "Cotton",
+      "district": "Shivamogga",
+      "period": "2025-02",
+      "price": 8079.0,
+      "source": "Agmarknet official monthly report",
+      "fetched_at": "2026-12-26T14:52:11.817513+05:30"
+    },
+    {
+      "crop": "Cotton",
+      "district": "Shivamogga",
+      "period": "2025-12",
+      "price": 9509.18,
+      "source": "Agmarknet official monthly report",
+      "fetched_at": "2026-12-26T14:52:11.639725+05:30"
+    },
+    {
+      "crop": "Cotton",
+      "district": "Shivamogga",
+      "period": "2026-01",
+      "price": 9531.89,
+      "source": "Agmarknet official monthly report",
+      "fetched_at": "2026-12-26T14:52:11.817513+05:30"
+    },
+    {
+      "crop": "Cotton",
+      "district": "Shivamogga",
+      "period": "2026-02",
+      "price": 8100.0,
+      "source": "Agmarknet official monthly report",
+      "fetched_at": "2026-12-26T14:52:11.817513+05:30"
+    },
+    {
+      "crop": "Cotton",
+      "district": "Shivamogga",
+      "period": "2026-09",
+      "price": 12800.0,
+      "source": "Agmarknet official monthly report",
+      "fetched_at": "2026-12-26T14:52:11.631756+05:30"
+    },
+    {
+      "crop": "Cotton",
+      "district": "Shivamogga",
+      "period": "2026-10",
+      "price": 9400.0,
+      "source": "Agmarknet official monthly report",
+      "fetched_at": "2026-12-26T14:52:11.631756+05:30"
+    },
+    {
+      "crop": "Cotton",
+      "district": "Shivamogga",
+      "period": "2026-11",
+      "price": 13302.6,
+      "source": "Agmarknet official monthly report",
+      "fetched_at": "2026-12-26T14:52:11.639725+05:30"
+    },
+    {
+      "crop": "Cotton",
+      "district": "Shivamogga",
+      "period": "2026-12",
+      "price": 13502.59,
+      "source": "Agmarknet official monthly report",
+      "fetched_at": "2026-12-26T14:52:11.639725+05:30"
+    },
+    {
+      "crop": "Cotton",
+      "district": "Tumakuru",
+      "period": "2025-04",
+      "price": 12000.0,
+      "source": "Agmarknet official monthly report",
+      "fetched_at": "2026-12-26T14:52:12.446430+05:30"
+    },
+    {
+      "crop": "Cotton",
+      "district": "Tumakuru",
+      "period": "2025-06",
+      "price": 12099.34,
+      "source": "Agmarknet official monthly report",
+      "fetched_at": "2026-12-26T14:52:11.727462+05:30"
+    },
+    {
+      "crop": "Cotton",
+      "district": "Tumakuru",
+      "period": "2025-10",
+      "price": 14488.5,
+      "source": "Agmarknet official monthly report",
+      "fetched_at": "2026-12-26T14:52:11.631756+05:30"
+    },
+    {
+      "crop": "Cotton",
+      "district": "Tumakuru",
+      "period": "2025-12",
+      "price": 11544.8,
+      "source": "Agmarknet official monthly report",
+      "fetched_at": "2026-12-26T14:52:11.639725+05:30"
+    },
+    {
+      "crop": "Cotton",
+      "district": "Tumakuru",
+      "period": "2026-01",
+      "price": 10817.93,
+      "source": "Agmarknet official monthly report",
+      "fetched_at": "2026-12-26T14:52:11.817513+05:30"
+    },
+    {
+      "crop": "Cotton",
+      "district": "Tumakuru",
+      "period": "2026-10",
+      "price": 5000.0,
+      "source": "Agmarknet official monthly report",
+      "fetched_at": "2026-12-26T14:52:11.631756+05:30"
+    },
+    {
+      "crop": "Cotton",
+      "district": "Tumakuru",
+      "period": "2026-11",
+      "price": 15406.29,
+      "source": "Agmarknet official monthly report",
+      "fetched_at": "2026-12-26T14:52:11.639725+05:30"
+    },
+    {
+      "crop": "Cotton",
+      "district": "Tumakuru",
+      "period": "2026-12",
+      "price": 15460.03,
+      "source": "Agmarknet official monthly report",
+      "fetched_at": "2026-12-26T14:52:11.639725+05:30"
+    },
+    {
+      "crop": "Cotton",
+      "district": "Uttara Kannada",
+      "period": "2025-12",
+      "price": 8093.46,
+      "source": "Agmarknet official monthly report",
+      "fetched_at": "2026-12-26T14:52:11.639725+05:30"
+    },
+    {
+      "crop": "Cotton",
+      "district": "Vijayanagara",
+      "period": "2025-02",
+      "price": 5856.75,
+      "source": "Agmarknet official monthly report",
+      "fetched_at": "2026-12-26T14:52:11.817513+05:30"
+    },
+    {
+      "crop": "Cotton",
+      "district": "Vijayanagara",
+      "period": "2025-04",
+      "price": 6123.24,
+      "source": "Agmarknet official monthly report",
+      "fetched_at": "2026-12-26T14:52:12.446430+05:30"
+    },
+    {
+      "crop": "Cotton",
+      "district": "Vijayanagara",
+      "period": "2025-06",
+      "price": 5637.0,
+      "source": "Agmarknet official monthly report",
+      "fetched_at": "2026-12-26T14:52:11.727462+05:30"
+    },
+    {
+      "crop": "Cotton",
+      "district": "Vijayanagara",
+      "period": "2025-08",
+      "price": 7752.68,
+      "source": "Agmarknet official monthly report",
+      "fetched_at": "2026-12-26T14:52:11.698271+05:30"
+    },
+    {
+      "crop": "Cotton",
+      "district": "Vijayanagara",
+      "period": "2025-10",
+      "price": 5342.79,
+      "source": "Agmarknet official monthly report",
+      "fetched_at": "2026-12-26T14:52:11.631756+05:30"
+    },
+    {
+      "crop": "Cotton",
+      "district": "Vijayanagara",
+      "period": "2025-12",
+      "price": 5647.08,
+      "source": "Agmarknet official monthly report",
+      "fetched_at": "2026-12-26T14:52:11.639725+05:30"
+    },
+    {
+      "crop": "Cotton",
+      "district": "Vijayanagara",
+      "period": "2026-01",
+      "price": 6054.82,
+      "source": "Agmarknet official monthly report",
+      "fetched_at": "2026-12-26T14:52:11.817513+05:30"
+    },
+    {
+      "crop": "Cotton",
+      "district": "Vijayanagara",
+      "period": "2026-02",
+      "price": 6412.63,
+      "source": "Agmarknet official monthly report",
+      "fetched_at": "2026-12-26T14:52:11.817513+05:30"
+    },
+    {
+      "crop": "Cotton",
+      "district": "Vijayanagara",
+      "period": "2026-03",
+      "price": 6313.29,
+      "source": "Agmarknet official monthly report",
+      "fetched_at": "2026-12-26T14:52:12.446430+05:30"
+    },
+    {
+      "crop": "Cotton",
+      "district": "Vijayanagara",
+      "period": "2026-04",
+      "price": 6872.76,
+      "source": "Agmarknet official monthly report",
+      "fetched_at": "2026-12-26T14:52:12.446430+05:30"
+    },
+    {
+      "crop": "Cotton",
+      "district": "Vijayanagara",
+      "period": "2026-05",
+      "price": 7250.6,
+      "source": "Agmarknet official monthly report",
+      "fetched_at": "2026-12-26T14:52:11.727462+05:30"
+    },
+    {
+      "crop": "Cotton",
+      "district": "Vijayanagara",
+      "period": "2026-06",
+      "price": 7143.4,
+      "source": "Agmarknet official monthly report",
+      "fetched_at": "2026-12-26T14:52:11.727462+05:30"
+    },
+    {
+      "crop": "Cotton",
+      "district": "Vijayanagara",
+      "period": "2026-07",
+      "price": 7669.0,
+      "source": "Agmarknet official monthly report",
+      "fetched_at": "2026-12-26T14:52:11.698271+05:30"
+    },
+    {
+      "crop": "Cotton",
+      "district": "Vijayanagara",
+      "period": "2026-08",
+      "price": 9000.0,
+      "source": "Agmarknet official monthly report",
+      "fetched_at": "2026-12-26T14:52:11.698271+05:30"
+    },
+    {
+      "crop": "Cotton",
+      "district": "Vijayanagara",
+      "period": "2026-09",
+      "price": 8642.5,
+      "source": "Agmarknet official monthly report",
+      "fetched_at": "2026-12-26T14:52:11.631756+05:30"
+    },
+    {
+      "crop": "Cotton",
+      "district": "Vijayanagara",
+      "period": "2026-10",
+      "price": 8624.06,
+      "source": "Agmarknet official monthly report",
+      "fetched_at": "2026-12-26T14:52:11.631756+05:30"
+    },
+    {
+      "crop": "Cotton",
+      "district": "Vijayanagara",
+      "period": "2026-11",
+      "price": 8846.6,
+      "source": "Agmarknet official monthly report",
+      "fetched_at": "2026-12-26T14:52:11.639725+05:30"
+    },
+    {
+      "crop": "Cotton",
+      "district": "Vijayanagara",
+      "period": "2026-12",
+      "price": 7881.71,
+      "source": "Agmarknet official monthly report",
+      "fetched_at": "2026-12-26T14:52:11.639725+05:30"
+    },
+    {
+      "crop": "Cotton",
+      "district": "Vijayapura",
+      "period": "2025-02",
+      "price": 7109.33,
+      "source": "Agmarknet official monthly report",
+      "fetched_at": "2026-12-26T14:52:11.817513+05:30"
+    },
+    {
+      "crop": "Cotton",
+      "district": "Vijayapura",
+      "period": "2025-04",
+      "price": 6954.07,
+      "source": "Agmarknet official monthly report",
+      "fetched_at": "2026-12-26T14:52:12.446430+05:30"
+    },
+    {
+      "crop": "Cotton",
+      "district": "Vijayapura",
+      "period": "2025-06",
+      "price": 7726.98,
+      "source": "Agmarknet official monthly report",
+      "fetched_at": "2026-12-26T14:52:11.727462+05:30"
+    },
+    {
+      "crop": "Cotton",
+      "district": "Vijayapura",
+      "period": "2025-08",
+      "price": 7936.76,
+      "source": "Agmarknet official monthly report",
+      "fetched_at": "2026-12-26T14:52:11.698271+05:30"
+    },
+    {
+      "crop": "Cotton",
+      "district": "Vijayapura",
+      "period": "2025-10",
+      "price": 7185.09,
+      "source": "Agmarknet official monthly report",
+      "fetched_at": "2026-12-26T14:52:11.631756+05:30"
+    },
+    {
+      "crop": "Cotton",
+      "district": "Vijayapura",
+      "period": "2025-12",
+      "price": 7547.16,
+      "source": "Agmarknet official monthly report",
+      "fetched_at": "2026-12-26T14:52:11.639725+05:30"
+    },
+    {
+      "crop": "Cotton",
+      "district": "Vijayapura",
+      "period": "2026-01",
+      "price": 8376.99,
+      "source": "Agmarknet official monthly report",
+      "fetched_at": "2026-12-26T14:52:11.817513+05:30"
+    },
+    {
+      "crop": "Cotton",
+      "district": "Vijayapura",
+      "period": "2026-02",
+      "price": 7931.33,
+      "source": "Agmarknet official monthly report",
+      "fetched_at": "2026-12-26T14:52:11.817513+05:30"
+    },
+    {
+      "crop": "Cotton",
+      "district": "Vijayapura",
+      "period": "2026-03",
+      "price": 7892.9,
+      "source": "Agmarknet official monthly report",
+      "fetched_at": "2026-12-26T14:52:12.446430+05:30"
+    },
+    {
+      "crop": "Cotton",
+      "district": "Vijayapura",
+      "period": "2026-04",
+      "price": 8470.08,
+      "source": "Agmarknet official monthly report",
+      "fetched_at": "2026-12-26T14:52:12.446430+05:30"
+    },
+    {
+      "crop": "Cotton",
+      "district": "Vijayapura",
+      "period": "2026-05",
+      "price": 9451.68,
+      "source": "Agmarknet official monthly report",
+      "fetched_at": "2026-12-26T14:52:11.727462+05:30"
+    },
+    {
+      "crop": "Cotton",
+      "district": "Vijayapura",
+      "period": "2026-06",
+      "price": 8879.21,
+      "source": "Agmarknet official monthly report",
+      "fetched_at": "2026-12-26T14:52:11.727462+05:30"
+    },
+    {
+      "crop": "Cotton",
+      "district": "Vijayapura",
+      "period": "2026-07",
+      "price": 9464.23,
+      "source": "Agmarknet official monthly report",
+      "fetched_at": "2026-12-26T14:52:11.698271+05:30"
+    },
+    {
+      "crop": "Cotton",
+      "district": "Vijayapura",
+      "period": "2026-08",
+      "price": 9704.85,
+      "source": "Agmarknet official monthly report",
+      "fetched_at": "2026-12-26T14:52:11.698271+05:30"
+    },
+    {
+      "crop": "Cotton",
+      "district": "Vijayapura",
+      "period": "2026-09",
+      "price": 9574.37,
+      "source": "Agmarknet official monthly report",
+      "fetched_at": "2026-12-26T14:52:11.631756+05:30"
+    },
+    {
+      "crop": "Cotton",
+      "district": "Vijayapura",
+      "period": "2026-10",
+      "price": 9493.54,
+      "source": "Agmarknet official monthly report",
+      "fetched_at": "2026-12-26T14:52:11.631756+05:30"
+    },
+    {
+      "crop": "Cotton",
+      "district": "Vijayapura",
+      "period": "2026-11",
+      "price": 9543.61,
+      "source": "Agmarknet official monthly report",
+      "fetched_at": "2026-12-26T14:52:11.639725+05:30"
+    },
+    {
+      "crop": "Cotton",
+      "district": "Vijayapura",
+      "period": "2026-12",
+      "price": 9488.49,
+      "source": "Agmarknet official monthly report",
+      "fetched_at": "2026-12-26T14:52:11.639725+05:30"
+    },
+    {
+      "crop": "Cotton",
+      "district": "Yadgir",
+      "period": "2025-10",
+      "price": 7128.37,
+      "source": "Agmarknet official monthly report",
+      "fetched_at": "2026-12-26T14:52:11.631756+05:30"
+    },
+    {
+      "crop": "Cotton",
+      "district": "Yadgir",
+      "period": "2025-12",
+      "price": 7352.57,
+      "source": "Agmarknet official monthly report",
+      "fetched_at": "2026-12-26T14:52:11.639725+05:30"
+    },
+    {
+      "crop": "Cotton",
+      "district": "Yadgir",
+      "period": "2026-01",
+      "price": 7503.15,
+      "source": "Agmarknet official monthly report",
+      "fetched_at": "2026-12-26T14:52:11.817513+05:30"
+    },
+    {
+      "crop": "Cotton",
+      "district": "Yadgir",
+      "period": "2026-02",
+      "price": 7508.02,
+      "source": "Agmarknet official monthly report",
+      "fetched_at": "2026-12-26T14:52:11.817513+05:30"
+    },
+    {
+      "crop": "Cotton",
+      "district": "Yadgir",
+      "period": "2026-03",
+      "price": 7652.45,
+      "source": "Agmarknet official monthly report",
+      "fetched_at": "2026-12-26T14:52:12.446430+05:30"
+    },
+    {
+      "crop": "Cotton",
+      "district": "Yadgir",
+      "period": "2026-04",
+      "price": 7997.33,
+      "source": "Agmarknet official monthly report",
+      "fetched_at": "2026-12-26T14:52:12.446430+05:30"
+    },
+    {
+      "crop": "Cotton",
+      "district": "Yadgir",
+      "period": "2026-05",
+      "price": 8213.4,
+      "source": "Agmarknet official monthly report",
+      "fetched_at": "2026-12-26T14:52:11.727462+05:30"
+    },
+    {
+      "crop": "Cotton",
+      "district": "Yadgir",
+      "period": "2026-06",
+      "price": 6217.51,
+      "source": "Agmarknet official monthly report",
+      "fetched_at": "2026-12-26T14:52:11.727462+05:30"
+    },
+    {
+      "crop": "Cotton",
+      "district": "Yadgir",
+      "period": "2026-08",
+      "price": 8466.62,
+      "source": "Agmarknet official monthly report",
+      "fetched_at": "2026-12-26T14:52:11.698271+05:30"
+    },
+    {
+      "crop": "Cotton",
+      "district": "Yadgir",
+      "period": "2026-09",
+      "price": 9427.81,
+      "source": "Agmarknet official monthly report",
+      "fetched_at": "2026-12-26T14:52:11.631756+05:30"
+    },
+    {
+      "crop": "Cotton",
+      "district": "Yadgir",
+      "period": "2026-10",
+      "price": 9196.56,
+      "source": "Agmarknet official monthly report",
+      "fetched_at": "2026-12-26T14:52:11.631756+05:30"
+    },
+    {
+      "crop": "Cotton",
+      "district": "Yadgir",
+      "period": "2026-11",
+      "price": 9172.73,
+      "source": "Agmarknet official monthly report",
+      "fetched_at": "2026-12-26T14:52:11.639725+05:30"
+    },
+    {
+      "crop": "Cotton",
+      "district": "Yadgir",
+      "period": "2026-12",
+      "price": 9155.62,
+      "source": "Agmarknet official monthly report",
+      "fetched_at": "2026-12-26T14:52:11.639725+05:30"
+    }
+  ],
+  "fetched_at": "2026-12-26T14:53:07.860505+05:30",
+  "source": "Agmarknet official monthly API",
+  "source_url": "https://agmarknet.gov.in/",
+  "period_definition": "Monthly averages; current month is partial and excluded from training."
+}

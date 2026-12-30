@@ -1,0 +1,632 @@
+{
+  "version": 1,
+  "checked_on": "2026-12-29",
+  "method": "Prefer source-listed district major crops among candidates passing the unchanged model cutoff. Within that tier use model relative fit. A major-crop list is not proof of optimality, current acreage or profitability.",
+  "districts": {
+    "Bagalkot": {
+      "major_crops": [
+        "Jowar",
+        "Maize",
+        "Onion",
+        "Tomato",
+        "Wheat"
+      ],
+      "sources": [
+        {
+          "title": "Invest Karnataka district profile",
+          "url": "https://investkarnataka.co.in/our-districts/bagalkote/"
+        }
+      ],
+      "scope": "Named major crops, not an acreage ranking or an exhaustive crop census."
+    },
+    "Ballari": {
+      "major_crops": [
+        "Cotton",
+        "Gram",
+        "Groundnut",
+        "Jowar",
+        "Onion",
+        "Ragi",
+        "Rice",
+        "Sunflower",
+        "Tomato",
+        "Tur"
+      ],
+      "sources": [
+        {
+          "title": "Invest Karnataka district profile",
+          "url": "https://investkarnataka.co.in/our-districts/ballari/"
+        }
+      ],
+      "scope": "Named major crops, not an acreage ranking or an exhaustive crop census."
+    },
+    "Belagavi": {
+      "major_crops": [
+        "Bajra",
+        "Cotton",
+        "Groundnut",
+        "Jowar",
+        "Maize",
+        "Onion",
+        "Potato",
+        "Ragi",
+        "Rice",
+        "Soybean",
+        "Sugarcane",
+        "Sunflower",
+        "Tomato",
+        "Wheat"
+      ],
+      "sources": [
+        {
+          "title": "Invest Karnataka district profile",
+          "url": "https://investkarnataka.co.in/our-districts/belagavi/"
+        },
+        {
+          "title": "Government district export profile: Belagavi (historical crop area)",
+          "url": "https://www.exporthubs.gov.in/resources/docs/DEPC-bb79421b-4832-4778-b9b9-01effca84705-Belagavi.pdf#page=4"
+        },
+        {
+          "title": "NABARD Belagavi PLP 2022-23: named crops",
+          "url": "https://www.nabard.org/auth/writereaddata/tender/0712212657Belgaum.pdf#page=58"
+        }
+      ],
+      "scope": "Named major crops, not an acreage ranking or an exhaustive crop census."
+    },
+    "Bengaluru Rural": {
+      "major_crops": [
+        "Coconut",
+        "Gram",
+        "Horse Gram",
+        "Maize",
+        "Moong",
+        "Onion",
+        "Potato",
+        "Ragi",
+        "Tomato"
+      ],
+      "sources": [
+        {
+          "title": "Invest Karnataka district profile",
+          "url": "https://investkarnataka.co.in/our-districts/bengaluru-rural/"
+        }
+      ],
+      "scope": "Named major crops, not an acreage ranking or an exhaustive crop census."
+    },
+    "Bengaluru Urban": {
+      "major_crops": [
+        "Coconut",
+        "Jowar",
+        "Maize",
+        "Onion",
+        "Potato",
+        "Ragi",
+        "Rice",
+        "Sugarcane",
+        "Tomato"
+      ],
+      "sources": [
+        {
+          "title": "Invest Karnataka district profile",
+          "url": "https://investkarnataka.co.in/our-districts/bengaluru-urban/"
+        }
+      ],
+      "scope": "Named major crops, not an acreage ranking or an exhaustive crop census."
+    },
+    "Bidar": {
+      "major_crops": [
+        "Jowar",
+        "Moong",
+        "Soybean",
+        "Tur",
+        "Urad"
+      ],
+      "sources": [
+        {
+          "title": "Invest Karnataka district profile",
+          "url": "https://investkarnataka.co.in/our-districts/bidar/"
+        }
+      ],
+      "scope": "Named major crops, not an acreage ranking or an exhaustive crop census."
+    },
+    "Chamarajanagar": {
+      "major_crops": [
+        "Coconut",
+        "Cotton",
+        "Groundnut",
+        "Jowar",
+        "Maize",
+        "Onion",
+        "Ragi",
+        "Rice",
+        "Sugarcane",
+        "Sunflower"
+      ],
+      "sources": [
+        {
+          "title": "Invest Karnataka district profile",
+          "url": "https://investkarnataka.co.in/our-districts/chamarajanagar/"
+        }
+      ],
+      "scope": "Named major crops, not an acreage ranking or an exhaustive crop census."
+    },
+    "Chikkaballapura": {
+      "major_crops": [
+        "Groundnut",
+        "Maize",
+        "Onion",
+        "Potato",
+        "Ragi",
+        "Rice",
+        "Tomato",
+        "Tur"
+      ],
+      "sources": [
+        {
+          "title": "Invest Karnataka district profile",
+          "url": "https://investkarnataka.co.in/our-districts/chikkaballapur/"
+        }
+      ],
+      "scope": "Named major crops, not an acreage ranking or an exhaustive crop census."
+    },
+    "Chikkamagaluru": {
+      "major_crops": [
+        "Coffee",
+        "Jowar",
+        "Onion",
+        "Potato",
+        "Ragi",
+        "Rice",
+        "Tomato"
+      ],
+      "sources": [
+        {
+          "title": "Invest Karnataka district profile",
+          "url": "https://investkarnataka.co.in/our-districts/chikkamagaluru/"
+        }
+      ],
+      "scope": "Named major crops, not an acreage ranking or an exhaustive crop census."
+    },
+    "Chitradurga": {
+      "major_crops": [
+        "Cotton",
+        "Gram",
+        "Groundnut",
+        "Horse Gram",
+        "Jowar",
+        "Maize",
+        "Moong",
+        "Ragi",
+        "Rice",
+        "Sunflower",
+        "Tur",
+        "Urad"
+      ],
+      "sources": [
+        {
+          "title": "Invest Karnataka district profile",
+          "url": "https://investkarnataka.co.in/our-districts/chitradurga/"
+        }
+      ],
+      "scope": "Named major crops, not an acreage ranking or an exhaustive crop census."
+    },
+    "Dakshina Kannada": {
+      "major_crops": [
+        "Arecanut",
+        "Coconut",
+        "Rice"
+      ],
+      "sources": [
+        {
+          "title": "Invest Karnataka district profile",
+          "url": "https://investkarnataka.co.in/our-districts/dakshina-kannada/"
+        }
+      ],
+      "scope": "Named major crops, not an acreage ranking or an exhaustive crop census."
+    },
+    "Davanagere": {
+      "major_crops": [
+        "Arecanut",
+        "Cotton",
+        "Gram",
+        "Groundnut",
+        "Jowar",
+        "Maize",
+        "Onion",
+        "Ragi",
+        "Rice",
+        "Sugarcane",
+        "Tomato",
+        "Wheat"
+      ],
+      "sources": [
+        {
+          "title": "Invest Karnataka district profile",
+          "url": "https://investkarnataka.co.in/our-districts/davangere/"
+        }
+      ],
+      "scope": "Named major crops, not an acreage ranking or an exhaustive crop census."
+    },
+    "Dharwad": {
+      "major_crops": [
+        "Coconut",
+        "Cotton",
+        "Gram",
+        "Groundnut",
+        "Jowar",
+        "Maize",
+        "Onion",
+        "Soybean",
+        "Sunflower",
+        "Wheat"
+      ],
+      "sources": [
+        {
+          "title": "Invest Karnataka district profile",
+          "url": "https://investkarnataka.co.in/our-districts/dharwad/"
+        }
+      ],
+      "scope": "Named major crops, not an acreage ranking or an exhaustive crop census."
+    },
+    "Gadag": {
+      "major_crops": [
+        "Cotton",
+        "Gram",
+        "Groundnut",
+        "Jowar",
+        "Maize",
+        "Moong",
+        "Onion",
+        "Sunflower",
+        "Wheat"
+      ],
+      "sources": [
+        {
+          "title": "Invest Karnataka district profile",
+          "url": "https://investkarnataka.co.in/our-districts/gadag/"
+        }
+      ],
+      "scope": "Named major crops, not an acreage ranking or an exhaustive crop census."
+    },
+    "Hassan": {
+      "major_crops": [
+        "Ragi",
+        "Rice",
+        "Maize",
+        "Jowar",
+        "Tur",
+        "Gram",
+        "Coconut",
+        "Arecanut",
+        "Coffee",
+        "Potato",
+        "Sugarcane"
+      ],
+      "sources": [
+        {
+          "title": "Government of India district export action plan: Hassan",
+          "url": "https://exporthubs.gov.in/resources/docs/DEPC-96fa3e53-571f-444b-939b-3208d5e7bc81-Hassan.pdf#page=4"
+        },
+        {
+          "title": "District Court Hassan: district geography",
+          "url": "https://hassan.dcourts.gov.in/about-department/history/"
+        }
+      ],
+      "scope": "Historical district major-crop references; not a current acreage ranking."
+    },
+    "Haveri": {
+      "major_crops": [
+        "Groundnut",
+        "Jowar",
+        "Maize",
+        "Onion",
+        "Rice",
+        "Soybean",
+        "Sugarcane",
+        "Tomato"
+      ],
+      "sources": [
+        {
+          "title": "Invest Karnataka district profile",
+          "url": "https://investkarnataka.co.in/our-districts/haveri/"
+        }
+      ],
+      "scope": "Named major crops, not an acreage ranking or an exhaustive crop census."
+    },
+    "Kalaburagi": {
+      "major_crops": [
+        "Bajra",
+        "Cotton",
+        "Jowar",
+        "Onion",
+        "Rice",
+        "Sunflower",
+        "Tomato",
+        "Tur"
+      ],
+      "sources": [
+        {
+          "title": "Invest Karnataka district profile",
+          "url": "https://investkarnataka.co.in/our-districts/kalaburagi/"
+        }
+      ],
+      "scope": "Named major crops, not an acreage ranking or an exhaustive crop census."
+    },
+    "Kodagu": {
+      "major_crops": [
+        "Coffee"
+      ],
+      "sources": [
+        {
+          "title": "Invest Karnataka district profile",
+          "url": "https://investkarnataka.co.in/our-districts/kodagu/"
+        }
+      ],
+      "scope": "Named major crops, not an acreage ranking or an exhaustive crop census."
+    },
+    "Kolar": {
+      "major_crops": [
+        "Coconut",
+        "Groundnut",
+        "Horse Gram",
+        "Maize",
+        "Moong",
+        "Onion",
+        "Potato",
+        "Ragi",
+        "Rice",
+        "Tomato",
+        "Tur"
+      ],
+      "sources": [
+        {
+          "title": "Invest Karnataka district profile",
+          "url": "https://investkarnataka.co.in/our-districts/kolar/"
+        }
+      ],
+      "scope": "Named major crops, not an acreage ranking or an exhaustive crop census."
+    },
+    "Koppal": {
+      "major_crops": [
+        "Bajra",
+        "Coconut",
+        "Groundnut",
+        "Jowar",
+        "Maize",
+        "Moong",
+        "Rice",
+        "Sugarcane",
+        "Sunflower",
+        "Tur",
+        "Urad"
+      ],
+      "sources": [
+        {
+          "title": "Invest Karnataka district profile",
+          "url": "https://investkarnataka.co.in/our-districts/koppal/"
+        }
+      ],
+      "scope": "Named major crops, not an acreage ranking or an exhaustive crop census."
+    },
+    "Mandya": {
+      "major_crops": [
+        "Jowar",
+        "Maize",
+        "Ragi",
+        "Rice",
+        "Sugarcane",
+        "Tomato"
+      ],
+      "sources": [
+        {
+          "title": "Invest Karnataka district profile",
+          "url": "https://investkarnataka.co.in/our-districts/mandya/"
+        }
+      ],
+      "scope": "Named major crops, not an acreage ranking or an exhaustive crop census."
+    },
+    "Mysuru": {
+      "major_crops": [
+        "Bajra",
+        "Jowar",
+        "Potato",
+        "Ragi",
+        "Rice"
+      ],
+      "sources": [
+        {
+          "title": "Invest Karnataka district profile",
+          "url": "https://investkarnataka.co.in/our-districts/mysuru/"
+        }
+      ],
+      "scope": "Named major crops, not an acreage ranking or an exhaustive crop census."
+    },
+    "Raichur": {
+      "major_crops": [
+        "Bajra",
+        "Gram",
+        "Groundnut",
+        "Jowar",
+        "Moong",
+        "Onion",
+        "Rice",
+        "Tur"
+      ],
+      "sources": [
+        {
+          "title": "Invest Karnataka district profile",
+          "url": "https://investkarnataka.co.in/our-districts/raichur/"
+        }
+      ],
+      "scope": "Named major crops, not an acreage ranking or an exhaustive crop census."
+    },
+    "Ramanagara": {
+      "major_crops": [
+        "Groundnut",
+        "Horse Gram",
+        "Jowar",
+        "Maize",
+        "Ragi",
+        "Rice",
+        "Tomato"
+      ],
+      "sources": [
+        {
+          "title": "Invest Karnataka district profile",
+          "url": "https://investkarnataka.co.in/our-districts/ramanagara/"
+        }
+      ],
+      "scope": "Named major crops, not an acreage ranking or an exhaustive crop census."
+    },
+    "Shivamogga": {
+      "major_crops": [
+        "Arecanut",
+        "Maize",
+        "Ragi",
+        "Rice",
+        "Tomato"
+      ],
+      "sources": [
+        {
+          "title": "Invest Karnataka district profile",
+          "url": "https://investkarnataka.co.in/our-districts/shivamogga/"
+        }
+      ],
+      "scope": "Named major crops, not an acreage ranking or an exhaustive crop census."
+    },
+    "Tumakuru": {
+      "major_crops": [
+        "Arecanut",
+        "Coconut",
+        "Groundnut",
+        "Maize",
+        "Ragi",
+        "Tomato"
+      ],
+      "sources": [
+        {
+          "title": "Invest Karnataka district profile",
+          "url": "https://investkarnataka.co.in/our-districts/tumakuru/"
+        },
+        {
+          "title": "NABARD Tumakuru PLP 2026-27, horticulture",
+          "url": "https://www.nabard.org/auth/writereaddata/tender/pub_0601260547422030.pdf#page=66"
+        }
+      ],
+      "scope": "Named major crops, not an acreage ranking or an exhaustive crop census."
+    },
+    "Udupi": {
+      "major_crops": [
+        "Arecanut",
+        "Coconut",
+        "Rice"
+      ],
+      "sources": [
+        {
+          "title": "Invest Karnataka district profile",
+          "url": "https://investkarnataka.co.in/our-districts/udupi/"
+        },
+        {
+          "title": "NABARD Udupi PLP 2026-27: paddy and plantations",
+          "url": "https://www.nabard.org/auth/writereaddata/tender/pub_0601260550202031.pdf#page=67"
+        }
+      ],
+      "scope": "Named major crops, not an acreage ranking or an exhaustive crop census.",
+      "note": "Rice (paddy) is the principal field crop in the cited district profile. Plantation crops are considered separately."
+    },
+    "Uttara Kannada": {
+      "major_crops": [
+        "Gram",
+        "Groundnut",
+        "Jowar",
+        "Maize",
+        "Moong",
+        "Rice",
+        "Sugarcane"
+      ],
+      "sources": [
+        {
+          "title": "Invest Karnataka district profile",
+          "url": "https://investkarnataka.co.in/our-districts/uttara-kannada/"
+        }
+      ],
+      "scope": "Named major crops, not an acreage ranking or an exhaustive crop census."
+    },
+    "Vijayanagara": {
+      "major_crops": [
+        "Cotton",
+        "Groundnut",
+        "Jowar",
+        "Maize",
+        "Onion",
+        "Ragi",
+        "Rice",
+        "Sunflower",
+        "Tomato"
+      ],
+      "sources": [
+        {
+          "title": "Invest Karnataka district profile",
+          "url": "https://investkarnataka.co.in/our-districts/vijayanagara/"
+        },
+        {
+          "title": "District administration: economy",
+          "url": "https://vijayanagara.nic.in/en/economy/"
+        },
+        {
+          "title": "NABARD Vijayanagara PLP 2026-27, crop profile",
+          "url": "https://www.nabard.org/auth/writereaddata/tender/pub_0601260552052032.pdf#page=32"
+        }
+      ],
+      "scope": "Named major crops, not an acreage ranking or an exhaustive crop census."
+    },
+    "Vijayapura": {
+      "major_crops": [
+        "Cotton",
+        "Jowar",
+        "Maize",
+        "Onion",
+        "Sugarcane",
+        "Tomato",
+        "Tur"
+      ],
+      "sources": [
+        {
+          "title": "Invest Karnataka district profile",
+          "url": "https://investkarnataka.co.in/our-districts/bijapur/"
+        }
+      ],
+      "scope": "Named major crops, not an acreage ranking or an exhaustive crop census."
+    },
+    "Yadgir": {
+      "major_crops": [
+        "Cotton",
+        "Groundnut",
+        "Jowar",
+        "Onion",
+        "Rice",
+        "Tomato"
+      ],
+      "sources": [
+        {
+          "title": "Invest Karnataka district profile",
+          "url": "https://investkarnataka.co.in/our-districts/yadgir/"
+        }
+      ],
+      "scope": "Named major crops, not an acreage ranking or an exhaustive crop census."
+    }
+  },
+  "cost_research": {
+    "finding": "No exact, current district-by-crop farm-expense census was verified. Official finance tables are lending benchmarks and are not substituted for measured cultivation expenses.",
+    "sources": [
+      {
+        "title": "SLBC Karnataka 2026-27 scale-of-finance tables (agro-climatic zones)",
+        "url": "https://slbckarnataka.com/UserFiles/slbc/sof-2026-27.zip"
+      },
+      {
+        "title": "NABARD Udupi PLP 2026-27: irrigated rice lending projection",
+        "url": "https://www.nabard.org/auth/writereaddata/tender/pub_0601260550202031.pdf#page=65"
+      }
+    ]
+  }
+}

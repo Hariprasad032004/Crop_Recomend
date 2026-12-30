@@ -1,0 +1,3903 @@
+{
+  "source": "Agmarknet via India API",
+  "source_url": "https://api.dharun.dev/docs/mandi",
+  "fetched_at": "2026-12-30T21:01:37.453002+05:30",
+  "latest_date": "2026-12-30",
+  "records": [
+    {
+      "crop": "Bajra",
+      "date": "2026-12-30",
+      "district": "Bagalkot",
+      "market": "Bagalkot APMC",
+      "commodity": "Bajra(Pearl Millet/Cumbu)",
+      "variety": "Hybrid",
+      "grade": "Local",
+      "modal_price": 3040.0,
+      "min_price": 3000.0,
+      "max_price": 3050.0,
+      "unit": "INR/quintal",
+      "original_unit": "INR/quintal",
+      "unit_origin": "provider_declared",
+      "policy_version": 1,
+      "quality": {
+        "eligible": true,
+        "issues": [],
+        "warnings": [
+          "Mass unit comes from a provider declaration or older cache, not the individual quote."
+        ]
+      }
+    },
+    {
+      "crop": "Maize",
+      "date": "2026-12-30",
+      "district": "Bagalkot",
+      "market": "Bagalkot APMC",
+      "commodity": "Maize",
+      "variety": "Hybrid/Local",
+      "grade": "Local",
+      "modal_price": 3010.0,
+      "min_price": 2524.0,
+      "max_price": 3052.0,
+      "unit": "INR/quintal",
+      "original_unit": "INR/quintal",
+      "unit_origin": "provider_declared",
+      "policy_version": 1,
+      "quality": {
+        "eligible": true,
+        "issues": [],
+        "warnings": [
+          "Mass unit comes from a provider declaration or older cache, not the individual quote."
+        ]
+      }
+    },
+    {
+      "crop": "Tur",
+      "date": "2026-12-30",
+      "district": "Bagalkot",
+      "market": "Bagalkot APMC",
+      "commodity": "Red gram/Arhar/Tur(whole)",
+      "variety": "Arhar (Whole)",
+      "grade": "Local",
+      "modal_price": 9174.0,
+      "min_price": 4209.0,
+      "max_price": 9799.0,
+      "unit": "INR/quintal",
+      "original_unit": "INR/quintal",
+      "unit_origin": "provider_declared",
+      "policy_version": 1,
+      "quality": {
+        "eligible": true,
+        "issues": [],
+        "warnings": [
+          "Mass unit comes from a provider declaration or older cache, not the individual quote."
+        ]
+      }
+    },
+    {
+      "crop": "Sunflower",
+      "date": "2026-12-30",
+      "district": "Bagalkot",
+      "market": "Bagalkot APMC",
+      "commodity": "Sunflower/Sunflower Seed",
+      "variety": "Sunflower",
+      "grade": "Local",
+      "modal_price": 7119.0,
+      "min_price": 6611.0,
+      "max_price": 7275.0,
+      "unit": "INR/quintal",
+      "original_unit": "INR/quintal",
+      "unit_origin": "provider_declared",
+      "policy_version": 1,
+      "quality": {
+        "eligible": true,
+        "issues": [],
+        "warnings": [
+          "Mass unit comes from a provider declaration or older cache, not the individual quote."
+        ]
+      }
+    },
+    {
+      "crop": "Rice",
+      "date": "2026-12-30",
+      "district": "Belagavi",
+      "market": "Bailahongal APMC",
+      "commodity": "Paddy(Common)",
+      "variety": "Paddy",
+      "grade": "Local",
+      "modal_price": 2800.0,
+      "min_price": 2500.0,
+      "max_price": 3000.0,
+      "unit": "INR/quintal",
+      "original_unit": "INR/quintal",
+      "unit_origin": "provider_declared",
+      "policy_version": 1,
+      "quality": {
+        "eligible": true,
+        "issues": [],
+        "warnings": [
+          "Mass unit comes from a provider declaration or older cache, not the individual quote."
+        ]
+      }
+    },
+    {
+      "crop": "Soybean",
+      "date": "2026-12-30",
+      "district": "Belagavi",
+      "market": "Bailahongal APMC",
+      "commodity": "Soyabean",
+      "variety": "Soyabeen",
+      "grade": "Local",
+      "modal_price": 7363.0,
+      "min_price": 5600.0,
+      "max_price": 7500.0,
+      "unit": "INR/quintal",
+      "original_unit": "INR/quintal",
+      "unit_origin": "provider_declared",
+      "policy_version": 1,
+      "quality": {
+        "eligible": true,
+        "issues": [],
+        "warnings": [
+          "Mass unit comes from a provider declaration or older cache, not the individual quote."
+        ]
+      }
+    },
+    {
+      "crop": "Onion",
+      "date": "2026-12-30",
+      "district": "Belagavi",
+      "market": "Belgaum APMC",
+      "commodity": "Onion",
+      "variety": "Pusa-Red",
+      "grade": "Large",
+      "modal_price": 2500.0,
+      "min_price": 2000.0,
+      "max_price": 3000.0,
+      "unit": "INR/quintal",
+      "original_unit": "INR/quintal",
+      "unit_origin": "provider_declared",
+      "policy_version": 1,
+      "quality": {
+        "eligible": true,
+        "issues": [],
+        "warnings": [
+          "Mass unit comes from a provider declaration or older cache, not the individual quote."
+        ]
+      }
+    },
+    {
+      "crop": "Potato",
+      "date": "2026-12-30",
+      "district": "Belagavi",
+      "market": "Belgaum APMC",
+      "commodity": "Potato",
+      "variety": "Local",
+      "grade": "Large",
+      "modal_price": 2000.0,
+      "min_price": 1500.0,
+      "max_price": 2500.0,
+      "unit": "INR/quintal",
+      "original_unit": "INR/quintal",
+      "unit_origin": "provider_declared",
+      "policy_version": 1,
+      "quality": {
+        "eligible": true,
+        "issues": [],
+        "warnings": [
+          "Mass unit comes from a provider declaration or older cache, not the individual quote.",
+          "Variety is unspecified; equivalence to the reference yield is unverified."
+        ]
+      }
+    },
+    {
+      "crop": "Tomato",
+      "date": "2026-12-30",
+      "district": "Belagavi",
+      "market": "Belgaum APMC",
+      "commodity": "Tomato",
+      "variety": "Tomato",
+      "grade": "Large",
+      "modal_price": 3000.0,
+      "min_price": 3000.0,
+      "max_price": 4000.0,
+      "unit": "INR/quintal",
+      "original_unit": "INR/quintal",
+      "unit_origin": "provider_declared",
+      "policy_version": 1,
+      "quality": {
+        "eligible": true,
+        "issues": [],
+        "warnings": [
+          "Mass unit comes from a provider declaration or older cache, not the individual quote."
+        ]
+      }
+    },
+    {
+      "crop": "Horse Gram",
+      "date": "2026-12-30",
+      "district": "Ballari",
+      "market": "Ballari APMC",
+      "commodity": "Kulthi(Horse Gram)",
+      "variety": "Horse gram (Whole)",
+      "grade": "Small",
+      "modal_price": 5162.0,
+      "min_price": 5089.0,
+      "max_price": 5162.0,
+      "unit": "INR/quintal",
+      "original_unit": "INR/quintal",
+      "unit_origin": "provider_declared",
+      "policy_version": 1,
+      "quality": {
+        "eligible": true,
+        "issues": [],
+        "warnings": [
+          "Mass unit comes from a provider declaration or older cache, not the individual quote."
+        ]
+      }
+    },
+    {
+      "crop": "Coconut",
+      "date": "2026-12-30",
+      "district": "Bengaluru Urban",
+      "market": "Bengaluru APMC",
+      "commodity": "Coconut",
+      "variety": "Small",
+      "grade": "Medium",
+      "modal_price": 30000.0,
+      "min_price": 20000.0,
+      "max_price": 40000.0,
+      "unit": "INR/quintal",
+      "original_unit": "INR/quintal",
+      "unit_origin": "provider_declared",
+      "policy_version": 1,
+      "quality": {
+        "eligible": false,
+        "issues": [
+          "Outside the configured review range INR 1,000-12,000/quintal; verify unit and product.",
+          "This product requires an explicit record-level mass unit.",
+          "Only explicitly dehusked mass-priced coconut is eligible; count, copra and unknown forms are excluded."
+        ],
+        "warnings": [
+          "Mass unit comes from a provider declaration or older cache, not the individual quote."
+        ]
+      }
+    },
+    {
+      "crop": "Horse Gram",
+      "date": "2026-12-30",
+      "district": "Bengaluru Urban",
+      "market": "Bengaluru APMC",
+      "commodity": "Kulthi(Horse Gram)",
+      "variety": "Horse gram (Whole)",
+      "grade": "Medium",
+      "modal_price": 6100.0,
+      "min_price": 5800.0,
+      "max_price": 6400.0,
+      "unit": "INR/quintal",
+      "original_unit": "INR/quintal",
+      "unit_origin": "provider_declared",
+      "policy_version": 1,
+      "quality": {
+        "eligible": true,
+        "issues": [],
+        "warnings": [
+          "Mass unit comes from a provider declaration or older cache, not the individual quote."
+        ]
+      }
+    },
+    {
+      "crop": "Onion",
+      "date": "2026-12-30",
+      "district": "Bengaluru Urban",
+      "market": "Bengaluru APMC",
+      "commodity": "Onion",
+      "variety": "Bangalore-Samall",
+      "grade": "Small",
+      "modal_price": 1000.0,
+      "min_price": 800.0,
+      "max_price": 1400.0,
+      "unit": "INR/quintal",
+      "original_unit": "INR/quintal",
+      "unit_origin": "provider_declared",
+      "policy_version": 1,
+      "quality": {
+        "eligible": true,
+        "issues": [],
+        "warnings": [
+          "Mass unit comes from a provider declaration or older cache, not the individual quote."
+        ]
+      }
+    },
+    {
+      "crop": "Onion",
+      "date": "2026-12-30",
+      "district": "Bengaluru Urban",
+      "market": "Bengaluru APMC",
+      "commodity": "Onion",
+      "variety": "Local",
+      "grade": "Medium",
+      "modal_price": 1800.0,
+      "min_price": 1400.0,
+      "max_price": 2200.0,
+      "unit": "INR/quintal",
+      "original_unit": "INR/quintal",
+      "unit_origin": "provider_declared",
+      "policy_version": 1,
+      "quality": {
+        "eligible": true,
+        "issues": [],
+        "warnings": [
+          "Mass unit comes from a provider declaration or older cache, not the individual quote.",
+          "Variety is unspecified; equivalence to the reference yield is unverified."
+        ]
+      }
+    },
+    {
+      "crop": "Onion",
+      "date": "2026-12-30",
+      "district": "Bengaluru Urban",
+      "market": "Bengaluru APMC",
+      "commodity": "Onion",
+      "variety": "Onion",
+      "grade": "Large",
+      "modal_price": 2400.0,
+      "min_price": 2200.0,
+      "max_price": 2800.0,
+      "unit": "INR/quintal",
+      "original_unit": "INR/quintal",
+      "unit_origin": "provider_declared",
+      "policy_version": 1,
+      "quality": {
+        "eligible": true,
+        "issues": [],
+        "warnings": [
+          "Mass unit comes from a provider declaration or older cache, not the individual quote."
+        ]
+      }
+    },
+    {
+      "crop": "Onion",
+      "date": "2026-12-30",
+      "district": "Bengaluru Urban",
+      "market": "Bengaluru APMC",
+      "commodity": "Onion",
+      "variety": "Puna",
+      "grade": "Local",
+      "modal_price": 2200.0,
+      "min_price": 1500.0,
+      "max_price": 3000.0,
+      "unit": "INR/quintal",
+      "original_unit": "INR/quintal",
+      "unit_origin": "provider_declared",
+      "policy_version": 1,
+      "quality": {
+        "eligible": true,
+        "issues": [],
+        "warnings": [
+          "Mass unit comes from a provider declaration or older cache, not the individual quote."
+        ]
+      }
+    },
+    {
+      "crop": "Potato",
+      "date": "2026-12-30",
+      "district": "Bengaluru Urban",
+      "market": "Bengaluru APMC",
+      "commodity": "Potato",
+      "variety": "Local",
+      "grade": "Medium",
+      "modal_price": 2700.0,
+      "min_price": 2000.0,
+      "max_price": 3400.0,
+      "unit": "INR/quintal",
+      "original_unit": "INR/quintal",
+      "unit_origin": "provider_declared",
+      "policy_version": 1,
+      "quality": {
+        "eligible": true,
+        "issues": [],
+        "warnings": [
+          "Mass unit comes from a provider declaration or older cache, not the individual quote.",
+          "Variety is unspecified; equivalence to the reference yield is unverified."
+        ]
+      }
+    },
+    {
+      "crop": "Potato",
+      "date": "2026-12-30",
+      "district": "Bengaluru Urban",
+      "market": "Bengaluru APMC",
+      "commodity": "Potato",
+      "variety": "Potato",
+      "grade": "Medium",
+      "modal_price": 2100.0,
+      "min_price": 1600.0,
+      "max_price": 2600.0,
+      "unit": "INR/quintal",
+      "original_unit": "INR/quintal",
+      "unit_origin": "provider_declared",
+      "policy_version": 1,
+      "quality": {
+        "eligible": true,
+        "issues": [],
+        "warnings": [
+          "Mass unit comes from a provider declaration or older cache, not the individual quote."
+        ]
+      }
+    },
+    {
+      "crop": "Rice",
+      "date": "2026-12-30",
+      "district": "Bengaluru Urban",
+      "market": "Bengaluru APMC",
+      "commodity": "Rice",
+      "variety": "Dappa",
+      "grade": "Medium",
+      "modal_price": 4400.0,
+      "min_price": 4300.0,
+      "max_price": 4500.0,
+      "unit": "INR/quintal",
+      "original_unit": "INR/quintal",
+      "unit_origin": "provider_declared",
+      "policy_version": 1,
+      "quality": {
+        "eligible": true,
+        "issues": [],
+        "warnings": [
+          "Mass unit comes from a provider declaration or older cache, not the individual quote."
+        ]
+      }
+    },
+    {
+      "crop": "Rice",
+      "date": "2026-12-30",
+      "district": "Bengaluru Urban",
+      "market": "Bengaluru APMC",
+      "commodity": "Rice",
+      "variety": "Fine",
+      "grade": "Medium",
+      "modal_price": 8300.0,
+      "min_price": 7600.0,
+      "max_price": 9000.0,
+      "unit": "INR/quintal",
+      "original_unit": "INR/quintal",
+      "unit_origin": "provider_declared",
+      "policy_version": 1,
+      "quality": {
+        "eligible": true,
+        "issues": [],
+        "warnings": [
+          "Mass unit comes from a provider declaration or older cache, not the individual quote."
+        ]
+      }
+    },
+    {
+      "crop": "Rice",
+      "date": "2026-12-30",
+      "district": "Bengaluru Urban",
+      "market": "Bengaluru APMC",
+      "commodity": "Rice",
+      "variety": "Medium",
+      "grade": "Medium",
+      "modal_price": 7400.0,
+      "min_price": 6500.0,
+      "max_price": 8300.0,
+      "unit": "INR/quintal",
+      "original_unit": "INR/quintal",
+      "unit_origin": "provider_declared",
+      "policy_version": 1,
+      "quality": {
+        "eligible": true,
+        "issues": [],
+        "warnings": [
+          "Mass unit comes from a provider declaration or older cache, not the individual quote."
+        ]
+      }
+    },
+    {
+      "crop": "Tomato",
+      "date": "2026-12-30",
+      "district": "Bengaluru Urban",
+      "market": "Binny Mill (FF&V) Bengaluru APMC",
+      "commodity": "Tomato",
+      "variety": "Tomato",
+      "grade": "Local",
+      "modal_price": 1800.0,
+      "min_price": 1500.0,
+      "max_price": 2000.0,
+      "unit": "INR/quintal",
+      "original_unit": "INR/quintal",
+      "unit_origin": "provider_declared",
+      "policy_version": 1,
+      "quality": {
+        "eligible": true,
+        "issues": [],
+        "warnings": [
+          "Mass unit comes from a provider declaration or older cache, not the individual quote."
+        ]
+      }
+    },
+    {
+      "crop": "Tomato",
+      "date": "2026-12-30",
+      "district": "Ramanagara",
+      "market": "Ramanagara APMC",
+      "commodity": "Tomato",
+      "variety": "Tomato",
+      "grade": "Local",
+      "modal_price": 1000.0,
+      "min_price": 800.0,
+      "max_price": 1300.0,
+      "unit": "INR/quintal",
+      "original_unit": "INR/quintal",
+      "unit_origin": "provider_declared",
+      "policy_version": 1,
+      "quality": {
+        "eligible": true,
+        "issues": [],
+        "warnings": [
+          "Mass unit comes from a provider declaration or older cache, not the individual quote."
+        ]
+      }
+    },
+    {
+      "crop": "Rice",
+      "date": "2026-12-30",
+      "district": "Bidar",
+      "market": "Bidar APMC",
+      "commodity": "Rice",
+      "variety": "Broken Rice",
+      "grade": "Small",
+      "modal_price": 4000.0,
+      "min_price": 2900.0,
+      "max_price": 4500.0,
+      "unit": "INR/quintal",
+      "original_unit": "INR/quintal",
+      "unit_origin": "provider_declared",
+      "policy_version": 1,
+      "quality": {
+        "eligible": false,
+        "issues": [
+          "Rice by-products are incompatible with the generic crop reference yield."
+        ],
+        "warnings": [
+          "Mass unit comes from a provider declaration or older cache, not the individual quote."
+        ]
+      }
+    },
+    {
+      "crop": "Rice",
+      "date": "2026-12-30",
+      "district": "Bidar",
+      "market": "Bidar APMC",
+      "commodity": "Rice",
+      "variety": "CR 1009 (Coarse) Boiled",
+      "grade": "Small",
+      "modal_price": 6700.0,
+      "min_price": 4700.0,
+      "max_price": 7300.0,
+      "unit": "INR/quintal",
+      "original_unit": "INR/quintal",
+      "unit_origin": "provider_declared",
+      "policy_version": 1,
+      "quality": {
+        "eligible": false,
+        "issues": [
+          "Processed product or by-product cannot be combined with the whole-crop reference yield."
+        ],
+        "warnings": [
+          "Mass unit comes from a provider declaration or older cache, not the individual quote."
+        ]
+      }
+    },
+    {
+      "crop": "Arecanut",
+      "date": "2026-12-30",
+      "district": "Chamarajanagar",
+      "market": "Chamarajanagar APMC",
+      "commodity": "Arecanut(Betelnut/Supari)",
+      "variety": "Other",
+      "grade": "Local",
+      "modal_price": 18000.0,
+      "min_price": 18000.0,
+      "max_price": 20000.0,
+      "unit": "INR/quintal",
+      "original_unit": "INR/quintal",
+      "unit_origin": "provider_declared",
+      "policy_version": 1,
+      "quality": {
+        "eligible": false,
+        "issues": [
+          "This product requires an explicit record-level mass unit.",
+          "Arecanut product is not a recognized dry-nut variety; husk, fresh and unknown forms are excluded."
+        ],
+        "warnings": [
+          "Mass unit comes from a provider declaration or older cache, not the individual quote.",
+          "Variety is unspecified; equivalence to the reference yield is unverified."
+        ]
+      }
+    },
+    {
+      "crop": "Rice",
+      "date": "2026-12-30",
+      "district": "Chamarajanagar",
+      "market": "Chamarajanagar APMC",
+      "commodity": "Paddy(Common)",
+      "variety": "Paddy Medium",
+      "grade": "Local",
+      "modal_price": 3800.0,
+      "min_price": 3800.0,
+      "max_price": 3800.0,
+      "unit": "INR/quintal",
+      "original_unit": "INR/quintal",
+      "unit_origin": "provider_declared",
+      "policy_version": 1,
+      "quality": {
+        "eligible": true,
+        "issues": [],
+        "warnings": [
+          "Mass unit comes from a provider declaration or older cache, not the individual quote."
+        ]
+      }
+    },
+    {
+      "crop": "Ragi",
+      "date": "2026-12-30",
+      "district": "Chamarajanagar",
+      "market": "Gundlupet APMC",
+      "commodity": "Ragi(Finger Millet)",
+      "variety": "Local",
+      "grade": "Local",
+      "modal_price": 3200.0,
+      "min_price": 3200.0,
+      "max_price": 3200.0,
+      "unit": "INR/quintal",
+      "original_unit": "INR/quintal",
+      "unit_origin": "provider_declared",
+      "policy_version": 1,
+      "quality": {
+        "eligible": true,
+        "issues": [],
+        "warnings": [
+          "Mass unit comes from a provider declaration or older cache, not the individual quote.",
+          "Variety is unspecified; equivalence to the reference yield is unverified."
+        ]
+      }
+    },
+    {
+      "crop": "Tomato",
+      "date": "2026-12-30",
+      "district": "Chamarajanagar",
+      "market": "Gundlupet APMC",
+      "commodity": "Tomato",
+      "variety": "Tomato",
+      "grade": "Local",
+      "modal_price": 1100.0,
+      "min_price": 1100.0,
+      "max_price": 1200.0,
+      "unit": "INR/quintal",
+      "original_unit": "INR/quintal",
+      "unit_origin": "provider_declared",
+      "policy_version": 1,
+      "quality": {
+        "eligible": true,
+        "issues": [],
+        "warnings": [
+          "Mass unit comes from a provider declaration or older cache, not the individual quote."
+        ]
+      }
+    },
+    {
+      "crop": "Onion",
+      "date": "2026-12-30",
+      "district": "Chikkamagaluru",
+      "market": "Kadur APMC",
+      "commodity": "Onion",
+      "variety": "Onion",
+      "grade": "Medium",
+      "modal_price": 2378.0,
+      "min_price": 2378.0,
+      "max_price": 2775.0,
+      "unit": "INR/quintal",
+      "original_unit": "INR/quintal",
+      "unit_origin": "provider_declared",
+      "policy_version": 1,
+      "quality": {
+        "eligible": true,
+        "issues": [],
+        "warnings": [
+          "Mass unit comes from a provider declaration or older cache, not the individual quote."
+        ]
+      }
+    },
+    {
+      "crop": "Tomato",
+      "date": "2026-12-30",
+      "district": "Chikkamagaluru",
+      "market": "Kadur APMC",
+      "commodity": "Tomato",
+      "variety": "Tomato",
+      "grade": "Medium",
+      "modal_price": 1280.0,
+      "min_price": 1280.0,
+      "max_price": 1351.0,
+      "unit": "INR/quintal",
+      "original_unit": "INR/quintal",
+      "unit_origin": "provider_declared",
+      "policy_version": 1,
+      "quality": {
+        "eligible": true,
+        "issues": [],
+        "warnings": [
+          "Mass unit comes from a provider declaration or older cache, not the individual quote."
+        ]
+      }
+    },
+    {
+      "crop": "Rice",
+      "date": "2026-12-30",
+      "district": "Chikkamagaluru",
+      "market": "Mudigere APMC",
+      "commodity": "Paddy(Common)",
+      "variety": "Sanna Bhatta",
+      "grade": "Local",
+      "modal_price": 2400.0,
+      "min_price": 2400.0,
+      "max_price": 2400.0,
+      "unit": "INR/quintal",
+      "original_unit": "INR/quintal",
+      "unit_origin": "provider_declared",
+      "policy_version": 1,
+      "quality": {
+        "eligible": true,
+        "issues": [],
+        "warnings": [
+          "Mass unit comes from a provider declaration or older cache, not the individual quote."
+        ]
+      }
+    },
+    {
+      "crop": "Groundnut",
+      "date": "2026-12-30",
+      "district": "Chitradurga",
+      "market": "Challakere APMC",
+      "commodity": "Groundnut",
+      "variety": "Gejje",
+      "grade": "Local",
+      "modal_price": 7990.0,
+      "min_price": 4001.0,
+      "max_price": 10409.0,
+      "unit": "INR/quintal",
+      "original_unit": "INR/quintal",
+      "unit_origin": "provider_declared",
+      "policy_version": 1,
+      "quality": {
+        "eligible": true,
+        "issues": [],
+        "warnings": [
+          "Mass unit comes from a provider declaration or older cache, not the individual quote."
+        ]
+      }
+    },
+    {
+      "crop": "Arecanut",
+      "date": "2026-12-30",
+      "district": "Chitradurga",
+      "market": "Hiriyur APMC",
+      "commodity": "Arecanut(Betelnut/Supari)",
+      "variety": "Other",
+      "grade": "Local",
+      "modal_price": 18000.0,
+      "min_price": 18000.0,
+      "max_price": 18000.0,
+      "unit": "INR/quintal",
+      "original_unit": "INR/quintal",
+      "unit_origin": "provider_declared",
+      "policy_version": 1,
+      "quality": {
+        "eligible": false,
+        "issues": [
+          "This product requires an explicit record-level mass unit.",
+          "Arecanut product is not a recognized dry-nut variety; husk, fresh and unknown forms are excluded."
+        ],
+        "warnings": [
+          "Mass unit comes from a provider declaration or older cache, not the individual quote.",
+          "Variety is unspecified; equivalence to the reference yield is unverified."
+        ]
+      }
+    },
+    {
+      "crop": "Coconut",
+      "date": "2026-12-30",
+      "district": "Chitradurga",
+      "market": "Hiriyur APMC",
+      "commodity": "Coconut",
+      "variety": "Small",
+      "grade": "Small",
+      "modal_price": 22000.0,
+      "min_price": 22000.0,
+      "max_price": 22000.0,
+      "unit": "INR/quintal",
+      "original_unit": "INR/quintal",
+      "unit_origin": "provider_declared",
+      "policy_version": 1,
+      "quality": {
+        "eligible": false,
+        "issues": [
+          "Outside the configured review range INR 1,000-12,000/quintal; verify unit and product.",
+          "This product requires an explicit record-level mass unit.",
+          "Only explicitly dehusked mass-priced coconut is eligible; count, copra and unknown forms are excluded."
+        ],
+        "warnings": [
+          "Mass unit comes from a provider declaration or older cache, not the individual quote."
+        ]
+      }
+    },
+    {
+      "crop": "Arecanut",
+      "date": "2026-12-30",
+      "district": "Chitradurga",
+      "market": "Holalkere APMC",
+      "commodity": "Arecanut(Betelnut/Supari)",
+      "variety": "Other",
+      "grade": "Local",
+      "modal_price": 25412.0,
+      "min_price": 20000.0,
+      "max_price": 28000.0,
+      "unit": "INR/quintal",
+      "original_unit": "INR/quintal",
+      "unit_origin": "provider_declared",
+      "policy_version": 1,
+      "quality": {
+        "eligible": false,
+        "issues": [
+          "This product requires an explicit record-level mass unit.",
+          "Arecanut product is not a recognized dry-nut variety; husk, fresh and unknown forms are excluded."
+        ],
+        "warnings": [
+          "Mass unit comes from a provider declaration or older cache, not the individual quote.",
+          "Variety is unspecified; equivalence to the reference yield is unverified."
+        ]
+      }
+    },
+    {
+      "crop": "Maize",
+      "date": "2026-12-30",
+      "district": "Chitradurga",
+      "market": "Holalkere APMC",
+      "commodity": "Maize",
+      "variety": "Yellow",
+      "grade": "Local",
+      "modal_price": 3000.0,
+      "min_price": 3000.0,
+      "max_price": 3000.0,
+      "unit": "INR/quintal",
+      "original_unit": "INR/quintal",
+      "unit_origin": "provider_declared",
+      "policy_version": 1,
+      "quality": {
+        "eligible": true,
+        "issues": [],
+        "warnings": [
+          "Mass unit comes from a provider declaration or older cache, not the individual quote."
+        ]
+      }
+    },
+    {
+      "crop": "Arecanut",
+      "date": "2026-12-30",
+      "district": "Dakshina Kannada",
+      "market": "Bantwala APMC",
+      "commodity": "Arecanut(Betelnut/Supari)",
+      "variety": "Cqca",
+      "grade": "Local",
+      "modal_price": 29700.0,
+      "min_price": 18000.0,
+      "max_price": 30000.0,
+      "unit": "INR/quintal",
+      "original_unit": "INR/quintal",
+      "unit_origin": "provider_declared",
+      "policy_version": 1,
+      "quality": {
+        "eligible": false,
+        "issues": [
+          "This product requires an explicit record-level mass unit.",
+          "Arecanut product is not a recognized dry-nut variety; husk, fresh and unknown forms are excluded."
+        ],
+        "warnings": [
+          "Mass unit comes from a provider declaration or older cache, not the individual quote."
+        ]
+      }
+    },
+    {
+      "crop": "Arecanut",
+      "date": "2026-12-30",
+      "district": "Dakshina Kannada",
+      "market": "Bantwala APMC",
+      "commodity": "Arecanut(Betelnut/Supari)",
+      "variety": "Old Variety",
+      "grade": "Local",
+      "modal_price": 44700.0,
+      "min_price": 33500.0,
+      "max_price": 53000.0,
+      "unit": "INR/quintal",
+      "original_unit": "INR/quintal",
+      "unit_origin": "provider_declared",
+      "policy_version": 1,
+      "quality": {
+        "eligible": false,
+        "issues": [
+          "This product requires an explicit record-level mass unit.",
+          "Arecanut product is not a recognized dry-nut variety; husk, fresh and unknown forms are excluded."
+        ],
+        "warnings": [
+          "Mass unit comes from a provider declaration or older cache, not the individual quote."
+        ]
+      }
+    },
+    {
+      "crop": "Rice",
+      "date": "2026-12-30",
+      "district": "Dakshina Kannada",
+      "market": "Bantwala APMC",
+      "commodity": "Rice",
+      "variety": "Other",
+      "grade": "Local",
+      "modal_price": 3150.0,
+      "min_price": 2800.0,
+      "max_price": 4000.0,
+      "unit": "INR/quintal",
+      "original_unit": "INR/quintal",
+      "unit_origin": "provider_declared",
+      "policy_version": 1,
+      "quality": {
+        "eligible": true,
+        "issues": [],
+        "warnings": [
+          "Mass unit comes from a provider declaration or older cache, not the individual quote.",
+          "Variety is unspecified; equivalence to the reference yield is unverified."
+        ]
+      }
+    },
+    {
+      "crop": "Arecanut",
+      "date": "2026-12-30",
+      "district": "Dakshina Kannada",
+      "market": "Belthangdi APMC",
+      "commodity": "Arecanut(Betelnut/Supari)",
+      "variety": "Cqca",
+      "grade": "Local",
+      "modal_price": 18000.0,
+      "min_price": 15000.0,
+      "max_price": 26000.0,
+      "unit": "INR/quintal",
+      "original_unit": "INR/quintal",
+      "unit_origin": "provider_declared",
+      "policy_version": 1,
+      "quality": {
+        "eligible": false,
+        "issues": [
+          "This product requires an explicit record-level mass unit.",
+          "Arecanut product is not a recognized dry-nut variety; husk, fresh and unknown forms are excluded."
+        ],
+        "warnings": [
+          "Mass unit comes from a provider declaration or older cache, not the individual quote."
+        ]
+      }
+    },
+    {
+      "crop": "Arecanut",
+      "date": "2026-12-30",
+      "district": "Dakshina Kannada",
+      "market": "Belthangdi APMC",
+      "commodity": "Arecanut(Betelnut/Supari)",
+      "variety": "New Variety",
+      "grade": "Local",
+      "modal_price": 27000.0,
+      "min_price": 25000.0,
+      "max_price": 33000.0,
+      "unit": "INR/quintal",
+      "original_unit": "INR/quintal",
+      "unit_origin": "provider_declared",
+      "policy_version": 1,
+      "quality": {
+        "eligible": false,
+        "issues": [
+          "This product requires an explicit record-level mass unit.",
+          "Arecanut product is not a recognized dry-nut variety; husk, fresh and unknown forms are excluded."
+        ],
+        "warnings": [
+          "Mass unit comes from a provider declaration or older cache, not the individual quote."
+        ]
+      }
+    },
+    {
+      "crop": "Arecanut",
+      "date": "2026-12-30",
+      "district": "Dakshina Kannada",
+      "market": "Belthangdi APMC",
+      "commodity": "Arecanut(Betelnut/Supari)",
+      "variety": "Other",
+      "grade": "Local",
+      "modal_price": 22500.0,
+      "min_price": 18000.0,
+      "max_price": 28000.0,
+      "unit": "INR/quintal",
+      "original_unit": "INR/quintal",
+      "unit_origin": "provider_declared",
+      "policy_version": 1,
+      "quality": {
+        "eligible": false,
+        "issues": [
+          "This product requires an explicit record-level mass unit.",
+          "Arecanut product is not a recognized dry-nut variety; husk, fresh and unknown forms are excluded."
+        ],
+        "warnings": [
+          "Mass unit comes from a provider declaration or older cache, not the individual quote.",
+          "Variety is unspecified; equivalence to the reference yield is unverified."
+        ]
+      }
+    },
+    {
+      "crop": "Rice",
+      "date": "2026-12-30",
+      "district": "Dakshina Kannada",
+      "market": "Belthangdi APMC",
+      "commodity": "Paddy(Common)",
+      "variety": "Paddy",
+      "grade": "Local",
+      "modal_price": 2950.0,
+      "min_price": 2800.0,
+      "max_price": 3500.0,
+      "unit": "INR/quintal",
+      "original_unit": "INR/quintal",
+      "unit_origin": "provider_declared",
+      "policy_version": 1,
+      "quality": {
+        "eligible": true,
+        "issues": [],
+        "warnings": [
+          "Mass unit comes from a provider declaration or older cache, not the individual quote."
+        ]
+      }
+    },
+    {
+      "crop": "Rice",
+      "date": "2026-12-30",
+      "district": "Dakshina Kannada",
+      "market": "Belthangdi APMC",
+      "commodity": "Rice",
+      "variety": "Boiled Rice",
+      "grade": "Local",
+      "modal_price": 5600.0,
+      "min_price": 2800.0,
+      "max_price": 7500.0,
+      "unit": "INR/quintal",
+      "original_unit": "INR/quintal",
+      "unit_origin": "provider_declared",
+      "policy_version": 1,
+      "quality": {
+        "eligible": false,
+        "issues": [
+          "Processed product or by-product cannot be combined with the whole-crop reference yield."
+        ],
+        "warnings": [
+          "Mass unit comes from a provider declaration or older cache, not the individual quote."
+        ]
+      }
+    },
+    {
+      "crop": "Arecanut",
+      "date": "2026-12-30",
+      "district": "Dakshina Kannada",
+      "market": "Puttur APMC",
+      "commodity": "Arecanut(Betelnut/Supari)",
+      "variety": "Cqca",
+      "grade": "Local",
+      "modal_price": 24500.0,
+      "min_price": 20000.0,
+      "max_price": 26000.0,
+      "unit": "INR/quintal",
+      "original_unit": "INR/quintal",
+      "unit_origin": "provider_declared",
+      "policy_version": 1,
+      "quality": {
+        "eligible": false,
+        "issues": [
+          "This product requires an explicit record-level mass unit.",
+          "Arecanut product is not a recognized dry-nut variety; husk, fresh and unknown forms are excluded."
+        ],
+        "warnings": [
+          "Mass unit comes from a provider declaration or older cache, not the individual quote."
+        ]
+      }
+    },
+    {
+      "crop": "Arecanut",
+      "date": "2026-12-30",
+      "district": "Dakshina Kannada",
+      "market": "Puttur APMC",
+      "commodity": "Arecanut(Betelnut/Supari)",
+      "variety": "New Variety",
+      "grade": "Local",
+      "modal_price": 31000.0,
+      "min_price": 28000.0,
+      "max_price": 33500.0,
+      "unit": "INR/quintal",
+      "original_unit": "INR/quintal",
+      "unit_origin": "provider_declared",
+      "policy_version": 1,
+      "quality": {
+        "eligible": false,
+        "issues": [
+          "This product requires an explicit record-level mass unit.",
+          "Arecanut product is not a recognized dry-nut variety; husk, fresh and unknown forms are excluded."
+        ],
+        "warnings": [
+          "Mass unit comes from a provider declaration or older cache, not the individual quote."
+        ]
+      }
+    },
+    {
+      "crop": "Arecanut",
+      "date": "2026-12-30",
+      "district": "Dakshina Kannada",
+      "market": "Sulya APMC",
+      "commodity": "Arecanut(Betelnut/Supari)",
+      "variety": "Cqca",
+      "grade": "Local",
+      "modal_price": 26000.0,
+      "min_price": 16000.0,
+      "max_price": 30000.0,
+      "unit": "INR/quintal",
+      "original_unit": "INR/quintal",
+      "unit_origin": "provider_declared",
+      "policy_version": 1,
+      "quality": {
+        "eligible": false,
+        "issues": [
+          "This product requires an explicit record-level mass unit.",
+          "Arecanut product is not a recognized dry-nut variety; husk, fresh and unknown forms are excluded."
+        ],
+        "warnings": [
+          "Mass unit comes from a provider declaration or older cache, not the individual quote."
+        ]
+      }
+    },
+    {
+      "crop": "Arecanut",
+      "date": "2026-12-30",
+      "district": "Dakshina Kannada",
+      "market": "Sulya APMC",
+      "commodity": "Arecanut(Betelnut/Supari)",
+      "variety": "Old Variety",
+      "grade": "Local",
+      "modal_price": 41500.0,
+      "min_price": 37000.0,
+      "max_price": 45000.0,
+      "unit": "INR/quintal",
+      "original_unit": "INR/quintal",
+      "unit_origin": "provider_declared",
+      "policy_version": 1,
+      "quality": {
+        "eligible": false,
+        "issues": [
+          "This product requires an explicit record-level mass unit.",
+          "Arecanut product is not a recognized dry-nut variety; husk, fresh and unknown forms are excluded."
+        ],
+        "warnings": [
+          "Mass unit comes from a provider declaration or older cache, not the individual quote."
+        ]
+      }
+    },
+    {
+      "crop": "Coconut",
+      "date": "2026-12-30",
+      "district": "Dakshina Kannada",
+      "market": "Sulya APMC",
+      "commodity": "Coconut",
+      "variety": "Small",
+      "grade": "Local",
+      "modal_price": 24000.0,
+      "min_price": 22000.0,
+      "max_price": 26000.0,
+      "unit": "INR/quintal",
+      "original_unit": "INR/quintal",
+      "unit_origin": "provider_declared",
+      "policy_version": 1,
+      "quality": {
+        "eligible": false,
+        "issues": [
+          "Outside the configured review range INR 1,000-12,000/quintal; verify unit and product.",
+          "This product requires an explicit record-level mass unit.",
+          "Only explicitly dehusked mass-priced coconut is eligible; count, copra and unknown forms are excluded."
+        ],
+        "warnings": [
+          "Mass unit comes from a provider declaration or older cache, not the individual quote."
+        ]
+      }
+    },
+    {
+      "crop": "Maize",
+      "date": "2026-12-30",
+      "district": "Davanagere",
+      "market": "Channagiri APMC",
+      "commodity": "Maize",
+      "variety": "Local",
+      "grade": "Grade Range-1",
+      "modal_price": 2950.0,
+      "min_price": 2900.0,
+      "max_price": 3000.0,
+      "unit": "INR/quintal",
+      "original_unit": "INR/quintal",
+      "unit_origin": "provider_declared",
+      "policy_version": 1,
+      "quality": {
+        "eligible": true,
+        "issues": [],
+        "warnings": [
+          "Mass unit comes from a provider declaration or older cache, not the individual quote.",
+          "Variety is unspecified; equivalence to the reference yield is unverified."
+        ]
+      }
+    },
+    {
+      "crop": "Maize",
+      "date": "2026-12-30",
+      "district": "Davanagere",
+      "market": "Davangere APMC",
+      "commodity": "Maize",
+      "variety": "Local",
+      "grade": "Local",
+      "modal_price": 3160.0,
+      "min_price": 3056.0,
+      "max_price": 3193.0,
+      "unit": "INR/quintal",
+      "original_unit": "INR/quintal",
+      "unit_origin": "provider_declared",
+      "policy_version": 1,
+      "quality": {
+        "eligible": true,
+        "issues": [],
+        "warnings": [
+          "Mass unit comes from a provider declaration or older cache, not the individual quote.",
+          "Variety is unspecified; equivalence to the reference yield is unverified."
+        ]
+      }
+    },
+    {
+      "crop": "Onion",
+      "date": "2026-12-30",
+      "district": "Davanagere",
+      "market": "Davangere APMC",
+      "commodity": "Onion",
+      "variety": "Onion",
+      "grade": "Local",
+      "modal_price": 2600.0,
+      "min_price": 2000.0,
+      "max_price": 3200.0,
+      "unit": "INR/quintal",
+      "original_unit": "INR/quintal",
+      "unit_origin": "provider_declared",
+      "policy_version": 1,
+      "quality": {
+        "eligible": true,
+        "issues": [],
+        "warnings": [
+          "Mass unit comes from a provider declaration or older cache, not the individual quote."
+        ]
+      }
+    },
+    {
+      "crop": "Rice",
+      "date": "2026-12-30",
+      "district": "Davanagere",
+      "market": "Davangere APMC",
+      "commodity": "Paddy(Common)",
+      "variety": "Paddy Medium",
+      "grade": "Local",
+      "modal_price": 4110.0,
+      "min_price": 3729.0,
+      "max_price": 4292.0,
+      "unit": "INR/quintal",
+      "original_unit": "INR/quintal",
+      "unit_origin": "provider_declared",
+      "policy_version": 1,
+      "quality": {
+        "eligible": true,
+        "issues": [],
+        "warnings": [
+          "Mass unit comes from a provider declaration or older cache, not the individual quote."
+        ]
+      }
+    },
+    {
+      "crop": "Potato",
+      "date": "2026-12-30",
+      "district": "Davanagere",
+      "market": "Davangere APMC",
+      "commodity": "Potato",
+      "variety": "Potato",
+      "grade": "Local",
+      "modal_price": 1200.0,
+      "min_price": 800.0,
+      "max_price": 2300.0,
+      "unit": "INR/quintal",
+      "original_unit": "INR/quintal",
+      "unit_origin": "provider_declared",
+      "policy_version": 1,
+      "quality": {
+        "eligible": true,
+        "issues": [],
+        "warnings": [
+          "Mass unit comes from a provider declaration or older cache, not the individual quote."
+        ]
+      }
+    },
+    {
+      "crop": "Ragi",
+      "date": "2026-12-30",
+      "district": "Davanagere",
+      "market": "Davangere APMC",
+      "commodity": "Ragi(Finger Millet)",
+      "variety": "Local",
+      "grade": "Local",
+      "modal_price": 3402.0,
+      "min_price": 3301.0,
+      "max_price": 3499.0,
+      "unit": "INR/quintal",
+      "original_unit": "INR/quintal",
+      "unit_origin": "provider_declared",
+      "policy_version": 1,
+      "quality": {
+        "eligible": true,
+        "issues": [],
+        "warnings": [
+          "Mass unit comes from a provider declaration or older cache, not the individual quote.",
+          "Variety is unspecified; equivalence to the reference yield is unverified."
+        ]
+      }
+    },
+    {
+      "crop": "Tur",
+      "date": "2026-12-30",
+      "district": "Davanagere",
+      "market": "Davangere APMC",
+      "commodity": "Red gram/Arhar/Tur(whole)",
+      "variety": "Arhar (Whole)",
+      "grade": "Local",
+      "modal_price": 8676.0,
+      "min_price": 8569.0,
+      "max_price": 8729.0,
+      "unit": "INR/quintal",
+      "original_unit": "INR/quintal",
+      "unit_origin": "provider_declared",
+      "policy_version": 1,
+      "quality": {
+        "eligible": true,
+        "issues": [],
+        "warnings": [
+          "Mass unit comes from a provider declaration or older cache, not the individual quote."
+        ]
+      }
+    },
+    {
+      "crop": "Rice",
+      "date": "2026-12-30",
+      "district": "Davanagere",
+      "market": "Davangere APMC",
+      "commodity": "Rice",
+      "variety": "Medium",
+      "grade": "Local",
+      "modal_price": 3610.0,
+      "min_price": 3000.0,
+      "max_price": 3950.0,
+      "unit": "INR/quintal",
+      "original_unit": "INR/quintal",
+      "unit_origin": "provider_declared",
+      "policy_version": 1,
+      "quality": {
+        "eligible": true,
+        "issues": [],
+        "warnings": [
+          "Mass unit comes from a provider declaration or older cache, not the individual quote."
+        ]
+      }
+    },
+    {
+      "crop": "Tomato",
+      "date": "2026-12-30",
+      "district": "Davanagere",
+      "market": "Davangere APMC",
+      "commodity": "Tomato",
+      "variety": "Tomato",
+      "grade": "Local",
+      "modal_price": 600.0,
+      "min_price": 300.0,
+      "max_price": 1500.0,
+      "unit": "INR/quintal",
+      "original_unit": "INR/quintal",
+      "unit_origin": "provider_declared",
+      "policy_version": 1,
+      "quality": {
+        "eligible": true,
+        "issues": [],
+        "warnings": [
+          "Mass unit comes from a provider declaration or older cache, not the individual quote."
+        ]
+      }
+    },
+    {
+      "crop": "Arecanut",
+      "date": "2026-12-30",
+      "district": "Davanagere",
+      "market": "Honnali APMC",
+      "commodity": "Arecanut(Betelnut/Supari)",
+      "variety": "EDI",
+      "grade": "Medium",
+      "modal_price": 21500.0,
+      "min_price": 21500.0,
+      "max_price": 21500.0,
+      "unit": "INR/quintal",
+      "original_unit": "INR/quintal",
+      "unit_origin": "provider_declared",
+      "policy_version": 1,
+      "quality": {
+        "eligible": false,
+        "issues": [
+          "This product requires an explicit record-level mass unit.",
+          "Arecanut product is not a recognized dry-nut variety; husk, fresh and unknown forms are excluded."
+        ],
+        "warnings": [
+          "Mass unit comes from a provider declaration or older cache, not the individual quote."
+        ]
+      }
+    },
+    {
+      "crop": "Coconut",
+      "date": "2026-12-30",
+      "district": "Davanagere",
+      "market": "Honnali APMC",
+      "commodity": "Coconut",
+      "variety": "Small",
+      "grade": "Medium",
+      "modal_price": 38000.0,
+      "min_price": 21000.0,
+      "max_price": 47000.0,
+      "unit": "INR/quintal",
+      "original_unit": "INR/quintal",
+      "unit_origin": "provider_declared",
+      "policy_version": 1,
+      "quality": {
+        "eligible": false,
+        "issues": [
+          "Outside the configured review range INR 1,000-12,000/quintal; verify unit and product.",
+          "This product requires an explicit record-level mass unit.",
+          "Only explicitly dehusked mass-priced coconut is eligible; count, copra and unknown forms are excluded."
+        ],
+        "warnings": [
+          "Mass unit comes from a provider declaration or older cache, not the individual quote."
+        ]
+      }
+    },
+    {
+      "crop": "Maize",
+      "date": "2026-12-30",
+      "district": "Davanagere",
+      "market": "Jagalur APMC",
+      "commodity": "Maize",
+      "variety": "Local",
+      "grade": "Local",
+      "modal_price": 2500.0,
+      "min_price": 2500.0,
+      "max_price": 2500.0,
+      "unit": "INR/quintal",
+      "original_unit": "INR/quintal",
+      "unit_origin": "provider_declared",
+      "policy_version": 1,
+      "quality": {
+        "eligible": true,
+        "issues": [],
+        "warnings": [
+          "Mass unit comes from a provider declaration or older cache, not the individual quote.",
+          "Variety is unspecified; equivalence to the reference yield is unverified."
+        ]
+      }
+    },
+    {
+      "crop": "Gram",
+      "date": "2026-12-30",
+      "district": "Dharwad",
+      "market": "APMC Hubballi",
+      "commodity": "Bengal Gram(Gram)(Whole)",
+      "variety": "Jawari/Local",
+      "grade": "Local",
+      "modal_price": 6877.0,
+      "min_price": 5149.0,
+      "max_price": 7606.0,
+      "unit": "INR/quintal",
+      "original_unit": "INR/quintal",
+      "unit_origin": "provider_declared",
+      "policy_version": 1,
+      "quality": {
+        "eligible": true,
+        "issues": [],
+        "warnings": [
+          "Mass unit comes from a provider declaration or older cache, not the individual quote."
+        ]
+      }
+    },
+    {
+      "crop": "Urad",
+      "date": "2026-12-30",
+      "district": "Dharwad",
+      "market": "APMC Hubballi",
+      "commodity": "Black Gram(Urd Beans)(Whole)",
+      "variety": "Black Gram (Whole)",
+      "grade": "Local",
+      "modal_price": 8676.0,
+      "min_price": 8510.0,
+      "max_price": 8731.0,
+      "unit": "INR/quintal",
+      "original_unit": "INR/quintal",
+      "unit_origin": "provider_declared",
+      "policy_version": 1,
+      "quality": {
+        "eligible": true,
+        "issues": [],
+        "warnings": [
+          "Mass unit comes from a provider declaration or older cache, not the individual quote."
+        ]
+      }
+    },
+    {
+      "crop": "Moong",
+      "date": "2026-12-30",
+      "district": "Dharwad",
+      "market": "APMC Hubballi",
+      "commodity": "Green Gram(Moong)(Whole)",
+      "variety": "Green (Whole)",
+      "grade": "Local",
+      "modal_price": 7637.0,
+      "min_price": 1375.0,
+      "max_price": 8911.0,
+      "unit": "INR/quintal",
+      "original_unit": "INR/quintal",
+      "unit_origin": "provider_declared",
+      "policy_version": 1,
+      "quality": {
+        "eligible": true,
+        "issues": [],
+        "warnings": [
+          "Mass unit comes from a provider declaration or older cache, not the individual quote."
+        ]
+      }
+    },
+    {
+      "crop": "Groundnut",
+      "date": "2026-12-30",
+      "district": "Dharwad",
+      "market": "APMC Hubballi",
+      "commodity": "Groundnut",
+      "variety": "Gejje",
+      "grade": "Local",
+      "modal_price": 5633.0,
+      "min_price": 3190.0,
+      "max_price": 7300.0,
+      "unit": "INR/quintal",
+      "original_unit": "INR/quintal",
+      "unit_origin": "provider_declared",
+      "policy_version": 1,
+      "quality": {
+        "eligible": true,
+        "issues": [],
+        "warnings": [
+          "Mass unit comes from a provider declaration or older cache, not the individual quote."
+        ]
+      }
+    },
+    {
+      "crop": "Jowar",
+      "date": "2026-12-30",
+      "district": "Dharwad",
+      "market": "APMC Hubballi",
+      "commodity": "Jowar(Sorghum)",
+      "variety": "Jowar ( White)",
+      "grade": "Local",
+      "modal_price": 4091.0,
+      "min_price": 2052.0,
+      "max_price": 6129.0,
+      "unit": "INR/quintal",
+      "original_unit": "INR/quintal",
+      "unit_origin": "provider_declared",
+      "policy_version": 1,
+      "quality": {
+        "eligible": true,
+        "issues": [],
+        "warnings": [
+          "Mass unit comes from a provider declaration or older cache, not the individual quote."
+        ]
+      }
+    },
+    {
+      "crop": "Maize",
+      "date": "2026-12-30",
+      "district": "Dharwad",
+      "market": "APMC Hubballi",
+      "commodity": "Maize",
+      "variety": "Local",
+      "grade": "Local",
+      "modal_price": 2916.0,
+      "min_price": 2916.0,
+      "max_price": 2916.0,
+      "unit": "INR/quintal",
+      "original_unit": "INR/quintal",
+      "unit_origin": "provider_declared",
+      "policy_version": 1,
+      "quality": {
+        "eligible": true,
+        "issues": [],
+        "warnings": [
+          "Mass unit comes from a provider declaration or older cache, not the individual quote.",
+          "Variety is unspecified; equivalence to the reference yield is unverified."
+        ]
+      }
+    },
+    {
+      "crop": "Onion",
+      "date": "2026-12-30",
+      "district": "Dharwad",
+      "market": "APMC Hubballi",
+      "commodity": "Onion",
+      "variety": "Local",
+      "grade": "Local",
+      "modal_price": 2100.0,
+      "min_price": 500.0,
+      "max_price": 2500.0,
+      "unit": "INR/quintal",
+      "original_unit": "INR/quintal",
+      "unit_origin": "provider_declared",
+      "policy_version": 1,
+      "quality": {
+        "eligible": true,
+        "issues": [],
+        "warnings": [
+          "Mass unit comes from a provider declaration or older cache, not the individual quote.",
+          "Variety is unspecified; equivalence to the reference yield is unverified."
+        ]
+      }
+    },
+    {
+      "crop": "Onion",
+      "date": "2026-12-30",
+      "district": "Dharwad",
+      "market": "APMC Hubballi",
+      "commodity": "Onion",
+      "variety": "Puna",
+      "grade": "Local",
+      "modal_price": 3500.0,
+      "min_price": 1000.0,
+      "max_price": 4600.0,
+      "unit": "INR/quintal",
+      "original_unit": "INR/quintal",
+      "unit_origin": "provider_declared",
+      "policy_version": 1,
+      "quality": {
+        "eligible": true,
+        "issues": [],
+        "warnings": [
+          "Mass unit comes from a provider declaration or older cache, not the individual quote."
+        ]
+      }
+    },
+    {
+      "crop": "Potato",
+      "date": "2026-12-30",
+      "district": "Dharwad",
+      "market": "APMC Hubballi",
+      "commodity": "Potato",
+      "variety": "Potato",
+      "grade": "Local",
+      "modal_price": 1600.0,
+      "min_price": 1300.0,
+      "max_price": 1800.0,
+      "unit": "INR/quintal",
+      "original_unit": "INR/quintal",
+      "unit_origin": "provider_declared",
+      "policy_version": 1,
+      "quality": {
+        "eligible": true,
+        "issues": [],
+        "warnings": [
+          "Mass unit comes from a provider declaration or older cache, not the individual quote."
+        ]
+      }
+    },
+    {
+      "crop": "Tur",
+      "date": "2026-12-30",
+      "district": "Dharwad",
+      "market": "APMC Hubballi",
+      "commodity": "Red gram/Arhar/Tur(whole)",
+      "variety": "Arhar (Whole)",
+      "grade": "Local",
+      "modal_price": 8227.0,
+      "min_price": 7275.0,
+      "max_price": 8431.0,
+      "unit": "INR/quintal",
+      "original_unit": "INR/quintal",
+      "unit_origin": "provider_declared",
+      "policy_version": 1,
+      "quality": {
+        "eligible": true,
+        "issues": [],
+        "warnings": [
+          "Mass unit comes from a provider declaration or older cache, not the individual quote."
+        ]
+      }
+    },
+    {
+      "crop": "Soybean",
+      "date": "2026-12-30",
+      "district": "Dharwad",
+      "market": "APMC Hubballi",
+      "commodity": "Soyabean",
+      "variety": "Soyabeen",
+      "grade": "Local",
+      "modal_price": 7520.0,
+      "min_price": 7010.0,
+      "max_price": 7630.0,
+      "unit": "INR/quintal",
+      "original_unit": "INR/quintal",
+      "unit_origin": "provider_declared",
+      "policy_version": 1,
+      "quality": {
+        "eligible": true,
+        "issues": [],
+        "warnings": [
+          "Mass unit comes from a provider declaration or older cache, not the individual quote."
+        ]
+      }
+    },
+    {
+      "crop": "Wheat",
+      "date": "2026-12-30",
+      "district": "Dharwad",
+      "market": "APMC Hubballi",
+      "commodity": "Wheat",
+      "variety": "Jawari",
+      "grade": "Local",
+      "modal_price": 2896.0,
+      "min_price": 2710.0,
+      "max_price": 3826.0,
+      "unit": "INR/quintal",
+      "original_unit": "INR/quintal",
+      "unit_origin": "provider_declared",
+      "policy_version": 1,
+      "quality": {
+        "eligible": true,
+        "issues": [],
+        "warnings": [
+          "Mass unit comes from a provider declaration or older cache, not the individual quote."
+        ]
+      }
+    },
+    {
+      "crop": "Cotton",
+      "date": "2026-12-30",
+      "district": "Haveri",
+      "market": "Haveri APMC",
+      "commodity": "Cotton",
+      "variety": "Narma BT Cotton",
+      "grade": "FAQ",
+      "modal_price": 8835.0,
+      "min_price": 8799.0,
+      "max_price": 8909.0,
+      "unit": "INR/quintal",
+      "original_unit": "INR/quintal",
+      "unit_origin": "provider_declared",
+      "policy_version": 1,
+      "quality": {
+        "eligible": true,
+        "issues": [],
+        "warnings": [
+          "Mass unit comes from a provider declaration or older cache, not the individual quote."
+        ]
+      }
+    },
+    {
+      "crop": "Maize",
+      "date": "2026-12-30",
+      "district": "Haveri",
+      "market": "Haveri APMC",
+      "commodity": "Maize",
+      "variety": "Local",
+      "grade": "Local",
+      "modal_price": 2950.0,
+      "min_price": 2950.0,
+      "max_price": 2950.0,
+      "unit": "INR/quintal",
+      "original_unit": "INR/quintal",
+      "unit_origin": "provider_declared",
+      "policy_version": 1,
+      "quality": {
+        "eligible": true,
+        "issues": [],
+        "warnings": [
+          "Mass unit comes from a provider declaration or older cache, not the individual quote.",
+          "Variety is unspecified; equivalence to the reference yield is unverified."
+        ]
+      }
+    },
+    {
+      "crop": "Soybean",
+      "date": "2026-12-30",
+      "district": "Haveri",
+      "market": "Haveri APMC",
+      "commodity": "Soyabean",
+      "variety": "Soyabeen",
+      "grade": "FAQ",
+      "modal_price": 7800.0,
+      "min_price": 7500.0,
+      "max_price": 8400.0,
+      "unit": "INR/quintal",
+      "original_unit": "INR/quintal",
+      "unit_origin": "provider_declared",
+      "policy_version": 1,
+      "quality": {
+        "eligible": true,
+        "issues": [],
+        "warnings": [
+          "Mass unit comes from a provider declaration or older cache, not the individual quote."
+        ]
+      }
+    },
+    {
+      "crop": "Potato",
+      "date": "2026-12-30",
+      "district": "Haveri",
+      "market": "Ranebennur APMC",
+      "commodity": "Potato",
+      "variety": "Other",
+      "grade": "Medium",
+      "modal_price": 1500.0,
+      "min_price": 600.0,
+      "max_price": 2000.0,
+      "unit": "INR/quintal",
+      "original_unit": "INR/quintal",
+      "unit_origin": "provider_declared",
+      "policy_version": 1,
+      "quality": {
+        "eligible": true,
+        "issues": [],
+        "warnings": [
+          "Mass unit comes from a provider declaration or older cache, not the individual quote.",
+          "Variety is unspecified; equivalence to the reference yield is unverified."
+        ]
+      }
+    },
+    {
+      "crop": "Rice",
+      "date": "2026-12-30",
+      "district": "Haveri",
+      "market": "Ranebennur APMC",
+      "commodity": "Rice",
+      "variety": "Fine",
+      "grade": "Medium",
+      "modal_price": 7540.0,
+      "min_price": 6800.0,
+      "max_price": 8280.0,
+      "unit": "INR/quintal",
+      "original_unit": "INR/quintal",
+      "unit_origin": "provider_declared",
+      "policy_version": 1,
+      "quality": {
+        "eligible": true,
+        "issues": [],
+        "warnings": [
+          "Mass unit comes from a provider declaration or older cache, not the individual quote."
+        ]
+      }
+    },
+    {
+      "crop": "Onion",
+      "date": "2026-12-30",
+      "district": "Kalaburagi",
+      "market": "Kalaburagi APMC",
+      "commodity": "Onion",
+      "variety": "Onion",
+      "grade": "Local",
+      "modal_price": 1450.0,
+      "min_price": 100.0,
+      "max_price": 2800.0,
+      "unit": "INR/quintal",
+      "original_unit": "INR/quintal",
+      "unit_origin": "provider_declared",
+      "policy_version": 1,
+      "quality": {
+        "eligible": true,
+        "issues": [],
+        "warnings": [
+          "Mass unit comes from a provider declaration or older cache, not the individual quote."
+        ]
+      }
+    },
+    {
+      "crop": "Potato",
+      "date": "2026-12-30",
+      "district": "Kalaburagi",
+      "market": "Kalaburagi APMC",
+      "commodity": "Potato",
+      "variety": "Potato",
+      "grade": "Local",
+      "modal_price": 1100.0,
+      "min_price": 1000.0,
+      "max_price": 1200.0,
+      "unit": "INR/quintal",
+      "original_unit": "INR/quintal",
+      "unit_origin": "provider_declared",
+      "policy_version": 1,
+      "quality": {
+        "eligible": true,
+        "issues": [],
+        "warnings": [
+          "Mass unit comes from a provider declaration or older cache, not the individual quote."
+        ]
+      }
+    },
+    {
+      "crop": "Tur",
+      "date": "2026-12-30",
+      "district": "Kalaburagi",
+      "market": "Kalaburagi APMC",
+      "commodity": "Red gram/Arhar/Tur(whole)",
+      "variety": "Arhar (Whole)",
+      "grade": "Local",
+      "modal_price": 9596.0,
+      "min_price": 6800.0,
+      "max_price": 10379.0,
+      "unit": "INR/quintal",
+      "original_unit": "INR/quintal",
+      "unit_origin": "provider_declared",
+      "policy_version": 1,
+      "quality": {
+        "eligible": true,
+        "issues": [],
+        "warnings": [
+          "Mass unit comes from a provider declaration or older cache, not the individual quote."
+        ]
+      }
+    },
+    {
+      "crop": "Tomato",
+      "date": "2026-12-30",
+      "district": "Kalaburagi",
+      "market": "Kalaburagi APMC",
+      "commodity": "Tomato",
+      "variety": "Tomato",
+      "grade": "Local",
+      "modal_price": 950.0,
+      "min_price": 400.0,
+      "max_price": 1500.0,
+      "unit": "INR/quintal",
+      "original_unit": "INR/quintal",
+      "unit_origin": "provider_declared",
+      "policy_version": 1,
+      "quality": {
+        "eligible": true,
+        "issues": [],
+        "warnings": [
+          "Mass unit comes from a provider declaration or older cache, not the individual quote."
+        ]
+      }
+    },
+    {
+      "crop": "Wheat",
+      "date": "2026-12-30",
+      "district": "Kalaburagi",
+      "market": "Kalaburagi APMC",
+      "commodity": "Wheat",
+      "variety": "Sharbati",
+      "grade": "Local",
+      "modal_price": 3300.0,
+      "min_price": 2300.0,
+      "max_price": 3600.0,
+      "unit": "INR/quintal",
+      "original_unit": "INR/quintal",
+      "unit_origin": "provider_declared",
+      "policy_version": 1,
+      "quality": {
+        "eligible": true,
+        "issues": [],
+        "warnings": [
+          "Mass unit comes from a provider declaration or older cache, not the individual quote."
+        ]
+      }
+    },
+    {
+      "crop": "Rice",
+      "date": "2026-12-30",
+      "district": "Kodagu",
+      "market": "APMC Somavarpet Head Quarter Kushalnagar",
+      "commodity": "Paddy(Common)",
+      "variety": "Paddy Dappa",
+      "grade": "Grade Range-1",
+      "modal_price": 3000.0,
+      "min_price": 2300.0,
+      "max_price": 3000.0,
+      "unit": "INR/quintal",
+      "original_unit": "INR/quintal",
+      "unit_origin": "provider_declared",
+      "policy_version": 1,
+      "quality": {
+        "eligible": true,
+        "issues": [],
+        "warnings": [
+          "Mass unit comes from a provider declaration or older cache, not the individual quote."
+        ]
+      }
+    },
+    {
+      "crop": "Arecanut",
+      "date": "2026-12-30",
+      "district": "Kodagu",
+      "market": "Gonikappal APMC",
+      "commodity": "Arecanut(Betelnut/Supari)",
+      "variety": "Arecanut-Husk",
+      "grade": "Local",
+      "modal_price": 4000.0,
+      "min_price": 3500.0,
+      "max_price": 4400.0,
+      "unit": "INR/quintal",
+      "original_unit": "INR/quintal",
+      "unit_origin": "provider_declared",
+      "policy_version": 1,
+      "quality": {
+        "eligible": false,
+        "issues": [
+          "Outside the configured review range INR 10,000-100,000/quintal; verify unit and product.",
+          "This product requires an explicit record-level mass unit.",
+          "Arecanut product is not a recognized dry-nut variety; husk, fresh and unknown forms are excluded."
+        ],
+        "warnings": [
+          "Mass unit comes from a provider declaration or older cache, not the individual quote."
+        ]
+      }
+    },
+    {
+      "crop": "Onion",
+      "date": "2026-12-30",
+      "district": "Kolar",
+      "market": "Bangarpet APMC",
+      "commodity": "Onion",
+      "variety": "Onion",
+      "grade": "Local",
+      "modal_price": 2500.0,
+      "min_price": 2100.0,
+      "max_price": 3000.0,
+      "unit": "INR/quintal",
+      "original_unit": "INR/quintal",
+      "unit_origin": "provider_declared",
+      "policy_version": 1,
+      "quality": {
+        "eligible": true,
+        "issues": [],
+        "warnings": [
+          "Mass unit comes from a provider declaration or older cache, not the individual quote."
+        ]
+      }
+    },
+    {
+      "crop": "Potato",
+      "date": "2026-12-30",
+      "district": "Kolar",
+      "market": "Bangarpet APMC",
+      "commodity": "Potato",
+      "variety": "Local",
+      "grade": "Local",
+      "modal_price": 1800.0,
+      "min_price": 1500.0,
+      "max_price": 2000.0,
+      "unit": "INR/quintal",
+      "original_unit": "INR/quintal",
+      "unit_origin": "provider_declared",
+      "policy_version": 1,
+      "quality": {
+        "eligible": true,
+        "issues": [],
+        "warnings": [
+          "Mass unit comes from a provider declaration or older cache, not the individual quote.",
+          "Variety is unspecified; equivalence to the reference yield is unverified."
+        ]
+      }
+    },
+    {
+      "crop": "Tomato",
+      "date": "2026-12-30",
+      "district": "Kolar",
+      "market": "Bangarpet APMC",
+      "commodity": "Tomato",
+      "variety": "Tomato",
+      "grade": "Local",
+      "modal_price": 1100.0,
+      "min_price": 1000.0,
+      "max_price": 1500.0,
+      "unit": "INR/quintal",
+      "original_unit": "INR/quintal",
+      "unit_origin": "provider_declared",
+      "policy_version": 1,
+      "quality": {
+        "eligible": true,
+        "issues": [],
+        "warnings": [
+          "Mass unit comes from a provider declaration or older cache, not the individual quote."
+        ]
+      }
+    },
+    {
+      "crop": "Rice",
+      "date": "2026-12-30",
+      "district": "Koppal",
+      "market": "Gangavathi APMC",
+      "commodity": "Paddy(Common)",
+      "variety": "Paddy RNR new",
+      "grade": "Local",
+      "modal_price": 4000.0,
+      "min_price": 3871.0,
+      "max_price": 4395.0,
+      "unit": "INR/quintal",
+      "original_unit": "INR/quintal",
+      "unit_origin": "provider_declared",
+      "policy_version": 1,
+      "quality": {
+        "eligible": true,
+        "issues": [],
+        "warnings": [
+          "Mass unit comes from a provider declaration or older cache, not the individual quote."
+        ]
+      }
+    },
+    {
+      "crop": "Rice",
+      "date": "2026-12-30",
+      "district": "Koppal",
+      "market": "Gangavathi APMC",
+      "commodity": "Paddy(Common)",
+      "variety": "Sona Masuri (OLD)",
+      "grade": "Local",
+      "modal_price": 4620.0,
+      "min_price": 4520.0,
+      "max_price": 5491.0,
+      "unit": "INR/quintal",
+      "original_unit": "INR/quintal",
+      "unit_origin": "provider_declared",
+      "policy_version": 1,
+      "quality": {
+        "eligible": true,
+        "issues": [],
+        "warnings": [
+          "Mass unit comes from a provider declaration or older cache, not the individual quote."
+        ]
+      }
+    },
+    {
+      "crop": "Rice",
+      "date": "2026-12-30",
+      "district": "Koppal",
+      "market": "Gangavathi APMC",
+      "commodity": "Paddy(Common)",
+      "variety": "Sona Masuri New",
+      "grade": "Local",
+      "modal_price": 3570.0,
+      "min_price": 2840.0,
+      "max_price": 3867.0,
+      "unit": "INR/quintal",
+      "original_unit": "INR/quintal",
+      "unit_origin": "provider_declared",
+      "policy_version": 1,
+      "quality": {
+        "eligible": true,
+        "issues": [],
+        "warnings": [
+          "Mass unit comes from a provider declaration or older cache, not the individual quote."
+        ]
+      }
+    },
+    {
+      "crop": "Rice",
+      "date": "2026-12-30",
+      "district": "Koppal",
+      "market": "Gangavathi APMC",
+      "commodity": "Rice",
+      "variety": "Other",
+      "grade": "Local",
+      "modal_price": 4700.0,
+      "min_price": 2700.0,
+      "max_price": 5300.0,
+      "unit": "INR/quintal",
+      "original_unit": "INR/quintal",
+      "unit_origin": "provider_declared",
+      "policy_version": 1,
+      "quality": {
+        "eligible": true,
+        "issues": [],
+        "warnings": [
+          "Mass unit comes from a provider declaration or older cache, not the individual quote.",
+          "Variety is unspecified; equivalence to the reference yield is unverified."
+        ]
+      }
+    },
+    {
+      "crop": "Horse Gram",
+      "date": "2026-12-30",
+      "district": "Koppal",
+      "market": "Kustagi APMC",
+      "commodity": "Kulthi(Horse Gram)",
+      "variety": "Horse gram (Whole)",
+      "grade": "Medium",
+      "modal_price": 5262.0,
+      "min_price": 4650.0,
+      "max_price": 5500.0,
+      "unit": "INR/quintal",
+      "original_unit": "INR/quintal",
+      "unit_origin": "provider_declared",
+      "policy_version": 1,
+      "quality": {
+        "eligible": true,
+        "issues": [],
+        "warnings": [
+          "Mass unit comes from a provider declaration or older cache, not the individual quote."
+        ]
+      }
+    },
+    {
+      "crop": "Arecanut",
+      "date": "2026-12-30",
+      "district": "Mysuru",
+      "market": "K.R.Nagar APMC",
+      "commodity": "Arecanut(Betelnut/Supari)",
+      "variety": "Sippegotu",
+      "grade": "Small",
+      "modal_price": 10486.0,
+      "min_price": 10100.0,
+      "max_price": 10800.0,
+      "unit": "INR/quintal",
+      "original_unit": "INR/quintal",
+      "unit_origin": "provider_declared",
+      "policy_version": 1,
+      "quality": {
+        "eligible": false,
+        "issues": [
+          "This product requires an explicit record-level mass unit.",
+          "Arecanut product is not a recognized dry-nut variety; husk, fresh and unknown forms are excluded."
+        ],
+        "warnings": [
+          "Mass unit comes from a provider declaration or older cache, not the individual quote."
+        ]
+      }
+    },
+    {
+      "crop": "Tomato",
+      "date": "2026-12-30",
+      "district": "Mysuru",
+      "market": "Mysuru APMC",
+      "commodity": "Tomato",
+      "variety": "Tomato",
+      "grade": "Medium",
+      "modal_price": 1100.0,
+      "min_price": 1000.0,
+      "max_price": 1100.0,
+      "unit": "INR/quintal",
+      "original_unit": "INR/quintal",
+      "unit_origin": "provider_declared",
+      "policy_version": 1,
+      "quality": {
+        "eligible": true,
+        "issues": [],
+        "warnings": [
+          "Mass unit comes from a provider declaration or older cache, not the individual quote."
+        ]
+      }
+    },
+    {
+      "crop": "Rice",
+      "date": "2026-12-30",
+      "district": "Mysuru",
+      "market": "Santhesargur APMC",
+      "commodity": "Rice",
+      "variety": "Broken Rice",
+      "grade": "Small",
+      "modal_price": 3100.0,
+      "min_price": 3100.0,
+      "max_price": 3100.0,
+      "unit": "INR/quintal",
+      "original_unit": "INR/quintal",
+      "unit_origin": "provider_declared",
+      "policy_version": 1,
+      "quality": {
+        "eligible": false,
+        "issues": [
+          "Rice by-products are incompatible with the generic crop reference yield."
+        ],
+        "warnings": [
+          "Mass unit comes from a provider declaration or older cache, not the individual quote."
+        ]
+      }
+    },
+    {
+      "crop": "Rice",
+      "date": "2026-12-30",
+      "district": "Mysuru",
+      "market": "Santhesargur APMC",
+      "commodity": "Rice",
+      "variety": "IR 20",
+      "grade": "Small",
+      "modal_price": 3240.0,
+      "min_price": 3240.0,
+      "max_price": 3240.0,
+      "unit": "INR/quintal",
+      "original_unit": "INR/quintal",
+      "unit_origin": "provider_declared",
+      "policy_version": 1,
+      "quality": {
+        "eligible": true,
+        "issues": [],
+        "warnings": [
+          "Mass unit comes from a provider declaration or older cache, not the individual quote."
+        ]
+      }
+    },
+    {
+      "crop": "Tomato",
+      "date": "2026-12-30",
+      "district": "Mysuru",
+      "market": "Yarahalli APMC",
+      "commodity": "Tomato",
+      "variety": "Tomato",
+      "grade": "Small",
+      "modal_price": 1383.0,
+      "min_price": 1383.0,
+      "max_price": 1383.0,
+      "unit": "INR/quintal",
+      "original_unit": "INR/quintal",
+      "unit_origin": "provider_declared",
+      "policy_version": 1,
+      "quality": {
+        "eligible": true,
+        "issues": [],
+        "warnings": [
+          "Mass unit comes from a provider declaration or older cache, not the individual quote."
+        ]
+      }
+    },
+    {
+      "crop": "Gram",
+      "date": "2026-12-30",
+      "district": "Raichur",
+      "market": "Raichur APMC",
+      "commodity": "Bengal Gram(Gram)(Whole)",
+      "variety": "Jawari/Local",
+      "grade": "FAQ",
+      "modal_price": 6646.0,
+      "min_price": 6646.0,
+      "max_price": 6646.0,
+      "unit": "INR/quintal",
+      "original_unit": "INR/quintal",
+      "unit_origin": "provider_declared",
+      "policy_version": 1,
+      "quality": {
+        "eligible": true,
+        "issues": [],
+        "warnings": [
+          "Mass unit comes from a provider declaration or older cache, not the individual quote."
+        ]
+      }
+    },
+    {
+      "crop": "Cotton",
+      "date": "2026-12-30",
+      "district": "Raichur",
+      "market": "Raichur APMC",
+      "commodity": "Cotton",
+      "variety": "H4",
+      "grade": "FAQ",
+      "modal_price": 9400.0,
+      "min_price": 8000.0,
+      "max_price": 9775.0,
+      "unit": "INR/quintal",
+      "original_unit": "INR/quintal",
+      "unit_origin": "provider_declared",
+      "policy_version": 1,
+      "quality": {
+        "eligible": true,
+        "issues": [],
+        "warnings": [
+          "Mass unit comes from a provider declaration or older cache, not the individual quote."
+        ]
+      }
+    },
+    {
+      "crop": "Moong",
+      "date": "2026-12-30",
+      "district": "Raichur",
+      "market": "Raichur APMC",
+      "commodity": "Green Gram(Moong)(Whole)",
+      "variety": "Local",
+      "grade": "Grade Range-1",
+      "modal_price": 7621.0,
+      "min_price": 7621.0,
+      "max_price": 7621.0,
+      "unit": "INR/quintal",
+      "original_unit": "INR/quintal",
+      "unit_origin": "provider_declared",
+      "policy_version": 1,
+      "quality": {
+        "eligible": true,
+        "issues": [],
+        "warnings": [
+          "Mass unit comes from a provider declaration or older cache, not the individual quote.",
+          "Variety is unspecified; equivalence to the reference yield is unverified."
+        ]
+      }
+    },
+    {
+      "crop": "Groundnut",
+      "date": "2026-12-30",
+      "district": "Raichur",
+      "market": "Raichur APMC",
+      "commodity": "Groundnut",
+      "variety": "Shelled (Bunch)",
+      "grade": "FAQ",
+      "modal_price": 8315.0,
+      "min_price": 5119.0,
+      "max_price": 8777.0,
+      "unit": "INR/quintal",
+      "original_unit": "INR/quintal",
+      "unit_origin": "provider_declared",
+      "policy_version": 1,
+      "quality": {
+        "eligible": true,
+        "issues": [],
+        "warnings": [
+          "Mass unit comes from a provider declaration or older cache, not the individual quote."
+        ]
+      }
+    },
+    {
+      "crop": "Rice",
+      "date": "2026-12-30",
+      "district": "Raichur",
+      "market": "Raichur APMC",
+      "commodity": "Paddy(Common)",
+      "variety": "Sona Mahsuri",
+      "grade": "FAQ",
+      "modal_price": 3929.0,
+      "min_price": 2300.0,
+      "max_price": 4239.0,
+      "unit": "INR/quintal",
+      "original_unit": "INR/quintal",
+      "unit_origin": "provider_declared",
+      "policy_version": 1,
+      "quality": {
+        "eligible": true,
+        "issues": [],
+        "warnings": [
+          "Mass unit comes from a provider declaration or older cache, not the individual quote."
+        ]
+      }
+    },
+    {
+      "crop": "Tur",
+      "date": "2026-12-30",
+      "district": "Raichur",
+      "market": "Raichur APMC",
+      "commodity": "Red gram/Arhar/Tur(whole)",
+      "variety": "Arhar Dal(Tur)",
+      "grade": "FAQ",
+      "modal_price": 9809.0,
+      "min_price": 9809.0,
+      "max_price": 9809.0,
+      "unit": "INR/quintal",
+      "original_unit": "INR/quintal",
+      "unit_origin": "provider_declared",
+      "policy_version": 1,
+      "quality": {
+        "eligible": false,
+        "issues": [
+          "Processed product or by-product cannot be combined with the whole-crop reference yield."
+        ],
+        "warnings": [
+          "Mass unit comes from a provider declaration or older cache, not the individual quote."
+        ]
+      }
+    },
+    {
+      "crop": "Tur",
+      "date": "2026-12-30",
+      "district": "Raichur",
+      "market": "Raichur APMC",
+      "commodity": "Red gram/Arhar/Tur(whole)",
+      "variety": "Red",
+      "grade": "FAQ",
+      "modal_price": 9760.0,
+      "min_price": 7027.0,
+      "max_price": 10169.0,
+      "unit": "INR/quintal",
+      "original_unit": "INR/quintal",
+      "unit_origin": "provider_declared",
+      "policy_version": 1,
+      "quality": {
+        "eligible": true,
+        "issues": [],
+        "warnings": [
+          "Mass unit comes from a provider declaration or older cache, not the individual quote."
+        ]
+      }
+    },
+    {
+      "crop": "Sunflower",
+      "date": "2026-12-30",
+      "district": "Raichur",
+      "market": "Raichur APMC",
+      "commodity": "Sunflower/Sunflower Seed",
+      "variety": "Sunflower",
+      "grade": "Grade Range-1",
+      "modal_price": 6500.0,
+      "min_price": 6500.0,
+      "max_price": 6500.0,
+      "unit": "INR/quintal",
+      "original_unit": "INR/quintal",
+      "unit_origin": "provider_declared",
+      "policy_version": 1,
+      "quality": {
+        "eligible": true,
+        "issues": [],
+        "warnings": [
+          "Mass unit comes from a provider declaration or older cache, not the individual quote."
+        ]
+      }
+    },
+    {
+      "crop": "Cotton",
+      "date": "2026-12-30",
+      "district": "Raichur",
+      "market": "Sindhanur APMC",
+      "commodity": "Cotton",
+      "variety": "Jayadhar",
+      "grade": "Local",
+      "modal_price": 8500.0,
+      "min_price": 8500.0,
+      "max_price": 8500.0,
+      "unit": "INR/quintal",
+      "original_unit": "INR/quintal",
+      "unit_origin": "provider_declared",
+      "policy_version": 1,
+      "quality": {
+        "eligible": true,
+        "issues": [],
+        "warnings": [
+          "Mass unit comes from a provider declaration or older cache, not the individual quote."
+        ]
+      }
+    },
+    {
+      "crop": "Jowar",
+      "date": "2026-12-30",
+      "district": "Raichur",
+      "market": "Sindhanur APMC",
+      "commodity": "Jowar(Sorghum)",
+      "variety": "Jowar Hybrid",
+      "grade": "Local",
+      "modal_price": 3300.0,
+      "min_price": 3300.0,
+      "max_price": 3300.0,
+      "unit": "INR/quintal",
+      "original_unit": "INR/quintal",
+      "unit_origin": "provider_declared",
+      "policy_version": 1,
+      "quality": {
+        "eligible": true,
+        "issues": [],
+        "warnings": [
+          "Mass unit comes from a provider declaration or older cache, not the individual quote."
+        ]
+      }
+    },
+    {
+      "crop": "Rice",
+      "date": "2026-12-30",
+      "district": "Raichur",
+      "market": "Sindhanur APMC",
+      "commodity": "Paddy(Common)",
+      "variety": "Paddy RNR Old",
+      "grade": "Local",
+      "modal_price": 3900.0,
+      "min_price": 2900.0,
+      "max_price": 5500.0,
+      "unit": "INR/quintal",
+      "original_unit": "INR/quintal",
+      "unit_origin": "provider_declared",
+      "policy_version": 1,
+      "quality": {
+        "eligible": true,
+        "issues": [],
+        "warnings": [
+          "Mass unit comes from a provider declaration or older cache, not the individual quote."
+        ]
+      }
+    },
+    {
+      "crop": "Rice",
+      "date": "2026-12-30",
+      "district": "Raichur",
+      "market": "Sindhanur APMC",
+      "commodity": "Paddy(Common)",
+      "variety": "Paddy RNR new",
+      "grade": "Local",
+      "modal_price": 2510.0,
+      "min_price": 2510.0,
+      "max_price": 2580.0,
+      "unit": "INR/quintal",
+      "original_unit": "INR/quintal",
+      "unit_origin": "provider_declared",
+      "policy_version": 1,
+      "quality": {
+        "eligible": true,
+        "issues": [],
+        "warnings": [
+          "Mass unit comes from a provider declaration or older cache, not the individual quote."
+        ]
+      }
+    },
+    {
+      "crop": "Rice",
+      "date": "2026-12-30",
+      "district": "Raichur",
+      "market": "Sindhanur APMC",
+      "commodity": "Paddy(Common)",
+      "variety": "Sona Masuri (OLD)",
+      "grade": "Local",
+      "modal_price": 2500.0,
+      "min_price": 2340.0,
+      "max_price": 2500.0,
+      "unit": "INR/quintal",
+      "original_unit": "INR/quintal",
+      "unit_origin": "provider_declared",
+      "policy_version": 1,
+      "quality": {
+        "eligible": true,
+        "issues": [],
+        "warnings": [
+          "Mass unit comes from a provider declaration or older cache, not the individual quote."
+        ]
+      }
+    },
+    {
+      "crop": "Rice",
+      "date": "2026-12-30",
+      "district": "Raichur",
+      "market": "Sindhanur APMC",
+      "commodity": "Paddy(Common)",
+      "variety": "Sona Masuri New",
+      "grade": "Local",
+      "modal_price": 2121.0,
+      "min_price": 2000.0,
+      "max_price": 2121.0,
+      "unit": "INR/quintal",
+      "original_unit": "INR/quintal",
+      "unit_origin": "provider_declared",
+      "policy_version": 1,
+      "quality": {
+        "eligible": true,
+        "issues": [],
+        "warnings": [
+          "Mass unit comes from a provider declaration or older cache, not the individual quote."
+        ]
+      }
+    },
+    {
+      "crop": "Arecanut",
+      "date": "2026-12-30",
+      "district": "Shivamogga",
+      "market": "APMC THIRTHAHALLI",
+      "commodity": "Arecanut(Betelnut/Supari)",
+      "variety": "Bette",
+      "grade": "Local",
+      "modal_price": 43764.0,
+      "min_price": 43764.0,
+      "max_price": 43764.0,
+      "unit": "INR/quintal",
+      "original_unit": "INR/quintal",
+      "unit_origin": "provider_declared",
+      "policy_version": 1,
+      "quality": {
+        "eligible": false,
+        "issues": [
+          "This product requires an explicit record-level mass unit."
+        ],
+        "warnings": [
+          "Mass unit comes from a provider declaration or older cache, not the individual quote."
+        ]
+      }
+    },
+    {
+      "crop": "Arecanut",
+      "date": "2026-12-30",
+      "district": "Shivamogga",
+      "market": "APMC THIRTHAHALLI",
+      "commodity": "Arecanut(Betelnut/Supari)",
+      "variety": "Gorabalu",
+      "grade": "Local",
+      "modal_price": 30000.0,
+      "min_price": 30000.0,
+      "max_price": 35800.0,
+      "unit": "INR/quintal",
+      "original_unit": "INR/quintal",
+      "unit_origin": "provider_declared",
+      "policy_version": 1,
+      "quality": {
+        "eligible": false,
+        "issues": [
+          "This product requires an explicit record-level mass unit.",
+          "Arecanut product is not a recognized dry-nut variety; husk, fresh and unknown forms are excluded."
+        ],
+        "warnings": [
+          "Mass unit comes from a provider declaration or older cache, not the individual quote."
+        ]
+      }
+    },
+    {
+      "crop": "Arecanut",
+      "date": "2026-12-30",
+      "district": "Shivamogga",
+      "market": "APMC THIRTHAHALLI",
+      "commodity": "Arecanut(Betelnut/Supari)",
+      "variety": "Other",
+      "grade": "Local",
+      "modal_price": 23000.0,
+      "min_price": 23000.0,
+      "max_price": 23000.0,
+      "unit": "INR/quintal",
+      "original_unit": "INR/quintal",
+      "unit_origin": "provider_declared",
+      "policy_version": 1,
+      "quality": {
+        "eligible": false,
+        "issues": [
+          "This product requires an explicit record-level mass unit.",
+          "Arecanut product is not a recognized dry-nut variety; husk, fresh and unknown forms are excluded."
+        ],
+        "warnings": [
+          "Mass unit comes from a provider declaration or older cache, not the individual quote.",
+          "Variety is unspecified; equivalence to the reference yield is unverified."
+        ]
+      }
+    },
+    {
+      "crop": "Arecanut",
+      "date": "2026-12-30",
+      "district": "Shivamogga",
+      "market": "APMC THIRTHAHALLI",
+      "commodity": "Arecanut(Betelnut/Supari)",
+      "variety": "Rashi",
+      "grade": "Local",
+      "modal_price": 40194.0,
+      "min_price": 40194.0,
+      "max_price": 40194.0,
+      "unit": "INR/quintal",
+      "original_unit": "INR/quintal",
+      "unit_origin": "provider_declared",
+      "policy_version": 1,
+      "quality": {
+        "eligible": false,
+        "issues": [
+          "This product requires an explicit record-level mass unit."
+        ],
+        "warnings": [
+          "Mass unit comes from a provider declaration or older cache, not the individual quote."
+        ]
+      }
+    },
+    {
+      "crop": "Arecanut",
+      "date": "2026-12-30",
+      "district": "Shivamogga",
+      "market": "Sagar APMC",
+      "commodity": "Arecanut(Betelnut/Supari)",
+      "variety": "Chali",
+      "grade": "Local",
+      "modal_price": 30099.0,
+      "min_price": 30099.0,
+      "max_price": 30099.0,
+      "unit": "INR/quintal",
+      "original_unit": "INR/quintal",
+      "unit_origin": "provider_declared",
+      "policy_version": 1,
+      "quality": {
+        "eligible": false,
+        "issues": [
+          "This product requires an explicit record-level mass unit."
+        ],
+        "warnings": [
+          "Mass unit comes from a provider declaration or older cache, not the individual quote."
+        ]
+      }
+    },
+    {
+      "crop": "Arecanut",
+      "date": "2026-12-30",
+      "district": "Shivamogga",
+      "market": "Sagar APMC",
+      "commodity": "Arecanut(Betelnut/Supari)",
+      "variety": "Rashi",
+      "grade": "Local",
+      "modal_price": 40629.0,
+      "min_price": 40629.0,
+      "max_price": 40629.0,
+      "unit": "INR/quintal",
+      "original_unit": "INR/quintal",
+      "unit_origin": "provider_declared",
+      "policy_version": 1,
+      "quality": {
+        "eligible": false,
+        "issues": [
+          "This product requires an explicit record-level mass unit."
+        ],
+        "warnings": [
+          "Mass unit comes from a provider declaration or older cache, not the individual quote."
+        ]
+      }
+    },
+    {
+      "crop": "Arecanut",
+      "date": "2026-12-30",
+      "district": "Shivamogga",
+      "market": "Sagar APMC",
+      "commodity": "Arecanut(Betelnut/Supari)",
+      "variety": "Sippegotu",
+      "grade": "Local",
+      "modal_price": 17313.0,
+      "min_price": 17313.0,
+      "max_price": 17313.0,
+      "unit": "INR/quintal",
+      "original_unit": "INR/quintal",
+      "unit_origin": "provider_declared",
+      "policy_version": 1,
+      "quality": {
+        "eligible": false,
+        "issues": [
+          "This product requires an explicit record-level mass unit.",
+          "Arecanut product is not a recognized dry-nut variety; husk, fresh and unknown forms are excluded."
+        ],
+        "warnings": [
+          "Mass unit comes from a provider declaration or older cache, not the individual quote."
+        ]
+      }
+    },
+    {
+      "crop": "Maize",
+      "date": "2026-12-30",
+      "district": "Shivamogga",
+      "market": "Shikaripura APMC",
+      "commodity": "Maize",
+      "variety": "Local",
+      "grade": "FAQ",
+      "modal_price": 2940.0,
+      "min_price": 2850.0,
+      "max_price": 3150.0,
+      "unit": "INR/quintal",
+      "original_unit": "INR/quintal",
+      "unit_origin": "provider_declared",
+      "policy_version": 1,
+      "quality": {
+        "eligible": true,
+        "issues": [],
+        "warnings": [
+          "Mass unit comes from a provider declaration or older cache, not the individual quote.",
+          "Variety is unspecified; equivalence to the reference yield is unverified."
+        ]
+      }
+    },
+    {
+      "crop": "Rice",
+      "date": "2026-12-30",
+      "district": "Shivamogga",
+      "market": "Shikaripura APMC",
+      "commodity": "Paddy(Common)",
+      "variety": "Paddy",
+      "grade": "FAQ",
+      "modal_price": 3829.0,
+      "min_price": 3700.0,
+      "max_price": 4400.0,
+      "unit": "INR/quintal",
+      "original_unit": "INR/quintal",
+      "unit_origin": "provider_declared",
+      "policy_version": 1,
+      "quality": {
+        "eligible": true,
+        "issues": [],
+        "warnings": [
+          "Mass unit comes from a provider declaration or older cache, not the individual quote."
+        ]
+      }
+    },
+    {
+      "crop": "Onion",
+      "date": "2026-12-30",
+      "district": "Shivamogga",
+      "market": "Shimoga APMC",
+      "commodity": "Onion",
+      "variety": "Onion",
+      "grade": "Local",
+      "modal_price": 3000.0,
+      "min_price": 2000.0,
+      "max_price": 4000.0,
+      "unit": "INR/quintal",
+      "original_unit": "INR/quintal",
+      "unit_origin": "provider_declared",
+      "policy_version": 1,
+      "quality": {
+        "eligible": true,
+        "issues": [],
+        "warnings": [
+          "Mass unit comes from a provider declaration or older cache, not the individual quote."
+        ]
+      }
+    },
+    {
+      "crop": "Potato",
+      "date": "2026-12-30",
+      "district": "Shivamogga",
+      "market": "Shimoga APMC",
+      "commodity": "Potato",
+      "variety": "Potato",
+      "grade": "Local",
+      "modal_price": 2200.0,
+      "min_price": 1800.0,
+      "max_price": 2600.0,
+      "unit": "INR/quintal",
+      "original_unit": "INR/quintal",
+      "unit_origin": "provider_declared",
+      "policy_version": 1,
+      "quality": {
+        "eligible": true,
+        "issues": [],
+        "warnings": [
+          "Mass unit comes from a provider declaration or older cache, not the individual quote."
+        ]
+      }
+    },
+    {
+      "crop": "Tomato",
+      "date": "2026-12-30",
+      "district": "Shivamogga",
+      "market": "Shimoga APMC",
+      "commodity": "Tomato",
+      "variety": "Tomato",
+      "grade": "Local",
+      "modal_price": 700.0,
+      "min_price": 400.0,
+      "max_price": 1000.0,
+      "unit": "INR/quintal",
+      "original_unit": "INR/quintal",
+      "unit_origin": "provider_declared",
+      "policy_version": 1,
+      "quality": {
+        "eligible": true,
+        "issues": [],
+        "warnings": [
+          "Mass unit comes from a provider declaration or older cache, not the individual quote."
+        ]
+      }
+    },
+    {
+      "crop": "Arecanut",
+      "date": "2026-12-30",
+      "district": "Udupi",
+      "market": "Kundapura APMC",
+      "commodity": "Arecanut(Betelnut/Supari)",
+      "variety": "Hale Chali",
+      "grade": "Local",
+      "modal_price": 44000.0,
+      "min_price": 35000.0,
+      "max_price": 45000.0,
+      "unit": "INR/quintal",
+      "original_unit": "INR/quintal",
+      "unit_origin": "provider_declared",
+      "policy_version": 1,
+      "quality": {
+        "eligible": false,
+        "issues": [
+          "This product requires an explicit record-level mass unit."
+        ],
+        "warnings": [
+          "Mass unit comes from a provider declaration or older cache, not the individual quote."
+        ]
+      }
+    },
+    {
+      "crop": "Arecanut",
+      "date": "2026-12-30",
+      "district": "Udupi",
+      "market": "Kundapura APMC",
+      "commodity": "Arecanut(Betelnut/Supari)",
+      "variety": "Hosa Chali",
+      "grade": "Local",
+      "modal_price": 29000.0,
+      "min_price": 25000.0,
+      "max_price": 33500.0,
+      "unit": "INR/quintal",
+      "original_unit": "INR/quintal",
+      "unit_origin": "provider_declared",
+      "policy_version": 1,
+      "quality": {
+        "eligible": false,
+        "issues": [
+          "This product requires an explicit record-level mass unit."
+        ],
+        "warnings": [
+          "Mass unit comes from a provider declaration or older cache, not the individual quote."
+        ]
+      }
+    },
+    {
+      "crop": "Maize",
+      "date": "2026-12-30",
+      "district": "Uttara Kannada",
+      "market": "Haliyala APMC",
+      "commodity": "Maize",
+      "variety": "Hybrid/Local",
+      "grade": "Local",
+      "modal_price": 2850.0,
+      "min_price": 2850.0,
+      "max_price": 2850.0,
+      "unit": "INR/quintal",
+      "original_unit": "INR/quintal",
+      "unit_origin": "provider_declared",
+      "policy_version": 1,
+      "quality": {
+        "eligible": true,
+        "issues": [],
+        "warnings": [
+          "Mass unit comes from a provider declaration or older cache, not the individual quote."
+        ]
+      }
+    },
+    {
+      "crop": "Rice",
+      "date": "2026-12-30",
+      "district": "Uttara Kannada",
+      "market": "Haliyala APMC",
+      "commodity": "Paddy(Common)",
+      "variety": "Paddy Medium",
+      "grade": "Local",
+      "modal_price": 3000.0,
+      "min_price": 3000.0,
+      "max_price": 3050.0,
+      "unit": "INR/quintal",
+      "original_unit": "INR/quintal",
+      "unit_origin": "provider_declared",
+      "policy_version": 1,
+      "quality": {
+        "eligible": true,
+        "issues": [],
+        "warnings": [
+          "Mass unit comes from a provider declaration or older cache, not the individual quote."
+        ]
+      }
+    },
+    {
+      "crop": "Arecanut",
+      "date": "2026-12-30",
+      "district": "Uttara Kannada",
+      "market": "Honnavar APMC",
+      "commodity": "Arecanut(Betelnut/Supari)",
+      "variety": "Hale Chali",
+      "grade": "Local",
+      "modal_price": 38000.0,
+      "min_price": 37000.0,
+      "max_price": 39000.0,
+      "unit": "INR/quintal",
+      "original_unit": "INR/quintal",
+      "unit_origin": "provider_declared",
+      "policy_version": 1,
+      "quality": {
+        "eligible": false,
+        "issues": [
+          "This product requires an explicit record-level mass unit."
+        ],
+        "warnings": [
+          "Mass unit comes from a provider declaration or older cache, not the individual quote."
+        ]
+      }
+    },
+    {
+      "crop": "Arecanut",
+      "date": "2026-12-30",
+      "district": "Uttara Kannada",
+      "market": "Honnavar APMC",
+      "commodity": "Arecanut(Betelnut/Supari)",
+      "variety": "Hosa Chali",
+      "grade": "Local",
+      "modal_price": 33000.0,
+      "min_price": 32000.0,
+      "max_price": 34000.0,
+      "unit": "INR/quintal",
+      "original_unit": "INR/quintal",
+      "unit_origin": "provider_declared",
+      "policy_version": 1,
+      "quality": {
+        "eligible": false,
+        "issues": [
+          "This product requires an explicit record-level mass unit."
+        ],
+        "warnings": [
+          "Mass unit comes from a provider declaration or older cache, not the individual quote."
+        ]
+      }
+    },
+    {
+      "crop": "Arecanut",
+      "date": "2026-12-30",
+      "district": "Uttara Kannada",
+      "market": "Kumta APMC",
+      "commodity": "Arecanut(Betelnut/Supari)",
+      "variety": "Chali",
+      "grade": "Local",
+      "modal_price": 38689.0,
+      "min_price": 33339.0,
+      "max_price": 40099.0,
+      "unit": "INR/quintal",
+      "original_unit": "INR/quintal",
+      "unit_origin": "provider_declared",
+      "policy_version": 1,
+      "quality": {
+        "eligible": false,
+        "issues": [
+          "This product requires an explicit record-level mass unit."
+        ],
+        "warnings": [
+          "Mass unit comes from a provider declaration or older cache, not the individual quote."
+        ]
+      }
+    },
+    {
+      "crop": "Arecanut",
+      "date": "2026-12-30",
+      "district": "Uttara Kannada",
+      "market": "Kumta APMC",
+      "commodity": "Arecanut(Betelnut/Supari)",
+      "variety": "Chippu",
+      "grade": "Local",
+      "modal_price": 24519.0,
+      "min_price": 22029.0,
+      "max_price": 26099.0,
+      "unit": "INR/quintal",
+      "original_unit": "INR/quintal",
+      "unit_origin": "provider_declared",
+      "policy_version": 1,
+      "quality": {
+        "eligible": false,
+        "issues": [
+          "This product requires an explicit record-level mass unit.",
+          "Arecanut product is not a recognized dry-nut variety; husk, fresh and unknown forms are excluded."
+        ],
+        "warnings": [
+          "Mass unit comes from a provider declaration or older cache, not the individual quote."
+        ]
+      }
+    },
+    {
+      "crop": "Arecanut",
+      "date": "2026-12-30",
+      "district": "Uttara Kannada",
+      "market": "Kumta APMC",
+      "commodity": "Arecanut(Betelnut/Supari)",
+      "variety": "Cqca",
+      "grade": "Local",
+      "modal_price": 22349.0,
+      "min_price": 12029.0,
+      "max_price": 24999.0,
+      "unit": "INR/quintal",
+      "original_unit": "INR/quintal",
+      "unit_origin": "provider_declared",
+      "policy_version": 1,
+      "quality": {
+        "eligible": false,
+        "issues": [
+          "This product requires an explicit record-level mass unit.",
+          "Arecanut product is not a recognized dry-nut variety; husk, fresh and unknown forms are excluded."
+        ],
+        "warnings": [
+          "Mass unit comes from a provider declaration or older cache, not the individual quote."
+        ]
+      }
+    },
+    {
+      "crop": "Arecanut",
+      "date": "2026-12-30",
+      "district": "Uttara Kannada",
+      "market": "Kumta APMC",
+      "commodity": "Arecanut(Betelnut/Supari)",
+      "variety": "Factory",
+      "grade": "Local",
+      "modal_price": 15729.0,
+      "min_price": 6069.0,
+      "max_price": 17129.0,
+      "unit": "INR/quintal",
+      "original_unit": "INR/quintal",
+      "unit_origin": "provider_declared",
+      "policy_version": 1,
+      "quality": {
+        "eligible": false,
+        "issues": [
+          "This product requires an explicit record-level mass unit.",
+          "Arecanut product is not a recognized dry-nut variety; husk, fresh and unknown forms are excluded."
+        ],
+        "warnings": [
+          "Mass unit comes from a provider declaration or older cache, not the individual quote."
+        ]
+      }
+    },
+    {
+      "crop": "Arecanut",
+      "date": "2026-12-30",
+      "district": "Uttara Kannada",
+      "market": "Kumta APMC",
+      "commodity": "Arecanut(Betelnut/Supari)",
+      "variety": "Hannadike",
+      "grade": "Local",
+      "modal_price": 5899.0,
+      "min_price": 5899.0,
+      "max_price": 5899.0,
+      "unit": "INR/quintal",
+      "original_unit": "INR/quintal",
+      "unit_origin": "provider_declared",
+      "policy_version": 1,
+      "quality": {
+        "eligible": false,
+        "issues": [
+          "Outside the configured review range INR 10,000-100,000/quintal; verify unit and product.",
+          "This product requires an explicit record-level mass unit.",
+          "Arecanut product is not a recognized dry-nut variety; husk, fresh and unknown forms are excluded."
+        ],
+        "warnings": [
+          "Mass unit comes from a provider declaration or older cache, not the individual quote."
+        ]
+      }
+    },
+    {
+      "crop": "Arecanut",
+      "date": "2026-12-30",
+      "district": "Uttara Kannada",
+      "market": "Kumta APMC",
+      "commodity": "Arecanut(Betelnut/Supari)",
+      "variety": "Hosa Chali",
+      "grade": "Local",
+      "modal_price": 29769.0,
+      "min_price": 25899.0,
+      "max_price": 31213.0,
+      "unit": "INR/quintal",
+      "original_unit": "INR/quintal",
+      "unit_origin": "provider_declared",
+      "policy_version": 1,
+      "quality": {
+        "eligible": false,
+        "issues": [
+          "This product requires an explicit record-level mass unit."
+        ],
+        "warnings": [
+          "Mass unit comes from a provider declaration or older cache, not the individual quote."
+        ]
+      }
+    },
+    {
+      "crop": "Arecanut",
+      "date": "2026-12-30",
+      "district": "Uttara Kannada",
+      "market": "Siddapur APMC",
+      "commodity": "Arecanut(Betelnut/Supari)",
+      "variety": "Bilegotu",
+      "grade": "Large",
+      "modal_price": 24599.0,
+      "min_price": 22099.0,
+      "max_price": 25199.0,
+      "unit": "INR/quintal",
+      "original_unit": "INR/quintal",
+      "unit_origin": "provider_declared",
+      "policy_version": 1,
+      "quality": {
+        "eligible": false,
+        "issues": [
+          "This product requires an explicit record-level mass unit.",
+          "Arecanut product is not a recognized dry-nut variety; husk, fresh and unknown forms are excluded."
+        ],
+        "warnings": [
+          "Mass unit comes from a provider declaration or older cache, not the individual quote."
+        ]
+      }
+    },
+    {
+      "crop": "Arecanut",
+      "date": "2026-12-30",
+      "district": "Uttara Kannada",
+      "market": "Siddapur APMC",
+      "commodity": "Arecanut(Betelnut/Supari)",
+      "variety": "Chali",
+      "grade": "Large",
+      "modal_price": 34699.0,
+      "min_price": 33299.0,
+      "max_price": 36719.0,
+      "unit": "INR/quintal",
+      "original_unit": "INR/quintal",
+      "unit_origin": "provider_declared",
+      "policy_version": 1,
+      "quality": {
+        "eligible": false,
+        "issues": [
+          "This product requires an explicit record-level mass unit."
+        ],
+        "warnings": [
+          "Mass unit comes from a provider declaration or older cache, not the individual quote."
+        ]
+      }
+    },
+    {
+      "crop": "Arecanut",
+      "date": "2026-12-30",
+      "district": "Uttara Kannada",
+      "market": "Siddapur APMC",
+      "commodity": "Arecanut(Betelnut/Supari)",
+      "variety": "Cqca",
+      "grade": "Large",
+      "modal_price": 19119.0,
+      "min_price": 19119.0,
+      "max_price": 19119.0,
+      "unit": "INR/quintal",
+      "original_unit": "INR/quintal",
+      "unit_origin": "provider_declared",
+      "policy_version": 1,
+      "quality": {
+        "eligible": false,
+        "issues": [
+          "This product requires an explicit record-level mass unit.",
+          "Arecanut product is not a recognized dry-nut variety; husk, fresh and unknown forms are excluded."
+        ],
+        "warnings": [
+          "Mass unit comes from a provider declaration or older cache, not the individual quote."
+        ]
+      }
+    },
+    {
+      "crop": "Arecanut",
+      "date": "2026-12-30",
+      "district": "Uttara Kannada",
+      "market": "Siddapur APMC",
+      "commodity": "Arecanut(Betelnut/Supari)",
+      "variety": "Hosa Chali",
+      "grade": "Large",
+      "modal_price": 28899.0,
+      "min_price": 26599.0,
+      "max_price": 30199.0,
+      "unit": "INR/quintal",
+      "original_unit": "INR/quintal",
+      "unit_origin": "provider_declared",
+      "policy_version": 1,
+      "quality": {
+        "eligible": false,
+        "issues": [
+          "This product requires an explicit record-level mass unit."
+        ],
+        "warnings": [
+          "Mass unit comes from a provider declaration or older cache, not the individual quote."
+        ]
+      }
+    },
+    {
+      "crop": "Arecanut",
+      "date": "2026-12-30",
+      "district": "Uttara Kannada",
+      "market": "Siddapur APMC",
+      "commodity": "Arecanut(Betelnut/Supari)",
+      "variety": "Kempugotu",
+      "grade": "Large",
+      "modal_price": 24319.0,
+      "min_price": 24319.0,
+      "max_price": 25199.0,
+      "unit": "INR/quintal",
+      "original_unit": "INR/quintal",
+      "unit_origin": "provider_declared",
+      "policy_version": 1,
+      "quality": {
+        "eligible": false,
+        "issues": [
+          "This product requires an explicit record-level mass unit.",
+          "Arecanut product is not a recognized dry-nut variety; husk, fresh and unknown forms are excluded."
+        ],
+        "warnings": [
+          "Mass unit comes from a provider declaration or older cache, not the individual quote."
+        ]
+      }
+    },
+    {
+      "crop": "Arecanut",
+      "date": "2026-12-30",
+      "district": "Uttara Kannada",
+      "market": "Siddapur APMC",
+      "commodity": "Arecanut(Betelnut/Supari)",
+      "variety": "Rashi",
+      "grade": "Large",
+      "modal_price": 38699.0,
+      "min_price": 37599.0,
+      "max_price": 40919.0,
+      "unit": "INR/quintal",
+      "original_unit": "INR/quintal",
+      "unit_origin": "provider_declared",
+      "policy_version": 1,
+      "quality": {
+        "eligible": false,
+        "issues": [
+          "This product requires an explicit record-level mass unit."
+        ],
+        "warnings": [
+          "Mass unit comes from a provider declaration or older cache, not the individual quote."
+        ]
+      }
+    },
+    {
+      "crop": "Arecanut",
+      "date": "2026-12-30",
+      "district": "Uttara Kannada",
+      "market": "Siddapur APMC",
+      "commodity": "Arecanut(Betelnut/Supari)",
+      "variety": "Tattibettee",
+      "grade": "Large",
+      "modal_price": 32699.0,
+      "min_price": 28199.0,
+      "max_price": 36299.0,
+      "unit": "INR/quintal",
+      "original_unit": "INR/quintal",
+      "unit_origin": "provider_declared",
+      "policy_version": 1,
+      "quality": {
+        "eligible": false,
+        "issues": [
+          "This product requires an explicit record-level mass unit.",
+          "Arecanut product is not a recognized dry-nut variety; husk, fresh and unknown forms are excluded."
+        ],
+        "warnings": [
+          "Mass unit comes from a provider declaration or older cache, not the individual quote."
+        ]
+      }
+    },
+    {
+      "crop": "Arecanut",
+      "date": "2026-12-30",
+      "district": "Uttara Kannada",
+      "market": "Sirsi APMC",
+      "commodity": "Arecanut(Betelnut/Supari)",
+      "variety": "Bette",
+      "grade": "Local",
+      "modal_price": 32867.0,
+      "min_price": 25199.0,
+      "max_price": 38099.0,
+      "unit": "INR/quintal",
+      "original_unit": "INR/quintal",
+      "unit_origin": "provider_declared",
+      "policy_version": 1,
+      "quality": {
+        "eligible": false,
+        "issues": [
+          "This product requires an explicit record-level mass unit."
+        ],
+        "warnings": [
+          "Mass unit comes from a provider declaration or older cache, not the individual quote."
+        ]
+      }
+    },
+    {
+      "crop": "Arecanut",
+      "date": "2026-12-30",
+      "district": "Uttara Kannada",
+      "market": "Sirsi APMC",
+      "commodity": "Arecanut(Betelnut/Supari)",
+      "variety": "Bilegotu",
+      "grade": "Local",
+      "modal_price": 24449.0,
+      "min_price": 14909.0,
+      "max_price": 27299.0,
+      "unit": "INR/quintal",
+      "original_unit": "INR/quintal",
+      "unit_origin": "provider_declared",
+      "policy_version": 1,
+      "quality": {
+        "eligible": false,
+        "issues": [
+          "This product requires an explicit record-level mass unit.",
+          "Arecanut product is not a recognized dry-nut variety; husk, fresh and unknown forms are excluded."
+        ],
+        "warnings": [
+          "Mass unit comes from a provider declaration or older cache, not the individual quote."
+        ]
+      }
+    },
+    {
+      "crop": "Arecanut",
+      "date": "2026-12-30",
+      "district": "Uttara Kannada",
+      "market": "Sirsi APMC",
+      "commodity": "Arecanut(Betelnut/Supari)",
+      "variety": "Chali",
+      "grade": "Local",
+      "modal_price": 38574.0,
+      "min_price": 32500.0,
+      "max_price": 41690.0,
+      "unit": "INR/quintal",
+      "original_unit": "INR/quintal",
+      "unit_origin": "provider_declared",
+      "policy_version": 1,
+      "quality": {
+        "eligible": false,
+        "issues": [
+          "This product requires an explicit record-level mass unit."
+        ],
+        "warnings": [
+          "Mass unit comes from a provider declaration or older cache, not the individual quote."
+        ]
+      }
+    },
+    {
+      "crop": "Arecanut",
+      "date": "2026-12-30",
+      "district": "Uttara Kannada",
+      "market": "Sirsi APMC",
+      "commodity": "Arecanut(Betelnut/Supari)",
+      "variety": "Kempugotu",
+      "grade": "Local",
+      "modal_price": 20103.0,
+      "min_price": 16699.0,
+      "max_price": 26019.0,
+      "unit": "INR/quintal",
+      "original_unit": "INR/quintal",
+      "unit_origin": "provider_declared",
+      "policy_version": 1,
+      "quality": {
+        "eligible": false,
+        "issues": [
+          "This product requires an explicit record-level mass unit.",
+          "Arecanut product is not a recognized dry-nut variety; husk, fresh and unknown forms are excluded."
+        ],
+        "warnings": [
+          "Mass unit comes from a provider declaration or older cache, not the individual quote."
+        ]
+      }
+    },
+    {
+      "crop": "Arecanut",
+      "date": "2026-12-30",
+      "district": "Uttara Kannada",
+      "market": "Sirsi APMC",
+      "commodity": "Arecanut(Betelnut/Supari)",
+      "variety": "Rashi",
+      "grade": "Local",
+      "modal_price": 40175.0,
+      "min_price": 34001.0,
+      "max_price": 43109.0,
+      "unit": "INR/quintal",
+      "original_unit": "INR/quintal",
+      "unit_origin": "provider_declared",
+      "policy_version": 1,
+      "quality": {
+        "eligible": false,
+        "issues": [
+          "This product requires an explicit record-level mass unit."
+        ],
+        "warnings": [
+          "Mass unit comes from a provider declaration or older cache, not the individual quote."
+        ]
+      }
+    },
+    {
+      "crop": "Coconut",
+      "date": "2026-12-30",
+      "district": "Uttara Kannada",
+      "market": "Sirsi APMC",
+      "commodity": "Coconut",
+      "variety": "Small",
+      "grade": "Local",
+      "modal_price": 4899.0,
+      "min_price": 4120.0,
+      "max_price": 5769.0,
+      "unit": "INR/quintal",
+      "original_unit": "INR/quintal",
+      "unit_origin": "provider_declared",
+      "policy_version": 1,
+      "quality": {
+        "eligible": false,
+        "issues": [
+          "This product requires an explicit record-level mass unit.",
+          "Only explicitly dehusked mass-priced coconut is eligible; count, copra and unknown forms are excluded."
+        ],
+        "warnings": [
+          "Mass unit comes from a provider declaration or older cache, not the individual quote."
+        ]
+      }
+    },
+    {
+      "crop": "Coconut",
+      "date": "2026-12-30",
+      "district": "Uttara Kannada",
+      "market": "Yellapur APMC",
+      "commodity": "Coconut",
+      "variety": "Medium",
+      "grade": "Local",
+      "modal_price": 22910.0,
+      "min_price": 22910.0,
+      "max_price": 23500.0,
+      "unit": "INR/quintal",
+      "original_unit": "INR/quintal",
+      "unit_origin": "provider_declared",
+      "policy_version": 1,
+      "quality": {
+        "eligible": false,
+        "issues": [
+          "Outside the configured review range INR 1,000-12,000/quintal; verify unit and product.",
+          "This product requires an explicit record-level mass unit.",
+          "Only explicitly dehusked mass-priced coconut is eligible; count, copra and unknown forms are excluded."
+        ],
+        "warnings": [
+          "Mass unit comes from a provider declaration or older cache, not the individual quote."
+        ]
+      }
+    },
+    {
+      "crop": "Jowar",
+      "date": "2026-12-30",
+      "district": "Vijayanagara",
+      "market": "Kottur APMC",
+      "commodity": "Jowar(Sorghum)",
+      "variety": "Jowar Hybrid",
+      "grade": "Local",
+      "modal_price": 3762.0,
+      "min_price": 2525.0,
+      "max_price": 3811.0,
+      "unit": "INR/quintal",
+      "original_unit": "INR/quintal",
+      "unit_origin": "provider_declared",
+      "policy_version": 1,
+      "quality": {
+        "eligible": true,
+        "issues": [],
+        "warnings": [
+          "Mass unit comes from a provider declaration or older cache, not the individual quote."
+        ]
+      }
+    },
+    {
+      "crop": "Maize",
+      "date": "2026-12-30",
+      "district": "Vijayanagara",
+      "market": "Kottur APMC",
+      "commodity": "Maize",
+      "variety": "Hybrid/Local",
+      "grade": "Local",
+      "modal_price": 3054.0,
+      "min_price": 2960.0,
+      "max_price": 3149.0,
+      "unit": "INR/quintal",
+      "original_unit": "INR/quintal",
+      "unit_origin": "provider_declared",
+      "policy_version": 1,
+      "quality": {
+        "eligible": true,
+        "issues": [],
+        "warnings": [
+          "Mass unit comes from a provider declaration or older cache, not the individual quote."
+        ]
+      }
+    },
+    {
+      "crop": "Ragi",
+      "date": "2026-12-30",
+      "district": "Vijayanagara",
+      "market": "Kottur APMC",
+      "commodity": "Ragi(Finger Millet)",
+      "variety": "Feeds (Poultry Quality)",
+      "grade": "Local",
+      "modal_price": 3205.0,
+      "min_price": 3089.0,
+      "max_price": 3581.0,
+      "unit": "INR/quintal",
+      "original_unit": "INR/quintal",
+      "unit_origin": "provider_declared",
+      "policy_version": 1,
+      "quality": {
+        "eligible": true,
+        "issues": [],
+        "warnings": [
+          "Mass unit comes from a provider declaration or older cache, not the individual quote."
+        ]
+      }
+    },
+    {
+      "crop": "Tur",
+      "date": "2026-12-30",
+      "district": "Vijayanagara",
+      "market": "Kottur APMC",
+      "commodity": "Red gram/Arhar/Tur(whole)",
+      "variety": "Arhar (Whole)",
+      "grade": "Local",
+      "modal_price": 8206.0,
+      "min_price": 8048.0,
+      "max_price": 8467.0,
+      "unit": "INR/quintal",
+      "original_unit": "INR/quintal",
+      "unit_origin": "provider_declared",
+      "policy_version": 1,
+      "quality": {
+        "eligible": true,
+        "issues": [],
+        "warnings": [
+          "Mass unit comes from a provider declaration or older cache, not the individual quote."
+        ]
+      }
+    },
+    {
+      "crop": "Bajra",
+      "date": "2026-12-30",
+      "district": "Vijayapura",
+      "market": "Vijayapura APMC",
+      "commodity": "Bajra(Pearl Millet/Cumbu)",
+      "variety": "Hybrid",
+      "grade": "Local",
+      "modal_price": 3084.0,
+      "min_price": 3084.0,
+      "max_price": 3084.0,
+      "unit": "INR/quintal",
+      "original_unit": "INR/quintal",
+      "unit_origin": "provider_declared",
+      "policy_version": 1,
+      "quality": {
+        "eligible": true,
+        "issues": [],
+        "warnings": [
+          "Mass unit comes from a provider declaration or older cache, not the individual quote."
+        ]
+      }
+    },
+    {
+      "crop": "Gram",
+      "date": "2026-12-30",
+      "district": "Vijayapura",
+      "market": "Vijayapura APMC",
+      "commodity": "Bengal Gram(Gram)(Whole)",
+      "variety": "Average (Whole)",
+      "grade": "Local",
+      "modal_price": 7051.0,
+      "min_price": 6459.0,
+      "max_price": 7643.0,
+      "unit": "INR/quintal",
+      "original_unit": "INR/quintal",
+      "unit_origin": "provider_declared",
+      "policy_version": 1,
+      "quality": {
+        "eligible": true,
+        "issues": [],
+        "warnings": [
+          "Mass unit comes from a provider declaration or older cache, not the individual quote."
+        ]
+      }
+    },
+    {
+      "crop": "Cotton",
+      "date": "2026-12-30",
+      "district": "Vijayapura",
+      "market": "Vijayapura APMC",
+      "commodity": "Cotton",
+      "variety": "Bunny",
+      "grade": "Local",
+      "modal_price": 9810.0,
+      "min_price": 8875.0,
+      "max_price": 9982.0,
+      "unit": "INR/quintal",
+      "original_unit": "INR/quintal",
+      "unit_origin": "provider_declared",
+      "policy_version": 1,
+      "quality": {
+        "eligible": true,
+        "issues": [],
+        "warnings": [
+          "Mass unit comes from a provider declaration or older cache, not the individual quote."
+        ]
+      }
+    },
+    {
+      "crop": "Maize",
+      "date": "2026-12-30",
+      "district": "Vijayapura",
+      "market": "Vijayapura APMC",
+      "commodity": "Maize",
+      "variety": "Hybrid/Local",
+      "grade": "Local",
+      "modal_price": 2967.0,
+      "min_price": 2700.0,
+      "max_price": 2968.0,
+      "unit": "INR/quintal",
+      "original_unit": "INR/quintal",
+      "unit_origin": "provider_declared",
+      "policy_version": 1,
+      "quality": {
+        "eligible": true,
+        "issues": [],
+        "warnings": [
+          "Mass unit comes from a provider declaration or older cache, not the individual quote."
+        ]
+      }
+    },
+    {
+      "crop": "Tur",
+      "date": "2026-12-30",
+      "district": "Vijayapura",
+      "market": "Vijayapura APMC",
+      "commodity": "Red gram/Arhar/Tur(whole)",
+      "variety": "Arhar (Whole)",
+      "grade": "Local",
+      "modal_price": 9324.0,
+      "min_price": 9250.0,
+      "max_price": 9914.0,
+      "unit": "INR/quintal",
+      "original_unit": "INR/quintal",
+      "unit_origin": "provider_declared",
+      "policy_version": 1,
+      "quality": {
+        "eligible": true,
+        "issues": [],
+        "warnings": [
+          "Mass unit comes from a provider declaration or older cache, not the individual quote."
+        ]
+      }
+    },
+    {
+      "crop": "Sunflower",
+      "date": "2026-12-30",
+      "district": "Vijayapura",
+      "market": "Vijayapura APMC",
+      "commodity": "Sunflower/Sunflower Seed",
+      "variety": "Sunflower",
+      "grade": "Local",
+      "modal_price": 6925.0,
+      "min_price": 6850.0,
+      "max_price": 7000.0,
+      "unit": "INR/quintal",
+      "original_unit": "INR/quintal",
+      "unit_origin": "provider_declared",
+      "policy_version": 1,
+      "quality": {
+        "eligible": true,
+        "issues": [],
+        "warnings": [
+          "Mass unit comes from a provider declaration or older cache, not the individual quote."
+        ]
+      }
+    }
+  ],
+  "rejected_rows": 0,
+  "flagged_rows": 55,
+  "policy_version": 1,
+  "provider_total": 441,
+  "possibly_truncated": false,
+  "attribution": "Agmarknet, Directorate of Marketing & Inspection; Government Open Data License - India.",
+  "provider_meta": {
+    "total": 441,
+    "source": {
+      "name": "Current daily price of various commodities from various markets (Mandi)",
+      "url": "https://www.data.gov.in/resource/9ef84268-d588-465a-a308-a864a43d0070",
+      "licence": "Government Open Data License - India",
+      "version": "8d5c660cfd77",
+      "retrieved": "2026-12-30T13:38:50Z",
+      "attribution": "Mandi prices from Agmarknet, published on data.gov.in under the Government Open Data License - India."
+    },
+    "note": "Rupees a quintal (100 kg), as the market reported to Agmarknet: modal_price is the price most trades were made at. Not every market reports every day."
+  },
+  "scope": "Reporting Karnataka markets; availability varies by crop and day."
+}

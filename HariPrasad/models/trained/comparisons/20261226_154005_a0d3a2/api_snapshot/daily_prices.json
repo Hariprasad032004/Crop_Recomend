@@ -1,0 +1,100 @@
+{
+  "source": "Agmarknet via India API",
+  "source_url": "https://api.dharun.dev/docs/mandi",
+  "fetched_at": "2026-12-26T15:40:06.459908+05:30",
+  "latest_date": "2026-12-26",
+  "records": [
+    {
+      "crop": "Coconut",
+      "date": "2026-12-26",
+      "district": "Chamarajanagar",
+      "market": "Chamarajanagar APMC",
+      "commodity": "Coconut",
+      "variety": "Small",
+      "grade": "Local",
+      "modal_price": 24000.0,
+      "min_price": 15000.0,
+      "max_price": 25000.0,
+      "unit": "INR/quintal",
+      "original_unit": "INR/quintal",
+      "unit_origin": "provider_declared",
+      "policy_version": 1,
+      "quality": {
+        "eligible": false,
+        "issues": [
+          "Outside the configured review range INR 1,000-12,000/quintal; verify unit and product.",
+          "This product requires an explicit record-level mass unit.",
+          "Only explicitly dehusked mass-priced coconut is eligible; count, copra and unknown forms are excluded."
+        ],
+        "warnings": [
+          "Mass unit comes from a provider declaration or older cache, not the individual quote."
+        ]
+      }
+    },
+    {
+      "crop": "Tomato",
+      "date": "2026-12-26",
+      "district": "Chamarajanagar",
+      "market": "Chamarajanagar APMC",
+      "commodity": "Tomato",
+      "variety": "Tomato",
+      "grade": "Local",
+      "modal_price": 1750.0,
+      "min_price": 1500.0,
+      "max_price": 2000.0,
+      "unit": "INR/quintal",
+      "original_unit": "INR/quintal",
+      "unit_origin": "provider_declared",
+      "policy_version": 1,
+      "quality": {
+        "eligible": true,
+        "issues": [],
+        "warnings": [
+          "Mass unit comes from a provider declaration or older cache, not the individual quote."
+        ]
+      }
+    },
+    {
+      "crop": "Cotton",
+      "date": "2026-12-26",
+      "district": "Raichur",
+      "market": "Devadurga APMC",
+      "commodity": "Cotton",
+      "variety": "H4",
+      "grade": "FAQ",
+      "modal_price": 8500.0,
+      "min_price": 8000.0,
+      "max_price": 9000.0,
+      "unit": "INR/quintal",
+      "original_unit": "INR/quintal",
+      "unit_origin": "provider_declared",
+      "policy_version": 1,
+      "quality": {
+        "eligible": true,
+        "issues": [],
+        "warnings": [
+          "Mass unit comes from a provider declaration or older cache, not the individual quote."
+        ]
+      }
+    }
+  ],
+  "rejected_rows": 0,
+  "flagged_rows": 1,
+  "policy_version": 1,
+  "provider_total": 22,
+  "possibly_truncated": false,
+  "attribution": "Agmarknet, Directorate of Marketing & Inspection; Government Open Data License - India.",
+  "provider_meta": {
+    "total": 22,
+    "source": {
+      "name": "Current daily price of various commodities from various markets (Mandi)",
+      "url": "https://www.data.gov.in/resource/9ef84268-d588-465a-a308-a864a43d0070",
+      "licence": "Government Open Data License - India",
+      "version": "19d893f4e8ac",
+      "retrieved": "2026-12-26T08:15:28Z",
+      "attribution": "Mandi prices from Agmarknet, published on data.gov.in under the Government Open Data License - India."
+    },
+    "note": "Rupees a quintal (100 kg), as the market reported to Agmarknet: modal_price is the price most trades were made at. Not every market reports every day."
+  },
+  "scope": "Reporting Karnataka markets; availability varies by crop and day."
+}

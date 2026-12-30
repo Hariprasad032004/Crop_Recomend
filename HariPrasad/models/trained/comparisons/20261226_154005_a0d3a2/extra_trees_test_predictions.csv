@@ -1,0 +1,1115 @@
+record_id,year,district,crop,prediction
+KA00004,2026,Koppal,Bajra,Bajra
+KA00011,2026,Ramanagara,Horse Gram,Horse Gram
+KA00023,2026,Yadgir,Tur,Tur
+KA00029,2026,Kodagu,Coffee,Coffee
+KA00033,2026,Vijayapura,Bajra,Bajra
+KA00039,2026,Mandya,Ragi,Ragi
+KA00046,2026,Kolar,Groundnut,Groundnut
+KA00047,2026,Chikkamagaluru,Moong,Moong
+KA00050,2026,Yadgir,Bajra,Bajra
+KA00052,2026,Mysuru,Potato,Potato
+KA00056,2026,Gadag,Wheat,Wheat
+KA00060,2026,Vijayanagara,Ragi,Ragi
+KA00062,2026,Chamarajanagar,Tomato,Tomato
+KA00063,2026,Mysuru,Gram,Gram
+KA00067,2026,Dharwad,Groundnut,Groundnut
+KA00083,2026,Tumakuru,Onion,Onion
+KA00084,2026,Bagalkot,Sunflower,Sunflower
+KA00087,2026,Bagalkot,Moong,Moong
+KA00088,2026,Bengaluru Urban,Maize,Maize
+KA00121,2026,Uttara Kannada,Moong,Urad
+KA00124,2026,Belagavi,Bajra,Bajra
+KA00131,2026,Mandya,Coconut,Coconut
+KA00133,2026,Mandya,Coconut,Coconut
+KA00143,2026,Dakshina Kannada,Arecanut,Arecanut
+KA00164,2026,Hassan,Coffee,Coffee
+KA00168,2026,Chikkamagaluru,Moong,Urad
+KA00185,2026,Vijayapura,Maize,Maize
+KA00206,2026,Udupi,Arecanut,Arecanut
+KA00209,2026,Belagavi,Soybean,Soybean
+KA00211,2026,Dharwad,Soybean,Soybean
+KA00213,2026,Belagavi,Cotton,Cotton
+KA00219,2026,Vijayanagara,Gram,Gram
+KA00221,2026,Bidar,Moong,Urad
+KA00222,2026,Gadag,Onion,Onion
+KA00231,2026,Dharwad,Soybean,Soybean
+KA00241,2026,Koppal,Sunflower,Sunflower
+KA00243,2026,Belagavi,Gram,Gram
+KA00249,2026,Raichur,Wheat,Wheat
+KA00252,2026,Dharwad,Urad,Urad
+KA00257,2026,Udupi,Arecanut,Arecanut
+KA00261,2026,Shivamogga,Coffee,Coffee
+KA00266,2026,Tumakuru,Onion,Onion
+KA00276,2026,Belagavi,Wheat,Wheat
+KA00279,2026,Bagalkot,Jowar,Jowar
+KA00299,2026,Ballari,Sunflower,Sunflower
+KA00301,2026,Ballari,Bajra,Bajra
+KA00311,2026,Chikkaballapura,Tomato,Tomato
+KA00313,2026,Yadgir,Sesamum,Sesamum
+KA00326,2026,Chitradurga,Ragi,Ragi
+KA00327,2026,Yadgir,Maize,Maize
+KA00333,2026,Tumakuru,Sunflower,Sunflower
+KA00361,2026,Vijayanagara,Groundnut,Groundnut
+KA00375,2026,Shivamogga,Cotton,Cotton
+KA00387,2026,Koppal,Rice,Rice
+KA00389,2026,Gadag,Bajra,Bajra
+KA00405,2026,Chikkamagaluru,Arecanut,Coffee
+KA00413,2026,Yadgir,Maize,Gram
+KA00416,2026,Chikkaballapura,Rice,Rice
+KA00417,2026,Vijayapura,Wheat,Wheat
+KA00418,2026,Mandya,Urad,Urad
+KA00423,2026,Vijayapura,Wheat,Wheat
+KA00425,2026,Chamarajanagar,Groundnut,Groundnut
+KA00441,2026,Yadgir,Jowar,Jowar
+KA00445,2026,Vijayanagara,Wheat,Wheat
+KA00451,2026,Bengaluru Urban,Groundnut,Groundnut
+KA00461,2026,Gadag,Maize,Onion
+KA00462,2026,Chitradurga,Onion,Onion
+KA00468,2026,Dharwad,Soybean,Soybean
+KA00489,2026,Kolar,Tomato,Tomato
+KA00491,2026,Hassan,Maize,Maize
+KA00506,2026,Udupi,Urad,Urad
+KA00515,2026,Dakshina Kannada,Arecanut,Arecanut
+KA00528,2026,Dharwad,Urad,Urad
+KA00530,2026,Ramanagara,Maize,Maize
+KA00545,2026,Chikkaballapura,Onion,Onion
+KA00556,2026,Bengaluru Rural,Coconut,Coconut
+KA00560,2026,Vijayanagara,Arecanut,Arecanut
+KA00567,2026,Ramanagara,Arecanut,Arecanut
+KA00578,2026,Belagavi,Cotton,Soybean
+KA00580,2026,Dharwad,Urad,Urad
+KA00581,2026,Chikkaballapura,Ragi,Ragi
+KA00596,2026,Mandya,Urad,Urad
+KA00608,2026,Chikkamagaluru,Sesamum,Sesamum
+KA00611,2026,Hassan,Coconut,Coconut
+KA00619,2026,Koppal,Maize,Jowar
+KA00635,2026,Raichur,Bajra,Bajra
+KA00637,2026,Davanagere,Jowar,Jowar
+KA00639,2026,Hassan,Potato,Potato
+KA00643,2026,Chikkaballapura,Coconut,Coconut
+KA00666,2026,Belagavi,Soybean,Soybean
+KA00677,2026,Koppal,Gram,Gram
+KA00683,2026,Ballari,Groundnut,Groundnut
+KA00697,2026,Dharwad,Soybean,Soybean
+KA00707,2026,Kodagu,Coffee,Coffee
+KA00708,2026,Uttara Kannada,Arecanut,Arecanut
+KA00710,2026,Ramanagara,Sugarcane,Sugarcane
+KA00715,2026,Chitradurga,Groundnut,Groundnut
+KA00725,2026,Mysuru,Maize,Maize
+KA00734,2026,Yadgir,Bajra,Bajra
+KA00737,2026,Mysuru,Potato,Potato
+KA00748,2026,Tumakuru,Tomato,Tomato
+KA00755,2026,Tumakuru,Ragi,Ragi
+KA00759,2026,Haveri,Groundnut,Horse Gram
+KA00765,2026,Bagalkot,Wheat,Wheat
+KA00766,2026,Bidar,Moong,Moong
+KA00767,2026,Haveri,Horse Gram,Horse Gram
+KA00778,2026,Tumakuru,Tomato,Tomato
+KA00780,2026,Shivamogga,Tomato,Tomato
+KA00783,2026,Haveri,Tur,Tur
+KA00791,2026,Uttara Kannada,Coconut,Coconut
+KA00802,2026,Bidar,Soybean,Soybean
+KA00816,2026,Haveri,Jowar,Ragi
+KA00828,2026,Shivamogga,Tomato,Tomato
+KA00833,2026,Gadag,Sunflower,Sunflower
+KA00834,2026,Dakshina Kannada,Moong,Moong
+KA00840,2026,Kalaburagi,Sesamum,Sesamum
+KA00843,2026,Kalaburagi,Sunflower,Sunflower
+KA00848,2026,Chamarajanagar,Cotton,Cotton
+KA00849,2026,Koppal,Jowar,Jowar
+KA00851,2026,Udupi,Coconut,Arecanut
+KA00854,2026,Bagalkot,Sunflower,Sunflower
+KA00858,2026,Yadgir,Jowar,Sesamum
+KA00862,2026,Tumakuru,Rice,Rice
+KA00863,2026,Vijayanagara,Ragi,Ragi
+KA00866,2026,Vijayapura,Sugarcane,Sugarcane
+KA00868,2026,Vijayanagara,Jowar,Jowar
+KA00871,2026,Davanagere,Coconut,Arecanut
+KA00873,2026,Kalaburagi,Groundnut,Urad
+KA00878,2026,Mysuru,Sunflower,Sunflower
+KA00885,2026,Gadag,Gram,Gram
+KA00894,2026,Dharwad,Onion,Onion
+KA00915,2026,Koppal,Wheat,Wheat
+KA00918,2026,Mysuru,Tomato,Tomato
+KA00922,2026,Kalaburagi,Bajra,Bajra
+KA00925,2026,Ballari,Sunflower,Sunflower
+KA00928,2026,Davanagere,Ragi,Ragi
+KA00991,2026,Raichur,Cotton,Cotton
+KA00998,2026,Dharwad,Soybean,Soybean
+KA01018,2026,Chikkamagaluru,Coffee,Coffee
+KA01034,2026,Hassan,Potato,Potato
+KA01044,2026,Chikkaballapura,Potato,Potato
+KA01052,2026,Bidar,Soybean,Soybean
+KA01065,2026,Shivamogga,Sunflower,Groundnut
+KA01073,2026,Gadag,Tomato,Tomato
+KA01080,2026,Udupi,Urad,Urad
+KA01084,2026,Vijayanagara,Groundnut,Groundnut
+KA01093,2026,Bidar,Soybean,Soybean
+KA01095,2026,Mandya,Tomato,Tomato
+KA01105,2026,Bidar,Groundnut,Soybean
+KA01107,2026,Davanagere,Tur,Tur
+KA01114,2026,Chikkaballapura,Potato,Potato
+KA01115,2026,Belagavi,Bajra,Bajra
+KA01121,2026,Davanagere,Jowar,Jowar
+KA01125,2026,Chikkamagaluru,Urad,Urad
+KA01126,2026,Koppal,Groundnut,Groundnut
+KA01127,2026,Kalaburagi,Maize,Maize
+KA01145,2026,Mandya,Sesamum,Sesamum
+KA01154,2026,Chikkamagaluru,Coffee,Coffee
+KA01156,2026,Chikkaballapura,Maize,Maize
+KA01159,2026,Kalaburagi,Moong,Urad
+KA01164,2026,Raichur,Sunflower,Sunflower
+KA01170,2026,Ramanagara,Ragi,Ragi
+KA01178,2026,Mysuru,Coconut,Coconut
+KA01184,2026,Belagavi,Soybean,Soybean
+KA01195,2026,Bidar,Soybean,Soybean
+KA01208,2026,Kalaburagi,Moong,Moong
+KA01215,2026,Kalaburagi,Urad,Urad
+KA01223,2026,Vijayanagara,Onion,Onion
+KA01225,2026,Shivamogga,Coffee,Coffee
+KA01253,2026,Vijayanagara,Sunflower,Sunflower
+KA01254,2026,Tumakuru,Groundnut,Groundnut
+KA01261,2026,Davanagere,Sunflower,Sunflower
+KA01264,2026,Kodagu,Coconut,Coconut
+KA01266,2026,Ramanagara,Tomato,Ragi
+KA01281,2026,Mysuru,Coconut,Coconut
+KA01309,2026,Chikkaballapura,Ragi,Ragi
+KA01315,2026,Belagavi,Bajra,Bajra
+KA01317,2026,Haveri,Horse Gram,Horse Gram
+KA01337,2026,Shivamogga,Arecanut,Arecanut
+KA01340,2026,Bagalkot,Gram,Gram
+KA01363,2026,Ramanagara,Tomato,Tomato
+KA01367,2026,Chikkaballapura,Potato,Potato
+KA01377,2026,Ramanagara,Tomato,Tomato
+KA01380,2026,Vijayapura,Bajra,Bajra
+KA01381,2026,Belagavi,Maize,Soybean
+KA01392,2026,Vijayanagara,Gram,Gram
+KA01397,2026,Kolar,Potato,Potato
+KA01399,2026,Chamarajanagar,Cotton,Cotton
+KA01404,2026,Yadgir,Tur,Tur
+KA01407,2026,Vijayanagara,Wheat,Wheat
+KA01408,2026,Hassan,Coffee,Coffee
+KA01416,2026,Ramanagara,Tomato,Groundnut
+KA01429,2026,Chikkaballapura,Ragi,Ragi
+KA01433,2026,Dakshina Kannada,Horse Gram,Horse Gram
+KA01436,2026,Tumakuru,Sunflower,Sunflower
+KA01444,2026,Kodagu,Coconut,Coconut
+KA01448,2026,Dakshina Kannada,Arecanut,Arecanut
+KA01455,2026,Bengaluru Rural,Sugarcane,Sugarcane
+KA01457,2026,Kalaburagi,Maize,Sunflower
+KA01460,2026,Bengaluru Urban,Tur,Tur
+KA01465,2026,Ramanagara,Coconut,Coconut
+KA01472,2026,Haveri,Sunflower,Sunflower
+KA01474,2026,Davanagere,Coconut,Arecanut
+KA01478,2026,Chikkaballapura,Onion,Onion
+KA01488,2026,Ramanagara,Sugarcane,Coconut
+KA01499,2026,Tumakuru,Rice,Rice
+KA01514,2026,Chamarajanagar,Tomato,Tomato
+KA01516,2026,Kolar,Ragi,Ragi
+KA01526,2026,Udupi,Moong,Urad
+KA01540,2026,Dharwad,Urad,Urad
+KA01585,2026,Vijayapura,Sunflower,Sunflower
+KA01594,2026,Chitradurga,Bajra,Bajra
+KA01601,2026,Mysuru,Gram,Gram
+KA01614,2026,Haveri,Jowar,Jowar
+KA01626,2026,Kolar,Groundnut,Horse Gram
+KA01631,2026,Chamarajanagar,Groundnut,Groundnut
+KA01645,2026,Hassan,Sugarcane,Potato
+KA01646,2026,Mysuru,Sugarcane,Sugarcane
+KA01650,2026,Kalaburagi,Tur,Tur
+KA01652,2026,Chikkaballapura,Potato,Potato
+KA01656,2026,Chikkamagaluru,Rice,Arecanut
+KA01663,2026,Kalaburagi,Gram,Gram
+KA01677,2026,Dakshina Kannada,Coconut,Coconut
+KA01690,2026,Chikkamagaluru,Maize,Maize
+KA01691,2026,Kalaburagi,Gram,Gram
+KA01695,2026,Gadag,Tomato,Onion
+KA01702,2026,Gadag,Tomato,Tomato
+KA01703,2026,Dharwad,Soybean,Soybean
+KA01705,2026,Kolar,Horse Gram,Horse Gram
+KA01709,2026,Chitradurga,Bajra,Bajra
+KA01715,2026,Yadgir,Bajra,Bajra
+KA01716,2026,Chikkaballapura,Onion,Potato
+KA01717,2026,Dharwad,Soybean,Soybean
+KA01718,2026,Ballari,Bajra,Bajra
+KA01728,2026,Belagavi,Bajra,Bajra
+KA01732,2026,Vijayapura,Tur,Bajra
+KA01736,2026,Yadgir,Bajra,Bajra
+KA01739,2026,Dakshina Kannada,Arecanut,Coconut
+KA01743,2026,Chikkamagaluru,Ragi,Ragi
+KA01767,2026,Ramanagara,Tur,Tur
+KA01784,2026,Vijayanagara,Onion,Onion
+KA01791,2026,Uttara Kannada,Coconut,Coconut
+KA01803,2026,Belagavi,Wheat,Wheat
+KA01808,2026,Bengaluru Rural,Ragi,Ragi
+KA01810,2026,Bengaluru Urban,Maize,Maize
+KA01814,2026,Ramanagara,Rice,Rice
+KA01816,2026,Tumakuru,Arecanut,Arecanut
+KA01817,2026,Mandya,Sesamum,Sesamum
+KA01829,2026,Gadag,Bajra,Bajra
+KA01831,2026,Kolar,Ragi,Ragi
+KA01840,2026,Mandya,Sesamum,Moong
+KA01844,2026,Bidar,Wheat,Wheat
+KA01862,2026,Vijayanagara,Sunflower,Sunflower
+KA01885,2026,Mandya,Ragi,Ragi
+KA01890,2026,Gadag,Tomato,Tomato
+KA01891,2026,Ballari,Onion,Onion
+KA01909,2026,Haveri,Gram,Gram
+KA01915,2026,Kalaburagi,Tur,Urad
+KA01918,2026,Bengaluru Rural,Horse Gram,Horse Gram
+KA01922,2026,Koppal,Horse Gram,Horse Gram
+KA01923,2026,Chikkamagaluru,Arecanut,Coffee
+KA01929,2026,Mysuru,Horse Gram,Horse Gram
+KA01932,2026,Hassan,Potato,Potato
+KA01941,2026,Davanagere,Wheat,Gram
+KA01942,2026,Gadag,Cotton,Cotton
+KA01950,2026,Chamarajanagar,Horse Gram,Horse Gram
+KA01962,2026,Raichur,Bajra,Bajra
+KA01977,2026,Chamarajanagar,Tomato,Tomato
+KA01981,2026,Koppal,Gram,Gram
+KA01989,2026,Chikkamagaluru,Tur,Urad
+KA01991,2026,Tumakuru,Groundnut,Groundnut
+KA01993,2026,Vijayanagara,Tur,Tur
+KA02000,2026,Ballari,Groundnut,Groundnut
+KA02002,2026,Ramanagara,Groundnut,Groundnut
+KA02011,2026,Mysuru,Potato,Potato
+KA02017,2026,Kolar,Potato,Potato
+KA02025,2026,Mysuru,Gram,Gram
+KA02031,2026,Yadgir,Sunflower,Sunflower
+KA02039,2026,Yadgir,Sesamum,Sesamum
+KA02044,2026,Kolar,Tomato,Tomato
+KA02055,2026,Raichur,Groundnut,Groundnut
+KA02058,2026,Hassan,Coconut,Coffee
+KA02059,2026,Tumakuru,Horse Gram,Horse Gram
+KA02060,2026,Haveri,Sunflower,Onion
+KA02061,2026,Ballari,Sunflower,Sunflower
+KA02066,2026,Bagalkot,Sugarcane,Sugarcane
+KA02069,2026,Kodagu,Arecanut,Arecanut
+KA02092,2026,Tumakuru,Onion,Onion
+KA02106,2026,Chikkamagaluru,Coffee,Coffee
+KA02136,2026,Davanagere,Tur,Tur
+KA02164,2026,Gadag,Cotton,Cotton
+KA02168,2026,Raichur,Sunflower,Sunflower
+KA02169,2026,Mysuru,Gram,Gram
+KA02193,2026,Chikkamagaluru,Urad,Urad
+KA02196,2026,Dharwad,Sugarcane,Soybean
+KA02210,2026,Ballari,Jowar,Bajra
+KA02212,2026,Raichur,Gram,Gram
+KA02214,2026,Gadag,Cotton,Cotton
+KA02215,2026,Raichur,Sesamum,Sesamum
+KA02223,2026,Bengaluru Urban,Sugarcane,Sugarcane
+KA02225,2026,Ramanagara,Tomato,Horse Gram
+KA02237,2026,Chitradurga,Bajra,Bajra
+KA02240,2026,Bagalkot,Gram,Gram
+KA02254,2026,Vijayanagara,Onion,Sunflower
+KA02255,2026,Chikkaballapura,Horse Gram,Horse Gram
+KA02264,2026,Davanagere,Wheat,Wheat
+KA02275,2026,Hassan,Coffee,Coffee
+KA02278,2026,Hassan,Coffee,Coffee
+KA02279,2026,Ramanagara,Tomato,Tomato
+KA02294,2026,Bengaluru Rural,Ragi,Ragi
+KA02295,2026,Chikkamagaluru,Ragi,Ragi
+KA02298,2026,Davanagere,Wheat,Wheat
+KA02303,2026,Haveri,Horse Gram,Horse Gram
+KA02307,2026,Raichur,Sunflower,Sunflower
+KA02317,2026,Bengaluru Urban,Groundnut,Groundnut
+KA02320,2026,Chikkamagaluru,Cotton,Cotton
+KA02322,2026,Chikkamagaluru,Sugarcane,Sugarcane
+KA02325,2026,Ramanagara,Tur,Tur
+KA02346,2026,Dharwad,Jowar,Jowar
+KA02349,2026,Tumakuru,Coconut,Tomato
+KA02350,2026,Kolar,Potato,Potato
+KA02352,2026,Hassan,Arecanut,Arecanut
+KA02356,2026,Vijayanagara,Cotton,Cotton
+KA02362,2026,Chamarajanagar,Ragi,Ragi
+KA02371,2026,Vijayanagara,Sunflower,Sunflower
+KA02376,2026,Uttara Kannada,Coconut,Coconut
+KA02381,2026,Dakshina Kannada,Coconut,Coconut
+KA02385,2026,Kodagu,Coffee,Coffee
+KA02388,2026,Chitradurga,Horse Gram,Horse Gram
+KA02390,2026,Mysuru,Sesamum,Sesamum
+KA02394,2026,Belagavi,Soybean,Soybean
+KA02398,2026,Kodagu,Coconut,Arecanut
+KA02403,2026,Davanagere,Rice,Rice
+KA02413,2026,Davanagere,Wheat,Wheat
+KA02430,2026,Vijayapura,Maize,Maize
+KA02456,2026,Haveri,Onion,Onion
+KA02463,2026,Hassan,Potato,Potato
+KA02465,2026,Mysuru,Sugarcane,Sugarcane
+KA02471,2026,Koppal,Wheat,Wheat
+KA02488,2026,Shivamogga,Coffee,Coffee
+KA02491,2026,Mysuru,Potato,Potato
+KA02511,2026,Bengaluru Urban,Rice,Rice
+KA02529,2026,Kolar,Potato,Potato
+KA02533,2026,Dharwad,Wheat,Wheat
+KA02540,2026,Raichur,Wheat,Wheat
+KA02559,2026,Haveri,Groundnut,Jowar
+KA02561,2026,Mysuru,Tomato,Tomato
+KA02571,2026,Bengaluru Urban,Groundnut,Groundnut
+KA02582,2026,Raichur,Wheat,Wheat
+KA02589,2026,Bidar,Soybean,Soybean
+KA02597,2026,Mandya,Coconut,Coconut
+KA02601,2026,Uttara Kannada,Urad,Urad
+KA02603,2026,Gadag,Wheat,Wheat
+KA02610,2026,Chikkamagaluru,Sesamum,Sesamum
+KA02611,2026,Vijayapura,Bajra,Bajra
+KA02622,2026,Mysuru,Horse Gram,Gram
+KA02631,2026,Ballari,Cotton,Cotton
+KA02644,2026,Bengaluru Rural,Coconut,Coconut
+KA02652,2026,Chamarajanagar,Tur,Tur
+KA02665,2026,Bidar,Urad,Urad
+KA02668,2026,Hassan,Potato,Potato
+KA02682,2026,Chikkamagaluru,Arecanut,Arecanut
+KA02688,2026,Dakshina Kannada,Coconut,Coconut
+KA02704,2026,Dharwad,Soybean,Soybean
+KA02714,2026,Uttara Kannada,Arecanut,Arecanut
+KA02716,2026,Bengaluru Urban,Ragi,Ragi
+KA02749,2026,Vijayanagara,Tur,Onion
+KA02756,2026,Vijayapura,Onion,Sunflower
+KA02763,2026,Hassan,Arecanut,Arecanut
+KA02768,2026,Koppal,Sesamum,Sesamum
+KA02772,2026,Yadgir,Rice,Rice
+KA02774,2026,Kodagu,Coffee,Coffee
+KA02781,2026,Raichur,Bajra,Bajra
+KA02797,2026,Hassan,Ragi,Ragi
+KA02812,2026,Bidar,Soybean,Soybean
+KA02835,2026,Kalaburagi,Bajra,Bajra
+KA02839,2026,Dakshina Kannada,Horse Gram,Horse Gram
+KA02844,2026,Bidar,Soybean,Soybean
+KA02846,2026,Chamarajanagar,Ragi,Sesamum
+KA02849,2026,Gadag,Wheat,Wheat
+KA02860,2026,Vijayapura,Wheat,Wheat
+KA02863,2026,Chamarajanagar,Tomato,Tomato
+KA02891,2026,Shivamogga,Coffee,Coffee
+KA02900,2026,Gadag,Cotton,Cotton
+KA02902,2026,Chamarajanagar,Horse Gram,Horse Gram
+KA02910,2026,Gadag,Sugarcane,Sugarcane
+KA02915,2026,Chikkaballapura,Onion,Onion
+KA02922,2026,Raichur,Tur,Tur
+KA02923,2026,Vijayanagara,Ragi,Ragi
+KA02931,2026,Kalaburagi,Sesamum,Bajra
+KA02939,2026,Haveri,Onion,Horse Gram
+KA02943,2026,Udupi,Coconut,Arecanut
+KA02944,2026,Koppal,Groundnut,Groundnut
+KA02946,2026,Raichur,Sunflower,Wheat
+KA02958,2026,Bidar,Soybean,Soybean
+KA02970,2026,Chikkaballapura,Tur,Tur
+KA02972,2026,Raichur,Rice,Sesamum
+KA02976,2026,Bidar,Rice,Rice
+KA02986,2026,Udupi,Moong,Urad
+KA02994,2026,Chikkamagaluru,Urad,Urad
+KA02998,2026,Mandya,Tur,Tur
+KA02999,2026,Mandya,Tur,Tur
+KA03001,2026,Mysuru,Potato,Potato
+KA03005,2026,Raichur,Bajra,Bajra
+KA03010,2026,Belagavi,Sugarcane,Sugarcane
+KA03018,2026,Ballari,Bajra,Bajra
+KA03020,2026,Hassan,Sugarcane,Sugarcane
+KA03029,2026,Shivamogga,Groundnut,Groundnut
+KA03037,2026,Bidar,Sugarcane,Sugarcane
+KA03054,2026,Davanagere,Arecanut,Arecanut
+KA03065,2026,Dharwad,Groundnut,Groundnut
+KA03067,2026,Kolar,Potato,Potato
+KA03069,2026,Mandya,Sesamum,Sesamum
+KA03070,2026,Mandya,Rice,Tur
+KA03085,2026,Bengaluru Urban,Horse Gram,Horse Gram
+KA03088,2026,Davanagere,Ragi,Ragi
+KA03099,2026,Vijayanagara,Wheat,Wheat
+KA03125,2026,Bidar,Sunflower,Sunflower
+KA03130,2026,Raichur,Cotton,Cotton
+KA03138,2026,Chikkaballapura,Onion,Onion
+KA03141,2026,Yadgir,Gram,Gram
+KA03142,2026,Dharwad,Groundnut,Soybean
+KA03146,2026,Ballari,Cotton,Cotton
+KA03147,2026,Gadag,Onion,Onion
+KA03159,2026,Chitradurga,Arecanut,Arecanut
+KA03170,2026,Koppal,Moong,Moong
+KA03174,2026,Dharwad,Soybean,Soybean
+KA03175,2026,Bidar,Gram,Gram
+KA03177,2026,Tumakuru,Coconut,Arecanut
+KA03179,2026,Bengaluru Rural,Ragi,Ragi
+KA03180,2026,Haveri,Rice,Rice
+KA03189,2026,Mandya,Urad,Urad
+KA03198,2026,Vijayapura,Onion,Onion
+KA03203,2026,Vijayanagara,Sunflower,Onion
+KA03207,2026,Kodagu,Coffee,Coffee
+KA03211,2026,Vijayanagara,Wheat,Wheat
+KA03213,2026,Yadgir,Sesamum,Sesamum
+KA03227,2026,Belagavi,Bajra,Bajra
+KA03232,2026,Mysuru,Horse Gram,Horse Gram
+KA03244,2026,Chitradurga,Cotton,Onion
+KA03252,2026,Chikkaballapura,Tur,Tur
+KA03278,2026,Mandya,Urad,Urad
+KA03283,2026,Kodagu,Coffee,Coffee
+KA03284,2026,Vijayapura,Wheat,Wheat
+KA03285,2026,Vijayanagara,Onion,Onion
+KA03289,2026,Yadgir,Sesamum,Sesamum
+KA03293,2026,Bengaluru Rural,Coconut,Coconut
+KA03294,2026,Hassan,Potato,Potato
+KA03314,2026,Dharwad,Soybean,Soybean
+KA03315,2026,Mandya,Groundnut,Groundnut
+KA03318,2026,Dakshina Kannada,Urad,Urad
+KA03324,2026,Bagalkot,Maize,Cotton
+KA03354,2026,Kolar,Onion,Onion
+KA03359,2026,Mandya,Tomato,Tomato
+KA03360,2026,Vijayapura,Tur,Tur
+KA03368,2026,Mysuru,Cotton,Cotton
+KA03369,2026,Kolar,Potato,Potato
+KA03372,2026,Shivamogga,Tomato,Tomato
+KA03380,2026,Kalaburagi,Bajra,Bajra
+KA03392,2026,Bidar,Moong,Urad
+KA03404,2026,Kodagu,Coconut,Coconut
+KA03413,2026,Shivamogga,Coffee,Coffee
+KA03436,2026,Haveri,Gram,Gram
+KA03443,2026,Gadag,Onion,Onion
+KA03447,2026,Davanagere,Coconut,Coconut
+KA03448,2026,Bengaluru Urban,Ragi,Ragi
+KA03455,2026,Dakshina Kannada,Urad,Urad
+KA03481,2026,Koppal,Bajra,Bajra
+KA03489,2026,Bagalkot,Wheat,Wheat
+KA03507,2026,Ramanagara,Arecanut,Arecanut
+KA03508,2026,Chikkaballapura,Coconut,Groundnut
+KA03509,2026,Vijayapura,Gram,Gram
+KA03510,2026,Hassan,Sugarcane,Sugarcane
+KA03513,2026,Davanagere,Onion,Onion
+KA03514,2026,Chikkamagaluru,Coffee,Coffee
+KA03516,2026,Shivamogga,Tomato,Sunflower
+KA03523,2026,Yadgir,Sesamum,Sesamum
+KA03561,2026,Koppal,Sunflower,Sunflower
+KA03563,2026,Ballari,Tur,Tur
+KA03567,2026,Tumakuru,Coconut,Arecanut
+KA03574,2026,Mysuru,Coconut,Coconut
+KA03585,2026,Kodagu,Arecanut,Arecanut
+KA03598,2026,Mandya,Urad,Urad
+KA03603,2026,Tumakuru,Tomato,Tomato
+KA03607,2026,Davanagere,Sunflower,Sunflower
+KA03614,2026,Kolar,Coconut,Coconut
+KA03617,2026,Chikkamagaluru,Sesamum,Sesamum
+KA03618,2026,Kalaburagi,Sunflower,Sunflower
+KA03624,2026,Hassan,Maize,Maize
+KA03628,2026,Mandya,Tomato,Tomato
+KA03629,2026,Mysuru,Sesamum,Sesamum
+KA03632,2026,Chikkaballapura,Onion,Onion
+KA03638,2026,Vijayanagara,Tur,Tur
+KA03642,2026,Bidar,Soybean,Soybean
+KA03649,2026,Vijayanagara,Ragi,Ragi
+KA03661,2026,Dakshina Kannada,Coconut,Arecanut
+KA03671,2026,Chikkamagaluru,Tur,Urad
+KA03678,2026,Koppal,Horse Gram,Horse Gram
+KA03690,2026,Mandya,Coconut,Coconut
+KA03691,2026,Koppal,Sesamum,Bajra
+KA03692,2026,Hassan,Coconut,Coconut
+KA03700,2026,Kodagu,Coffee,Coffee
+KA03707,2026,Belagavi,Wheat,Wheat
+KA03708,2026,Davanagere,Gram,Gram
+KA03719,2026,Davanagere,Gram,Gram
+KA03722,2026,Davanagere,Arecanut,Arecanut
+KA03730,2026,Bidar,Urad,Urad
+KA03735,2026,Davanagere,Gram,Gram
+KA03745,2026,Kolar,Sugarcane,Sugarcane
+KA03755,2026,Mysuru,Sugarcane,Sugarcane
+KA03765,2026,Uttara Kannada,Urad,Urad
+KA03773,2026,Chikkaballapura,Ragi,Ragi
+KA03779,2026,Yadgir,Jowar,Bajra
+KA03799,2026,Vijayanagara,Coconut,Coconut
+KA03808,2026,Bengaluru Urban,Maize,Maize
+KA03810,2026,Hassan,Potato,Potato
+KA03823,2026,Gadag,Tur,Tur
+KA03825,2026,Ballari,Cotton,Cotton
+KA03838,2026,Bagalkot,Wheat,Wheat
+KA03843,2026,Vijayapura,Groundnut,Groundnut
+KA03847,2026,Koppal,Rice,Rice
+KA03848,2026,Bengaluru Urban,Maize,Maize
+KA03851,2026,Vijayapura,Wheat,Wheat
+KA03856,2026,Gadag,Onion,Onion
+KA03867,2026,Uttara Kannada,Moong,Urad
+KA03870,2026,Koppal,Sesamum,Sesamum
+KA03876,2026,Yadgir,Bajra,Bajra
+KA03877,2026,Hassan,Arecanut,Coffee
+KA03878,2026,Vijayapura,Wheat,Wheat
+KA03902,2026,Dharwad,Soybean,Soybean
+KA03914,2026,Gadag,Moong,Moong
+KA03921,2026,Ballari,Rice,Rice
+KA03926,2026,Kodagu,Coffee,Coffee
+KA03930,2026,Kodagu,Coffee,Coffee
+KA03943,2026,Dharwad,Wheat,Wheat
+KA03944,2026,Mysuru,Tomato,Tomato
+KA03947,2026,Kodagu,Arecanut,Arecanut
+KA03950,2026,Haveri,Ragi,Ragi
+KA03953,2026,Raichur,Gram,Gram
+KA03963,2026,Chitradurga,Bajra,Bajra
+KA03966,2026,Haveri,Horse Gram,Horse Gram
+KA03967,2026,Kolar,Tomato,Tomato
+KA03975,2026,Shivamogga,Tomato,Tomato
+KA03979,2026,Dharwad,Soybean,Soybean
+KA03986,2026,Belagavi,Cotton,Cotton
+KA03994,2026,Belagavi,Bajra,Bajra
+KA04011,2026,Hassan,Tur,Tur
+KA04017,2026,Koppal,Sesamum,Sesamum
+KA04018,2026,Gadag,Moong,Moong
+KA04020,2026,Uttara Kannada,Arecanut,Arecanut
+KA04026,2026,Dharwad,Gram,Gram
+KA04042,2026,Bidar,Sunflower,Soybean
+KA04044,2026,Chitradurga,Coconut,Coconut
+KA04057,2026,Mandya,Coconut,Coconut
+KA04058,2026,Tumakuru,Sunflower,Onion
+KA04065,2026,Raichur,Bajra,Bajra
+KA04068,2026,Raichur,Gram,Gram
+KA04069,2026,Uttara Kannada,Moong,Moong
+KA04075,2026,Mysuru,Maize,Maize
+KA04080,2026,Dakshina Kannada,Horse Gram,Horse Gram
+KA04095,2026,Belagavi,Bajra,Bajra
+KA04098,2026,Bengaluru Urban,Tur,Tur
+KA04103,2026,Yadgir,Tur,Tur
+KA04106,2026,Davanagere,Sunflower,Onion
+KA04124,2026,Dharwad,Groundnut,Wheat
+KA04127,2026,Dakshina Kannada,Coconut,Coconut
+KA04168,2026,Vijayapura,Onion,Onion
+KA04182,2026,Chikkaballapura,Potato,Potato
+KA04187,2026,Chikkamagaluru,Jowar,Ragi
+KA04188,2026,Ballari,Sunflower,Sunflower
+KA04193,2026,Bagalkot,Wheat,Wheat
+KA04196,2026,Mandya,Sesamum,Sesamum
+KA04199,2026,Vijayapura,Wheat,Wheat
+KA04207,2026,Tumakuru,Tur,Onion
+KA04226,2026,Gadag,Onion,Onion
+KA04234,2026,Kolar,Onion,Onion
+KA04236,2026,Davanagere,Ragi,Ragi
+KA04244,2026,Kolar,Tomato,Potato
+KA04245,2026,Chikkamagaluru,Jowar,Jowar
+KA04246,2026,Kodagu,Coconut,Coconut
+KA04254,2026,Bidar,Gram,Gram
+KA04259,2026,Chikkaballapura,Potato,Potato
+KA04276,2026,Davanagere,Groundnut,Groundnut
+KA04282,2026,Vijayanagara,Coconut,Coconut
+KA04284,2026,Ballari,Tur,Tur
+KA04298,2026,Tumakuru,Tomato,Tomato
+KA04299,2026,Tumakuru,Arecanut,Arecanut
+KA04302,2026,Uttara Kannada,Arecanut,Arecanut
+KA04312,2026,Uttara Kannada,Moong,Urad
+KA04316,2026,Mysuru,Jowar,Jowar
+KA04317,2026,Mandya,Rice,Rice
+KA04327,2026,Dharwad,Jowar,Sugarcane
+KA04333,2026,Kolar,Potato,Potato
+KA04337,2026,Vijayanagara,Arecanut,Arecanut
+KA04346,2026,Belagavi,Bajra,Bajra
+KA04349,2026,Mysuru,Coconut,Coconut
+KA04353,2026,Bidar,Urad,Urad
+KA04356,2026,Kodagu,Coffee,Coffee
+KA04360,2026,Mysuru,Sunflower,Sunflower
+KA04361,2026,Kolar,Onion,Onion
+KA04371,2026,Chikkamagaluru,Tur,Urad
+KA04373,2026,Chitradurga,Tur,Tur
+KA04377,2026,Bengaluru Urban,Tur,Tur
+KA04382,2026,Shivamogga,Coffee,Coffee
+KA04394,2026,Davanagere,Coconut,Coconut
+KA04396,2026,Dharwad,Groundnut,Groundnut
+KA04403,2026,Shivamogga,Arecanut,Arecanut
+KA04408,2026,Gadag,Onion,Onion
+KA04412,2026,Mysuru,Horse Gram,Horse Gram
+KA04417,2026,Gadag,Maize,Onion
+KA04420,2026,Hassan,Potato,Potato
+KA04424,2026,Davanagere,Tur,Tur
+KA04426,2026,Dakshina Kannada,Urad,Urad
+KA04440,2026,Belagavi,Soybean,Soybean
+KA04451,2026,Mysuru,Potato,Potato
+KA04461,2026,Ballari,Maize,Groundnut
+KA04466,2026,Yadgir,Tur,Tur
+KA04480,2026,Koppal,Moong,Moong
+KA04482,2026,Shivamogga,Coffee,Coffee
+KA04490,2026,Bidar,Tur,Urad
+KA04515,2026,Chikkamagaluru,Tur,Tur
+KA04516,2026,Vijayapura,Gram,Gram
+KA04519,2026,Haveri,Onion,Onion
+KA04532,2026,Koppal,Tur,Moong
+KA04546,2026,Dakshina Kannada,Arecanut,Arecanut
+KA04547,2026,Vijayanagara,Onion,Onion
+KA04558,2026,Davanagere,Sunflower,Sunflower
+KA04564,2026,Shivamogga,Coffee,Coffee
+KA04575,2026,Bengaluru Rural,Rice,Rice
+KA04576,2026,Dharwad,Gram,Gram
+KA04577,2026,Mysuru,Groundnut,Groundnut
+KA04585,2026,Bengaluru Urban,Ragi,Ragi
+KA04592,2026,Chikkamagaluru,Coffee,Coffee
+KA04595,2026,Chikkaballapura,Potato,Potato
+KA04611,2026,Chikkaballapura,Potato,Potato
+KA04618,2026,Vijayanagara,Jowar,Wheat
+KA04632,2026,Dharwad,Soybean,Soybean
+KA04635,2026,Dharwad,Soybean,Soybean
+KA04636,2026,Shivamogga,Arecanut,Arecanut
+KA04641,2026,Ramanagara,Rice,Rice
+KA04642,2026,Hassan,Maize,Ragi
+KA04648,2026,Chamarajanagar,Tomato,Tomato
+KA04652,2026,Vijayanagara,Onion,Onion
+KA04653,2026,Bidar,Sunflower,Soybean
+KA04654,2026,Vijayapura,Groundnut,Groundnut
+KA04663,2026,Belagavi,Wheat,Wheat
+KA04667,2026,Chitradurga,Arecanut,Arecanut
+KA04669,2026,Chamarajanagar,Jowar,Jowar
+KA04671,2026,Tumakuru,Tomato,Tomato
+KA04687,2026,Davanagere,Groundnut,Groundnut
+KA04692,2026,Hassan,Potato,Potato
+KA04695,2026,Shivamogga,Ragi,Ragi
+KA04699,2026,Belagavi,Bajra,Bajra
+KA04705,2026,Bidar,Soybean,Soybean
+KA04709,2026,Bidar,Wheat,Wheat
+KA04717,2026,Kolar,Potato,Potato
+KA04718,2026,Dharwad,Soybean,Soybean
+KA04731,2026,Vijayanagara,Coconut,Coconut
+KA04732,2026,Hassan,Horse Gram,Horse Gram
+KA04738,2026,Gadag,Tomato,Tomato
+KA04753,2026,Kodagu,Coconut,Coconut
+KA04767,2026,Gadag,Sugarcane,Sugarcane
+KA04772,2026,Chamarajanagar,Tomato,Tomato
+KA04779,2026,Vijayanagara,Arecanut,Arecanut
+KA04795,2026,Dharwad,Onion,Onion
+KA04798,2026,Koppal,Gram,Horse Gram
+KA04799,2026,Shivamogga,Maize,Coffee
+KA04805,2026,Koppal,Bajra,Bajra
+KA04811,2026,Ballari,Sugarcane,Sugarcane
+KA04838,2026,Chikkaballapura,Potato,Potato
+KA04839,2026,Bidar,Gram,Gram
+KA04840,2026,Gadag,Tomato,Tomato
+KA04857,2026,Gadag,Tur,Tur
+KA04874,2026,Vijayapura,Gram,Gram
+KA04893,2026,Uttara Kannada,Arecanut,Arecanut
+KA04894,2026,Chikkaballapura,Potato,Potato
+KA04895,2026,Kolar,Tomato,Tomato
+KA04900,2026,Raichur,Groundnut,Groundnut
+KA04919,2026,Chamarajanagar,Ragi,Ragi
+KA04938,2026,Chikkaballapura,Horse Gram,Horse Gram
+KA04939,2026,Ramanagara,Groundnut,Groundnut
+KA04948,2026,Mysuru,Tomato,Tomato
+KA04959,2026,Shivamogga,Coffee,Coffee
+KA04961,2026,Mandya,Rice,Rice
+KA04963,2026,Yadgir,Cotton,Cotton
+KA04965,2026,Mysuru,Potato,Potato
+KA04966,2026,Davanagere,Arecanut,Arecanut
+KA04971,2026,Dharwad,Onion,Onion
+KA04973,2026,Udupi,Moong,Moong
+KA04981,2026,Mandya,Groundnut,Groundnut
+KA04982,2026,Vijayapura,Wheat,Wheat
+KA04985,2026,Dakshina Kannada,Arecanut,Arecanut
+KA04997,2026,Shivamogga,Tomato,Tomato
+KA04998,2026,Mysuru,Potato,Potato
+KA05003,2026,Vijayapura,Sunflower,Sunflower
+KA05021,2026,Belagavi,Cotton,Cotton
+KA05023,2026,Dharwad,Maize,Soybean
+KA05024,2026,Davanagere,Arecanut,Arecanut
+KA05035,2026,Bidar,Sugarcane,Sugarcane
+KA05038,2026,Kalaburagi,Tur,Urad
+KA05046,2026,Mysuru,Groundnut,Urad
+KA05047,2026,Belagavi,Wheat,Wheat
+KA05074,2026,Chikkamagaluru,Coconut,Coconut
+KA05082,2026,Koppal,Wheat,Wheat
+KA05084,2026,Gadag,Moong,Moong
+KA05098,2026,Hassan,Coconut,Coconut
+KA05099,2026,Davanagere,Rice,Rice
+KA05100,2026,Chamarajanagar,Tomato,Tomato
+KA05102,2026,Raichur,Sesamum,Sesamum
+KA05105,2026,Kodagu,Arecanut,Arecanut
+KA05112,2026,Hassan,Potato,Potato
+KA05116,2026,Udupi,Urad,Urad
+KA05131,2026,Dharwad,Onion,Onion
+KA05134,2026,Dharwad,Urad,Urad
+KA05137,2026,Udupi,Moong,Urad
+KA05140,2026,Chikkamagaluru,Gram,Gram
+KA05146,2026,Tumakuru,Arecanut,Arecanut
+KA05150,2026,Chikkamagaluru,Groundnut,Groundnut
+KA05160,2026,Vijayapura,Wheat,Wheat
+KA05164,2026,Shivamogga,Ragi,Ragi
+KA05166,2026,Bagalkot,Gram,Gram
+KA05181,2026,Chamarajanagar,Tomato,Tomato
+KA05199,2026,Bengaluru Urban,Ragi,Ragi
+KA05201,2026,Chikkaballapura,Rice,Rice
+KA05202,2026,Belagavi,Wheat,Wheat
+KA05203,2026,Belagavi,Sunflower,Soybean
+KA05205,2026,Hassan,Ragi,Ragi
+KA05206,2026,Kalaburagi,Urad,Urad
+KA05210,2026,Haveri,Groundnut,Ragi
+KA05218,2026,Vijayanagara,Jowar,Jowar
+KA05226,2026,Mandya,Sesamum,Sesamum
+KA05232,2026,Tumakuru,Arecanut,Arecanut
+KA05236,2026,Chamarajanagar,Coconut,Coconut
+KA05242,2026,Tumakuru,Arecanut,Arecanut
+KA05249,2026,Raichur,Sunflower,Sunflower
+KA05257,2026,Vijayanagara,Sunflower,Sunflower
+KA05259,2026,Chamarajanagar,Sesamum,Sesamum
+KA05269,2026,Ballari,Sunflower,Sunflower
+KA05281,2026,Chamarajanagar,Horse Gram,Horse Gram
+KA05294,2026,Chikkaballapura,Onion,Tomato
+KA05299,2026,Haveri,Jowar,Jowar
+KA05305,2026,Vijayanagara,Onion,Onion
+KA05306,2026,Bengaluru Rural,Rice,Rice
+KA05323,2026,Koppal,Moong,Bajra
+KA05328,2026,Kodagu,Arecanut,Arecanut
+KA05329,2026,Chikkaballapura,Tomato,Potato
+KA05330,2026,Raichur,Wheat,Wheat
+KA05353,2026,Tumakuru,Ragi,Ragi
+KA05362,2026,Ballari,Onion,Sunflower
+KA05372,2026,Kodagu,Arecanut,Arecanut
+KA05388,2026,Raichur,Sesamum,Sesamum
+KA05399,2026,Bengaluru Rural,Ragi,Ragi
+KA05401,2026,Chitradurga,Maize,Maize
+KA05404,2026,Chikkaballapura,Tomato,Potato
+KA05408,2026,Tumakuru,Tomato,Tomato
+KA05409,2026,Bagalkot,Maize,Maize
+KA05411,2026,Ballari,Onion,Onion
+KA05412,2026,Belagavi,Cotton,Cotton
+KA05420,2026,Vijayapura,Onion,Onion
+KA05432,2026,Mandya,Horse Gram,Horse Gram
+KA05447,2026,Kodagu,Coconut,Coconut
+KA05456,2026,Yadgir,Sesamum,Sesamum
+KA05457,2026,Dakshina Kannada,Horse Gram,Horse Gram
+KA05464,2026,Mandya,Sesamum,Sesamum
+KA05472,2026,Yadgir,Groundnut,Groundnut
+KA05474,2026,Davanagere,Coconut,Coconut
+KA05477,2026,Chikkamagaluru,Tur,Urad
+KA05488,2026,Shivamogga,Ragi,Ragi
+KA05490,2026,Kolar,Horse Gram,Horse Gram
+KA05495,2026,Chitradurga,Tur,Tur
+KA05496,2026,Chikkaballapura,Onion,Onion
+KA05515,2026,Shivamogga,Tomato,Tomato
+KA05531,2026,Dharwad,Soybean,Soybean
+KA05536,2026,Bidar,Urad,Urad
+KA05537,2026,Raichur,Sugarcane,Sugarcane
+KA05538,2026,Belagavi,Soybean,Soybean
+KA05557,2026,Chitradurga,Tur,Tur
+KA05560,2026,Davanagere,Sunflower,Sunflower
+KA05567,2026,Chitradurga,Groundnut,Groundnut
+KA05572,2026,Chamarajanagar,Tomato,Tomato
+KA05574,2026,Koppal,Rice,Rice
+KA05577,2026,Hassan,Arecanut,Arecanut
+KA05589,2026,Chikkamagaluru,Sunflower,Sunflower
+KA05604,2026,Chikkaballapura,Potato,Potato
+KA05605,2026,Davanagere,Onion,Onion
+KA05609,2026,Davanagere,Arecanut,Arecanut
+KA05622,2026,Shivamogga,Arecanut,Arecanut
+KA05631,2026,Chikkaballapura,Onion,Onion
+KA05638,2026,Shivamogga,Sunflower,Sunflower
+KA05650,2026,Belagavi,Jowar,Jowar
+KA05666,2026,Dharwad,Wheat,Wheat
+KA05672,2026,Ballari,Cotton,Cotton
+KA05693,2026,Chikkaballapura,Onion,Onion
+KA05709,2026,Mandya,Urad,Moong
+KA05717,2026,Bagalkot,Sugarcane,Sugarcane
+KA05718,2026,Mysuru,Potato,Potato
+KA05721,2026,Bidar,Soybean,Soybean
+KA05725,2026,Vijayanagara,Wheat,Wheat
+KA05726,2026,Hassan,Tur,Tur
+KA05754,2026,Tumakuru,Onion,Onion
+KA05758,2026,Tumakuru,Coconut,Coconut
+KA05763,2026,Bidar,Wheat,Wheat
+KA05766,2026,Shivamogga,Coffee,Coffee
+KA05773,2026,Dharwad,Soybean,Soybean
+KA05780,2026,Davanagere,Cotton,Cotton
+KA05792,2026,Chikkamagaluru,Sugarcane,Sugarcane
+KA05794,2026,Bidar,Gram,Gram
+KA05797,2026,Dharwad,Moong,Moong
+KA05798,2026,Yadgir,Groundnut,Groundnut
+KA05809,2026,Ballari,Sunflower,Sunflower
+KA05813,2026,Shivamogga,Coffee,Coffee
+KA05822,2026,Shivamogga,Coconut,Coconut
+KA05831,2026,Dakshina Kannada,Arecanut,Arecanut
+KA05832,2026,Kolar,Ragi,Ragi
+KA05846,2026,Tumakuru,Tur,Tur
+KA05848,2026,Chitradurga,Cotton,Cotton
+KA05853,2026,Chamarajanagar,Coconut,Coconut
+KA05854,2026,Kalaburagi,Cotton,Cotton
+KA05871,2026,Gadag,Jowar,Bajra
+KA05880,2026,Koppal,Sunflower,Sunflower
+KA05897,2026,Tumakuru,Tur,Tur
+KA05898,2026,Kalaburagi,Cotton,Cotton
+KA05911,2026,Haveri,Onion,Onion
+KA05926,2026,Belagavi,Groundnut,Groundnut
+KA05939,2026,Koppal,Bajra,Bajra
+KA05947,2026,Hassan,Potato,Potato
+KA05948,2026,Chitradurga,Horse Gram,Horse Gram
+KA05954,2026,Chitradurga,Bajra,Bajra
+KA05955,2026,Yadgir,Tur,Tur
+KA05966,2026,Haveri,Onion,Onion
+KA05973,2026,Chikkamagaluru,Coffee,Coffee
+KA05987,2026,Kalaburagi,Cotton,Cotton
+KA05989,2026,Ramanagara,Ragi,Ragi
+KA05990,2026,Haveri,Rice,Rice
+KA05991,2026,Gadag,Maize,Maize
+KA06004,2026,Vijayapura,Cotton,Cotton
+KA06011,2026,Bengaluru Rural,Sugarcane,Sugarcane
+KA06014,2026,Chikkamagaluru,Coffee,Coffee
+KA06022,2026,Mysuru,Potato,Potato
+KA06025,2026,Hassan,Maize,Maize
+KA06026,2026,Bidar,Wheat,Wheat
+KA06036,2026,Chikkaballapura,Tur,Tur
+KA06042,2026,Chitradurga,Bajra,Bajra
+KA06045,2026,Uttara Kannada,Coconut,Coconut
+KA06056,2026,Bengaluru Urban,Groundnut,Groundnut
+KA06061,2026,Chikkamagaluru,Coffee,Coffee
+KA06074,2026,Chamarajanagar,Groundnut,Groundnut
+KA06076,2026,Chikkamagaluru,Sesamum,Sesamum
+KA06086,2026,Chikkaballapura,Potato,Potato
+KA06099,2026,Yadgir,Cotton,Cotton
+KA06106,2026,Udupi,Moong,Moong
+KA06112,2026,Mysuru,Coconut,Coconut
+KA06137,2026,Bidar,Jowar,Jowar
+KA06147,2026,Chamarajanagar,Rice,Rice
+KA06148,2026,Chitradurga,Onion,Onion
+KA06177,2026,Vijayapura,Jowar,Jowar
+KA06186,2026,Davanagere,Coconut,Coconut
+KA06202,2026,Vijayapura,Maize,Maize
+KA06205,2026,Vijayanagara,Gram,Gram
+KA06206,2026,Vijayapura,Gram,Gram
+KA06218,2026,Raichur,Bajra,Bajra
+KA06224,2026,Gadag,Onion,Onion
+KA06232,2026,Chikkamagaluru,Moong,Urad
+KA06246,2026,Chitradurga,Tur,Tur
+KA06248,2026,Vijayanagara,Onion,Onion
+KA06255,2026,Mandya,Urad,Urad
+KA06263,2026,Yadgir,Sesamum,Sesamum
+KA06269,2026,Gadag,Tomato,Tomato
+KA06280,2026,Koppal,Wheat,Wheat
+KA06282,2026,Vijayapura,Tur,Tur
+KA06293,2026,Vijayapura,Cotton,Cotton
+KA06309,2026,Chikkamagaluru,Tur,Urad
+KA06314,2026,Kalaburagi,Bajra,Bajra
+KA06317,2026,Dharwad,Onion,Onion
+KA06329,2026,Hassan,Ragi,Ragi
+KA06332,2026,Davanagere,Tomato,Wheat
+KA06341,2026,Dharwad,Wheat,Wheat
+KA06345,2026,Tumakuru,Horse Gram,Horse Gram
+KA06347,2026,Chamarajanagar,Tur,Tur
+KA06352,2026,Bagalkot,Sugarcane,Sugarcane
+KA06357,2026,Chikkaballapura,Tur,Tur
+KA06368,2026,Chamarajanagar,Jowar,Ragi
+KA06377,2026,Bengaluru Rural,Coconut,Coconut
+KA06389,2026,Belagavi,Soybean,Soybean
+KA06397,2026,Koppal,Moong,Moong
+KA06399,2026,Kolar,Tur,Tur
+KA06410,2026,Davanagere,Ragi,Ragi
+KA06415,2026,Bagalkot,Maize,Maize
+KA06418,2026,Koppal,Gram,Gram
+KA06422,2026,Haveri,Cotton,Cotton
+KA06429,2026,Mysuru,Sesamum,Sesamum
+KA06444,2026,Bidar,Tur,Urad
+KA06451,2026,Chitradurga,Tur,Tur
+KA06455,2026,Kalaburagi,Maize,Rice
+KA06468,2026,Mandya,Tomato,Tomato
+KA06469,2026,Gadag,Onion,Onion
+KA06474,2026,Mysuru,Cotton,Cotton
+KA06479,2026,Dharwad,Soybean,Soybean
+KA06481,2026,Haveri,Maize,Onion
+KA06488,2026,Kalaburagi,Sesamum,Bajra
+KA06492,2026,Bidar,Soybean,Soybean
+KA06497,2026,Bidar,Rice,Jowar
+KA06500,2026,Bidar,Wheat,Wheat
+KA06506,2026,Kolar,Potato,Potato
+KA06511,2026,Koppal,Sesamum,Sesamum
+KA06522,2026,Udupi,Urad,Coconut
+KA06532,2026,Chikkamagaluru,Sugarcane,Sugarcane
+KA06543,2026,Dharwad,Wheat,Wheat
+KA06554,2026,Chikkaballapura,Groundnut,Groundnut
+KA06569,2026,Kolar,Potato,Ragi
+KA06573,2026,Raichur,Rice,Cotton
+KA06577,2026,Haveri,Onion,Onion
+KA06586,2026,Hassan,Coffee,Coffee
+KA06588,2026,Chikkaballapura,Tur,Tur
+KA06595,2026,Davanagere,Groundnut,Groundnut
+KA06603,2026,Mandya,Maize,Maize
+KA06607,2026,Yadgir,Tur,Tur
+KA06610,2026,Bagalkot,Groundnut,Groundnut
+KA06618,2026,Chikkaballapura,Tur,Tur
+KA06621,2026,Mandya,Rice,Rice
+KA06622,2026,Kalaburagi,Moong,Moong
+KA06648,2026,Ballari,Bajra,Bajra
+KA06652,2026,Uttara Kannada,Rice,Rice
+KA06665,2026,Hassan,Tur,Tur
+KA06671,2026,Chikkamagaluru,Coffee,Coffee
+KA06672,2026,Chikkamagaluru,Gram,Gram
+KA06679,2026,Gadag,Gram,Gram
+KA06683,2026,Hassan,Arecanut,Arecanut
+KA06687,2026,Dharwad,Soybean,Soybean
+KA06701,2026,Dharwad,Cotton,Maize
+KA06702,2026,Vijayapura,Tur,Tur
+KA06704,2026,Ramanagara,Sugarcane,Ragi
+KA06706,2026,Bagalkot,Groundnut,Groundnut
+KA06723,2026,Hassan,Coffee,Coffee
+KA06725,2026,Haveri,Cotton,Cotton
+KA06726,2026,Chitradurga,Bajra,Bajra
+KA06730,2026,Hassan,Coffee,Coffee
+KA06741,2026,Chikkamagaluru,Arecanut,Arecanut
+KA06742,2026,Ballari,Sugarcane,Sugarcane
+KA06745,2026,Shivamogga,Coffee,Coffee
+KA06748,2026,Chitradurga,Horse Gram,Horse Gram
+KA06760,2026,Kalaburagi,Tur,Urad
+KA06768,2026,Vijayanagara,Onion,Onion
+KA06782,2026,Koppal,Sesamum,Sesamum
+KA06794,2026,Chamarajanagar,Groundnut,Groundnut
+KA06802,2026,Kalaburagi,Maize,Urad
+KA06806,2026,Vijayanagara,Maize,Maize
+KA06819,2026,Gadag,Wheat,Wheat
+KA06824,2026,Shivamogga,Coconut,Coconut
+KA06851,2026,Mandya,Horse Gram,Horse Gram
+KA06863,2026,Vijayapura,Gram,Gram
+KA06864,2026,Gadag,Wheat,Wheat
+KA06867,2026,Bidar,Urad,Urad
+KA06871,2026,Belagavi,Gram,Gram
+KA06872,2026,Haveri,Sugarcane,Sugarcane
+KA06886,2026,Chikkamagaluru,Gram,Gram
+KA06902,2026,Mandya,Sugarcane,Sugarcane
+KA06904,2026,Shivamogga,Coconut,Coconut
+KA06917,2026,Koppal,Wheat,Wheat
+KA06918,2026,Bagalkot,Wheat,Wheat
+KA06920,2026,Tumakuru,Coconut,Coconut
+KA06921,2026,Mysuru,Moong,Urad
+KA06922,2026,Tumakuru,Tomato,Tomato
+KA06925,2026,Shivamogga,Tur,Tur
+KA06927,2026,Haveri,Rice,Ragi
+KA06928,2026,Kalaburagi,Jowar,Jowar
+KA06930,2026,Vijayanagara,Coconut,Coconut
+KA06933,2026,Chikkamagaluru,Coffee,Coffee
+KA06937,2026,Chikkaballapura,Tomato,Tomato
+KA06940,2026,Dharwad,Groundnut,Urad
+KA06944,2026,Raichur,Groundnut,Wheat
+KA06945,2026,Chikkaballapura,Ragi,Ragi
+KA06946,2026,Kalaburagi,Groundnut,Groundnut
+KA06955,2026,Uttara Kannada,Moong,Moong
+KA06957,2026,Koppal,Jowar,Jowar
+KA06958,2026,Belagavi,Bajra,Bajra
+KA06963,2026,Davanagere,Arecanut,Arecanut
+KA06969,2026,Dharwad,Onion,Onion
+KA06982,2026,Vijayapura,Maize,Maize
+KA06991,2026,Chamarajanagar,Tomato,Tomato
+KA06997,2026,Ramanagara,Arecanut,Arecanut
+KA07006,2026,Kolar,Horse Gram,Horse Gram
+KA07020,2026,Bagalkot,Gram,Gram
+KA07031,2026,Kalaburagi,Groundnut,Groundnut
+KA07033,2026,Hassan,Arecanut,Arecanut
+KA07075,2026,Bidar,Soybean,Soybean
+KA07077,2026,Udupi,Rice,Horse Gram
+KA07083,2026,Vijayanagara,Jowar,Ragi
+KA07104,2026,Hassan,Sugarcane,Sugarcane
+KA07105,2026,Chikkaballapura,Onion,Onion
+KA07117,2026,Bidar,Urad,Urad
+KA07120,2026,Kolar,Potato,Potato
+KA07124,2026,Gadag,Tomato,Tomato
+KA07128,2026,Chikkaballapura,Rice,Rice
+KA07129,2026,Haveri,Ragi,Ragi
+KA07136,2026,Vijayapura,Jowar,Jowar
+KA07139,2026,Hassan,Coconut,Coconut
+KA07142,2026,Bagalkot,Gram,Gram
+KA07154,2026,Chikkamagaluru,Sunflower,Sunflower
+KA07158,2026,Vijayanagara,Maize,Maize
+KA07165,2026,Chitradurga,Bajra,Bajra
+KA07170,2026,Chamarajanagar,Ragi,Ragi
+KA07175,2026,Vijayapura,Sugarcane,Sugarcane
+KA07179,2026,Davanagere,Tomato,Tomato
+KA07185,2026,Chikkamagaluru,Maize,Coffee
+KA07189,2026,Chitradurga,Bajra,Bajra
+KA07191,2026,Belagavi,Maize,Soybean
+KA07192,2026,Hassan,Arecanut,Arecanut
+KA07209,2026,Yadgir,Jowar,Bajra
+KA07221,2026,Chamarajanagar,Jowar,Ragi
+KA07233,2026,Tumakuru,Tur,Tur
+KA07242,2026,Ramanagara,Arecanut,Arecanut
+KA07245,2026,Mysuru,Sesamum,Sesamum
+KA07250,2026,Dharwad,Soybean,Soybean
+KA07269,2026,Mysuru,Groundnut,Potato
+KA07279,2026,Uttara Kannada,Moong,Moong
+KA07285,2026,Chitradurga,Horse Gram,Horse Gram
+KA07291,2026,Gadag,Maize,Maize
+KA07308,2026,Belagavi,Groundnut,Soybean
+KA07318,2026,Koppal,Sesamum,Sesamum
+KA07320,2026,Kalaburagi,Rice,Rice
+KA07334,2026,Koppal,Sugarcane,Sugarcane
+KA07338,2026,Bengaluru Urban,Ragi,Ragi
+KA07340,2026,Kalaburagi,Sunflower,Sunflower
+KA07347,2026,Raichur,Wheat,Wheat
+KA07353,2026,Dharwad,Soybean,Soybean
+KA07365,2026,Davanagere,Arecanut,Arecanut
+KA07369,2026,Hassan,Coffee,Coffee
+KA07382,2026,Vijayanagara,Gram,Gram
+KA07388,2026,Raichur,Sugarcane,Sugarcane
+KA07397,2026,Vijayanagara,Wheat,Wheat
+KA07402,2026,Haveri,Maize,Onion
+KA07404,2026,Mysuru,Sesamum,Tomato
+KA07413,2026,Tumakuru,Tomato,Tomato
+KA07421,2026,Mandya,Rice,Rice
+KA07424,2026,Davanagere,Coconut,Coconut
+KA07431,2026,Kodagu,Coffee,Coffee
+KA07437,2026,Belagavi,Sunflower,Wheat
+KA07442,2026,Mysuru,Rice,Rice
+KA07447,2026,Bidar,Soybean,Soybean
+KA07448,2026,Kolar,Tur,Tur
+KA07450,2026,Tumakuru,Ragi,Ragi
+KA07459,2026,Kodagu,Coffee,Coffee
+KA07460,2026,Ramanagara,Groundnut,Groundnut
+KA07477,2026,Yadgir,Gram,Gram
+KA07488,2026,Dharwad,Soybean,Soybean
+KA07490,2026,Bengaluru Rural,Tur,Tur
+KA07495,2026,Koppal,Wheat,Wheat
+KA07525,2026,Tumakuru,Horse Gram,Horse Gram
+KA07532,2026,Kalaburagi,Sesamum,Sesamum
+KA07535,2026,Gadag,Gram,Gram
+KA07541,2026,Kalaburagi,Groundnut,Urad
+KA07544,2026,Kolar,Tur,Tur
+KA07545,2026,Chamarajanagar,Tomato,Tomato
+KA07546,2026,Chikkamagaluru,Coffee,Coffee
+KA07552,2026,Kolar,Rice,Rice
+KA07553,2026,Bidar,Urad,Urad
+KA07554,2026,Chitradurga,Tur,Tur
+KA07557,2026,Chikkaballapura,Horse Gram,Horse Gram
+KA07565,2026,Bengaluru Rural,Horse Gram,Horse Gram
+KA07579,2026,Bengaluru Rural,Horse Gram,Horse Gram
+KA07612,2026,Bagalkot,Gram,Gram
+KA07616,2026,Mandya,Tomato,Tomato
+KA07621,2026,Kolar,Potato,Onion
+KA07630,2026,Shivamogga,Tomato,Tomato
+KA07638,2026,Kalaburagi,Bajra,Bajra
+KA07646,2026,Ballari,Cotton,Cotton
+KA07647,2026,Gadag,Gram,Gram
+KA07648,2026,Ballari,Bajra,Bajra
+KA07672,2026,Dakshina Kannada,Rice,Rice
+KA07674,2026,Kolar,Potato,Potato
+KA07680,2026,Bengaluru Rural,Sugarcane,Sugarcane
+KA07690,2026,Bengaluru Rural,Coconut,Coconut
+KA07692,2026,Haveri,Onion,Onion
+KA07698,2026,Gadag,Sunflower,Sunflower
+KA07710,2026,Belagavi,Soybean,Soybean
+KA07711,2026,Kalaburagi,Gram,Gram
+KA07718,2026,Chikkamagaluru,Coffee,Coffee
+KA07719,2026,Koppal,Gram,Wheat
+KA07730,2026,Ballari,Jowar,Onion
+KA07733,2026,Chamarajanagar,Sugarcane,Sugarcane
+KA07744,2026,Haveri,Maize,Onion
+KA07751,2026,Dakshina Kannada,Horse Gram,Horse Gram
+KA07757,2026,Chikkaballapura,Groundnut,Potato
+KA07758,2026,Vijayapura,Bajra,Bajra
+KA07759,2026,Mandya,Urad,Urad
+KA07763,2026,Chamarajanagar,Sesamum,Sesamum
+KA07765,2026,Chitradurga,Horse Gram,Horse Gram
+KA07791,2026,Dharwad,Groundnut,Sugarcane
+KA07793,2026,Shivamogga,Arecanut,Arecanut
+KA07795,2026,Mysuru,Moong,Moong
+KA07800,2026,Dakshina Kannada,Arecanut,Arecanut
+KA07806,2026,Kolar,Horse Gram,Horse Gram
+KA07812,2026,Kolar,Horse Gram,Horse Gram
+KA07827,2026,Koppal,Horse Gram,Horse Gram
+KA07837,2026,Kolar,Ragi,Ragi
+KA07846,2026,Belagavi,Bajra,Bajra
+KA07848,2026,Vijayapura,Groundnut,Tur
+KA07857,2026,Davanagere,Wheat,Wheat
+KA07864,2026,Haveri,Sunflower,Onion
+KA07868,2026,Kolar,Potato,Potato
+KA07892,2026,Kalaburagi,Groundnut,Gram
+KA07908,2026,Tumakuru,Arecanut,Arecanut
+KA07921,2026,Bengaluru Rural,Rice,Rice
+KA07928,2026,Gadag,Tomato,Sunflower
+KA07935,2026,Koppal,Wheat,Wheat
+KA07948,2026,Gadag,Wheat,Wheat
+KA07980,2026,Bengaluru Urban,Maize,Maize
+KA07983,2026,Chikkaballapura,Tur,Tur
+KA07984,2026,Haveri,Gram,Gram
+KA07987,2026,Kodagu,Arecanut,Arecanut
+KA07991,2026,Kalaburagi,Jowar,Jowar
+KA07992,2026,Vijayapura,Wheat,Wheat
+KA07999,2026,Hassan,Rice,Horse Gram

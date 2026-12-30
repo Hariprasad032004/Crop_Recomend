@@ -1,0 +1,31 @@
+{
+  "records": [
+    {
+      "crop": "Rice",
+      "date": "2026-12-22",
+      "district": "Udupi",
+      "market": "Karkala APMC",
+      "commodity": "Paddy(Common)",
+      "variety": "Paddy",
+      "grade": "Local",
+      "modal_price": 2600.0,
+      "min_price": 2600.0,
+      "max_price": 2600.0,
+      "unit": "INR/quintal",
+      "original_unit": "INR/quintal",
+      "unit_origin": "record",
+      "policy_version": 1,
+      "quality": {
+        "eligible": true,
+        "issues": [],
+        "warnings": []
+      },
+      "source": "ACROP / TradeWiser (Agmarknet-derived public quote)",
+      "source_url": "https://acrop.app/prices/paddy/karnataka/udupi",
+      "corroborating_url": "https://www.tradewiser.in/market/mandi/karkala-apmc-karnataka",
+      "fetched_at": "2026-12-30T16:57:47.037988+05:30",
+      "secondary_source": true
+    }
+  ],
+  "notes": "Dated supplemental observations, not target overrides. Screen and expire under the same 30-day policy. Never included in training/evaluation. Karkala report missing from configured API history; checked public sources on 2026-12-30."
+}

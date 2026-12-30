@@ -1,0 +1,242 @@
+[
+  {
+    "district": "Udupi",
+    "coordinates": [
+      13.34,
+      74.75
+    ],
+    "observed_at": "2026-12-16T15:45",
+    "fetched_at": "2026-12-16T15:57:03.901011+05:30",
+    "source": "Open-Meteo",
+    "data_kind": "Modelled weather and forecast; not station observations.",
+    "temperature_2m": 30.5,
+    "relative_humidity_2m": 64,
+    "precipitation": 0.0,
+    "wind_speed_10m": 12.6
+  },
+  {
+    "district": "Shivamogga",
+    "coordinates": [
+      13.93,
+      75.57
+    ],
+    "observed_at": "2026-12-16T16:00",
+    "fetched_at": "2026-12-16T16:00:44.181295+05:30",
+    "source": "Open-Meteo",
+    "data_kind": "Modelled weather and forecast; not station observations.",
+    "temperature_2m": 31.4,
+    "relative_humidity_2m": 37,
+    "precipitation": 0.0,
+    "wind_speed_10m": 8.3
+  },
+  {
+    "district": "Udupi",
+    "coordinates": [
+      13.34,
+      74.75
+    ],
+    "observed_at": "2026-12-16T17:30",
+    "fetched_at": "2026-12-16T17:35:27.531922+05:30",
+    "source": "Open-Meteo",
+    "data_kind": "Modelled weather and forecast; not station observations.",
+    "temperature_2m": 29.1,
+    "relative_humidity_2m": 72,
+    "precipitation": 0.0,
+    "wind_speed_10m": 9.6
+  },
+  {
+    "district": "Dakshina Kannada",
+    "coordinates": [
+      12.91,
+      74.86
+    ],
+    "observed_at": "2026-12-16T17:30",
+    "fetched_at": "2026-12-16T17:36:23.387549+05:30",
+    "source": "Open-Meteo",
+    "data_kind": "Modelled weather and forecast; not station observations.",
+    "temperature_2m": 29.9,
+    "relative_humidity_2m": 64,
+    "precipitation": 0.0,
+    "wind_speed_10m": 11.3
+  },
+  {
+    "district": "Udupi",
+    "coordinates": [
+      13.34,
+      74.75
+    ],
+    "observed_at": "2026-12-16T23:00",
+    "fetched_at": "2026-12-16T23:06:11.740573+05:30",
+    "source": "Open-Meteo",
+    "data_kind": "Modelled weather and forecast; not station observations.",
+    "temperature_2m": 25.9,
+    "relative_humidity_2m": 78,
+    "precipitation": 0.0,
+    "wind_speed_10m": 8.1
+  },
+  {
+    "district": "Shivamogga",
+    "coordinates": [
+      13.93,
+      75.57
+    ],
+    "observed_at": "2026-12-16T23:00",
+    "fetched_at": "2026-12-16T23:10:23.112860+05:30",
+    "source": "Open-Meteo",
+    "data_kind": "Modelled weather and forecast; not station observations.",
+    "temperature_2m": 24.6,
+    "relative_humidity_2m": 54,
+    "precipitation": 0.0,
+    "wind_speed_10m": 8.7
+  },
+  {
+    "district": "Udupi",
+    "coordinates": [
+      13.34,
+      74.75
+    ],
+    "observed_at": "2026-12-18T15:15",
+    "fetched_at": "2026-12-18T15:18:37.057190+05:30",
+    "source": "Open-Meteo",
+    "data_kind": "Modelled weather and forecast; not station observations.",
+    "temperature_2m": 30.2,
+    "relative_humidity_2m": 67,
+    "precipitation": 0.0,
+    "wind_speed_10m": 15.2
+  },
+  {
+    "district": "Gadag",
+    "coordinates": [
+      15.43,
+      75.63
+    ],
+    "observed_at": "2026-12-18T15:15",
+    "fetched_at": "2026-12-18T15:19:50.591791+05:30",
+    "source": "Open-Meteo",
+    "data_kind": "Modelled weather and forecast; not station observations.",
+    "temperature_2m": 31.0,
+    "relative_humidity_2m": 26,
+    "precipitation": 0.0,
+    "wind_speed_10m": 6.6
+  },
+  {
+    "district": "Udupi",
+    "coordinates": [
+      13.34,
+      74.75
+    ],
+    "observed_at": "2026-12-24T15:15",
+    "fetched_at": "2026-12-24T15:15:23.915609+05:30",
+    "source": "Open-Meteo",
+    "data_kind": "Modelled weather and forecast; not station observations.",
+    "temperature_2m": 30.2,
+    "relative_humidity_2m": 56,
+    "precipitation": 0.0,
+    "wind_speed_10m": 12.8
+  },
+  {
+    "district": "Udupi",
+    "coordinates": [
+      13.34,
+      74.75
+    ],
+    "observed_at": "2026-12-24T21:30",
+    "fetched_at": "2026-12-24T21:43:51.380681+05:30",
+    "source": "Open-Meteo",
+    "data_kind": "Modelled weather and forecast; not station observations.",
+    "temperature_2m": 26.2,
+    "relative_humidity_2m": 76,
+    "precipitation": 0.0,
+    "wind_speed_10m": 3.1
+  },
+  {
+    "district": "Shivamogga",
+    "coordinates": [
+      13.93,
+      75.57
+    ],
+    "observed_at": "2026-12-24T21:30",
+    "fetched_at": "2026-12-24T21:44:05.306235+05:30",
+    "source": "Open-Meteo",
+    "data_kind": "Modelled weather and forecast; not station observations.",
+    "temperature_2m": 25.1,
+    "relative_humidity_2m": 38,
+    "precipitation": 0.0,
+    "wind_speed_10m": 5.0
+  },
+  {
+    "district": "Udupi",
+    "coordinates": [
+      13.34,
+      74.75
+    ],
+    "observed_at": "2026-12-25T00:00",
+    "fetched_at": "2026-12-25T00:10:13.882977+05:30",
+    "source": "Open-Meteo",
+    "data_kind": "Modelled weather and forecast; not station observations.",
+    "temperature_2m": 25.9,
+    "relative_humidity_2m": 77,
+    "precipitation": 0.0,
+    "wind_speed_10m": 6.8
+  },
+  {
+    "district": "Udupi",
+    "coordinates": [
+      13.34,
+      74.75
+    ],
+    "observed_at": "2026-12-26T14:15",
+    "fetched_at": "2026-12-26T14:23:19.655352+05:30",
+    "source": "Open-Meteo",
+    "data_kind": "Modelled weather and forecast; not station observations.",
+    "temperature_2m": 30.7,
+    "relative_humidity_2m": 56,
+    "precipitation": 0.0,
+    "wind_speed_10m": 15.7
+  },
+  {
+    "district": "Udupi",
+    "coordinates": [
+      13.34,
+      74.75
+    ],
+    "observed_at": "2026-12-26T15:15",
+    "fetched_at": "2026-12-26T15:24:44.920049+05:30",
+    "source": "Open-Meteo",
+    "data_kind": "Modelled weather and forecast; not station observations.",
+    "temperature_2m": 30.1,
+    "relative_humidity_2m": 61,
+    "precipitation": 0.0,
+    "wind_speed_10m": 17.3
+  },
+  {
+    "district": "Udupi",
+    "coordinates": [
+      13.34,
+      74.75
+    ],
+    "observed_at": "2026-12-26T15:30",
+    "fetched_at": "2026-12-26T15:39:23.367593+05:30",
+    "source": "Open-Meteo",
+    "data_kind": "Modelled weather and forecast; not station observations.",
+    "temperature_2m": 29.9,
+    "relative_humidity_2m": 62,
+    "precipitation": 0.0,
+    "wind_speed_10m": 17.4
+  },
+  {
+    "district": "Udupi",
+    "coordinates": [
+      13.34,
+      74.75
+    ],
+    "observed_at": "2026-12-26T16:15",
+    "fetched_at": "2026-12-26T16:24:55.007873+05:30",
+    "source": "Open-Meteo",
+    "data_kind": "Modelled weather and forecast; not station observations.",
+    "temperature_2m": 29.5,
+    "relative_humidity_2m": 65,
+    "precipitation": 0.0,
+    "wind_speed_10m": 16.7
+  }
+]

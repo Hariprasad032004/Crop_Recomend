@@ -1,0 +1,163 @@
+{
+  "trained_at": "2026-12-30T16:55:54.795909+05:30",
+  "selected": "last_report",
+  "validation_start": "2026-12-21",
+  "test_start": "2026-12-26",
+  "training_samples": 2303,
+  "validation_samples": 435,
+  "test_samples": 260,
+  "validation": {
+    "last_report": {
+      "samples": 435,
+      "mae": 318.23,
+      "mape": 9.1,
+      "within_10_pct": 72.18
+    },
+    "median_3_reports": {
+      "samples": 435,
+      "mae": 293.89,
+      "mape": 9.26,
+      "within_10_pct": 72.64
+    },
+    "random_forest_ratio": {
+      "samples": 435,
+      "mae": 297.78,
+      "mape": 9.3,
+      "within_10_pct": 71.49
+    }
+  },
+  "test": {
+    "last_report": {
+      "samples": 260,
+      "mae": 299.36,
+      "mape": 9.11,
+      "within_10_pct": 71.54
+    },
+    "median_3_reports": {
+      "samples": 260,
+      "mae": 306.11,
+      "mape": 9.72,
+      "within_10_pct": 69.23
+    },
+    "random_forest_ratio": {
+      "samples": 260,
+      "mae": 307.67,
+      "mape": 10.01,
+      "within_10_pct": 69.23
+    }
+  },
+  "by_crop": {
+    "Bajra": {
+      "samples": 5,
+      "mae": 70.8,
+      "mape": 2.25,
+      "within_10_pct": 100.0
+    },
+    "Cotton": {
+      "samples": 13,
+      "mae": 556.0,
+      "mape": 5.43,
+      "within_10_pct": 69.23
+    },
+    "Gram": {
+      "samples": 9,
+      "mae": 460.22,
+      "mape": 6.34,
+      "within_10_pct": 77.78
+    },
+    "Groundnut": {
+      "samples": 8,
+      "mae": 632.12,
+      "mape": 8.19,
+      "within_10_pct": 62.5
+    },
+    "Horse Gram": {
+      "samples": 11,
+      "mae": 386.73,
+      "mape": 7.85,
+      "within_10_pct": 63.64
+    },
+    "Jowar": {
+      "samples": 8,
+      "mae": 567.12,
+      "mape": 12.44,
+      "within_10_pct": 50.0
+    },
+    "Maize": {
+      "samples": 29,
+      "mae": 108.52,
+      "mape": 3.7,
+      "within_10_pct": 89.66
+    },
+    "Moong": {
+      "samples": 3,
+      "mae": 564.33,
+      "mape": 7.36,
+      "within_10_pct": 66.67
+    },
+    "Onion": {
+      "samples": 30,
+      "mae": 273.4,
+      "mape": 11.75,
+      "within_10_pct": 66.67
+    },
+    "Potato": {
+      "samples": 24,
+      "mae": 218.29,
+      "mape": 11.6,
+      "within_10_pct": 62.5
+    },
+    "Ragi": {
+      "samples": 9,
+      "mae": 194.22,
+      "mape": 6.07,
+      "within_10_pct": 100.0
+    },
+    "Rice": {
+      "samples": 48,
+      "mae": 267.19,
+      "mape": 8.27,
+      "within_10_pct": 75.0
+    },
+    "Soybean": {
+      "samples": 8,
+      "mae": 360.62,
+      "mape": 4.93,
+      "within_10_pct": 75.0
+    },
+    "Sunflower": {
+      "samples": 6,
+      "mae": 380.0,
+      "mape": 5.76,
+      "within_10_pct": 66.67
+    },
+    "Tomato": {
+      "samples": 31,
+      "mae": 235.0,
+      "mape": 18.8,
+      "within_10_pct": 48.39
+    },
+    "Tur": {
+      "samples": 12,
+      "mae": 204.08,
+      "mape": 2.3,
+      "within_10_pct": 100.0
+    },
+    "Urad": {
+      "samples": 3,
+      "mae": 1437.0,
+      "mape": 24.8,
+      "within_10_pct": 33.33
+    },
+    "Wheat": {
+      "samples": 3,
+      "mae": 65.67,
+      "mape": 2.18,
+      "within_10_pct": 100.0
+    }
+  },
+  "district_count": 24,
+  "crop_count": 18,
+  "history_records": 5058,
+  "limitations": "Rolling next-report evaluation: each prediction uses earlier report dates only. Hyperparameters and method are selected before the final test period. Historical revisions/publication delays are not reconstructed. This short window does not establish harvest-season accuracy. Product/variety/grade are kept separate; reporting markets can change. Prices for missing products/districts are not verified."
+}

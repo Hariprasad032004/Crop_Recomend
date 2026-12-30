@@ -1,0 +1,57 @@
+{
+  "model": "RandomForestRegressor vs last-month persistence",
+  "selected": "last_month_baseline",
+  "target": "Next calendar month district wholesale average, INR/quintal",
+  "source": "Official Agmarknet monthly reports fetched over the API",
+  "rows": 229,
+  "crops": 2,
+  "districts": 17,
+  "period_min": "2026-01",
+  "period_max": "2026-11",
+  "train_rows": 97,
+  "validation_rows": 64,
+  "test_rows": 68,
+  "validation_periods": [
+    "2026-06",
+    "2026-07",
+    "2026-08"
+  ],
+  "test_periods": [
+    "2026-09",
+    "2026-10",
+    "2026-11"
+  ],
+  "validation_rf": {
+    "mae_inr_quintal": 480.3041378928194,
+    "rmse_inr_quintal": 715.2284389000346,
+    "mape_pct": 9.384852943129419,
+    "r2": 0.9506830976869965
+  },
+  "validation_baseline": {
+    "mae_inr_quintal": 444.4076562500002,
+    "rmse_inr_quintal": 626.5051403482756,
+    "mape_pct": 8.317736578910232,
+    "r2": 0.9621596174627075
+  },
+  "test_rf": {
+    "mae_inr_quintal": 367.748890004213,
+    "rmse_inr_quintal": 577.8399634769853,
+    "mape_pct": 6.980335735424884,
+    "r2": 0.9717906038166741
+  },
+  "test_baseline": {
+    "mae_inr_quintal": 285.4889705882354,
+    "rmse_inr_quintal": 383.6557638365414,
+    "mape_pct": 6.423567387510583,
+    "r2": 0.9875645331005268
+  },
+  "test_selected": {
+    "mae_inr_quintal": 285.4889705882354,
+    "rmse_inr_quintal": 383.6557638365414,
+    "mape_pct": 6.423567387510583,
+    "r2": 0.9875645331005268
+  },
+  "seconds": 1.4667465999955311,
+  "protocol": "Expanding time split; select on validation MAE; test on final three complete months. Production refit includes test months after evaluation.",
+  "limitations": "Historical reports may be revised. No point-in-time vintage archive, uncertainty calibration or farm-yield model. Monthly averages are not daily price forecasts."
+}

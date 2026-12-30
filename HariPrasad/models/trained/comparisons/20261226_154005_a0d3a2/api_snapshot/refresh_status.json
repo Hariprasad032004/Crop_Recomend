@@ -1,0 +1,10 @@
+{
+  "requested": true,
+  "daily": "fresh fetch",
+  "weather": {
+    "Belagavi": "fresh fetch",
+    "Udupi": "fresh fetch",
+    "Kodagu": "fresh fetch"
+  },
+  "errors": []
+}

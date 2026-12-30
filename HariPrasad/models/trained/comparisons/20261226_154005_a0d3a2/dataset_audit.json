@@ -1,0 +1,25 @@
+{
+  "source": "crop.csv",
+  "source_sha256": "12e8863a4b15111414bc7b8100dbb9b401b53eefc2412e545704c49f2908ac02",
+  "cleaned_sha256": "8ee4c5232fb1894e658ea86f097c71dacba9ba1ab0c69b923b59cf494a2904a0",
+  "original_rows": 8000,
+  "cleaned_rows": 8000,
+  "normalized_cells": 0,
+  "quarantined_rows": 0,
+  "duplicates_removed": 0,
+  "conflicting_label_rows": 0,
+  "missing_by_column": {
+    "msp_per_quintal": 2560
+  },
+  "missing_training_cells": 0,
+  "remaining_missing_numeric_cells": 0,
+  "rules": [
+    "Only known spelling/case/spacing aliases are corrected; no label is changed because a model disagrees.",
+    "Unknown labels, malformed required values, impossible measurements and exact input/label conflicts are quarantined.",
+    "Repeated input/label records retain the earliest year to prevent overlap between time splits.",
+    "Missing numeric training inputs use medians fitted only within each training fold.",
+    "Unused missing columns, including MSP, remain unknown; no official price is invented."
+  ],
+  "label_verification": "Mechanical checks passed for retained rows; agronomic correctness of labels still needs verified field outcomes.",
+  "source_unchanged": true
+}

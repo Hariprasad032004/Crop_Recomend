@@ -1,0 +1,82 @@
+{
+  "district": "Gadag",
+  "coordinates": [
+    15.43,
+    75.63
+  ],
+  "location_note": "Approximate district headquarters, not a farm sensor.",
+  "source": "Open-Meteo",
+  "source_url": "https://open-meteo.com/",
+  "request_url": "https://api.open-meteo.com/v1/forecast?latitude=15.43&longitude=75.63&current=temperature_2m%2Crelative_humidity_2m%2Cprecipitation%2Cwind_speed_10m&daily=temperature_2m_mean%2Cprecipitation_sum%2Cprecipitation_probability_max&forecast_days=7&timezone=Asia%2FKolkata",
+  "fetched_at": "2026-12-18T15:19:50.591791+05:30",
+  "observed_at": "2026-12-18T15:15",
+  "current": {
+    "time": "2026-12-18T15:15",
+    "interval": 900,
+    "temperature_2m": 31.0,
+    "relative_humidity_2m": 26,
+    "precipitation": 0.0,
+    "wind_speed_10m": 6.6
+  },
+  "forecast": [
+    {
+      "time": "2026-12-18",
+      "temperature_2m_mean": 25.3,
+      "precipitation_sum": 0.0,
+      "precipitation_probability_max": 0
+    },
+    {
+      "time": "2026-12-19",
+      "temperature_2m_mean": 25.1,
+      "precipitation_sum": 0.0,
+      "precipitation_probability_max": 0
+    },
+    {
+      "time": "2026-12-20",
+      "temperature_2m_mean": 24.3,
+      "precipitation_sum": 0.0,
+      "precipitation_probability_max": 0
+    },
+    {
+      "time": "2026-12-21",
+      "temperature_2m_mean": 24.7,
+      "precipitation_sum": 0.0,
+      "precipitation_probability_max": 0
+    },
+    {
+      "time": "2026-12-22",
+      "temperature_2m_mean": 25.0,
+      "precipitation_sum": 0.0,
+      "precipitation_probability_max": 4
+    },
+    {
+      "time": "2026-12-23",
+      "temperature_2m_mean": 24.5,
+      "precipitation_sum": 0.0,
+      "precipitation_probability_max": 12
+    },
+    {
+      "time": "2026-12-24",
+      "temperature_2m_mean": 24.9,
+      "precipitation_sum": 0.0,
+      "precipitation_probability_max": 10
+    }
+  ],
+  "units": {
+    "time": "iso8601",
+    "interval": "seconds",
+    "temperature_2m": "°C",
+    "relative_humidity_2m": "%",
+    "precipitation": "mm",
+    "wind_speed_10m": "km/h"
+  },
+  "forecast_units": {
+    "time": "iso8601",
+    "temperature_2m_mean": "°C",
+    "precipitation_sum": "mm",
+    "precipitation_probability_max": "%"
+  },
+  "cache_status": "fetched",
+  "stale": false,
+  "data_kind": "Modelled weather and forecast; not station observations."
+}
